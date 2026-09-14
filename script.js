@@ -6,7 +6,25 @@ const infoModal = document.getElementById("infoModal");
 const modalTitle = document.getElementById("modalTitle");
 const modalBody = document.getElementById("modalBody");
 
-let currentChartHeight = heightRange ? Number(heightRange.value) : 1220;
+const plottedData = chartData.filter(d => Number.isFinite(d.d));
+const tierCounts = Object.values(groupByTier(plottedData)).map(items => items.length);
+const recommendedHeight = Math.ceil((180 + (Math.max(...tierCounts) - 1) * 36 * 6.45 / 0.86) / 20) * 20;
+let currentChartHeight = Math.max(1220, recommendedHeight);
+if (heightRange) {
+  heightRange.max = Math.max(6000, currentChartHeight * 2);
+  heightRange.value = currentChartHeight;
+  heightValue.textContent = `${currentChartHeight} px`;
+}
+const effectText = (d, digits = 2) => Number.isFinite(d.d) ? d.d.toFixed(digits) : 'Ej angivet';
+const sourceHTML = d => d.source.replace(/https:\/\/[^\s<]+/g, url => `<a href="${url}" target="_blank" rel="noopener noreferrer">Öppna källa</a>`);
+function makeAccessible(el, d) {
+  el.setAttribute('tabindex', '0');
+  el.setAttribute('role', 'button');
+  el.setAttribute('aria-label', `Läs om ${d.method}`);
+  el.addEventListener('keydown', event => {
+    if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); showInfoModal(d); }
+  });
+}
 
 const tierColors = {
   1: "#b7e4c7",
@@ -62,9 +80,12 @@ function showInfoModal(d) {
     <p>${d.info}</p>
     <dl class="modal-facts">
       <dt>Ungefärlig effektstorlek</dt>
-      <dd>d/g ≈ ${d.d.toFixed(2)}</dd>
+      <dd>${Number.isFinite(d.d) ? "d/g ≈ " + effectText(d) : "Inget jämförbart d/g valt"}</dd>
+      <dt>Perspektiv</dt><dd>${d.perspective || "Ej kategoriserat"}</dd>
+      <dt>Utfall och jämförelse</dt><dd>${d.outcome || "Se kommentar"}<br>${d.comparator || "Se källan"}</dd>
+      <dt>Studieunderlag</dt><dd>${d.studyCountDetail || "Antal i v15; kan vara uppskattat."}</dd>
       <dt>Evidensstyrka för kausal tolkning</dt>
-      <dd>Tier ${d.tier}</dd>
+      <dd>${d.tier == null ? "Ej tillämpligt – begrepp" : "Tier " + d.tier}</dd>
       <dt>Typ</dt>
       <dd>${d.type}</dd>
       <dt>Kommentar</dt>
@@ -72,7 +93,7 @@ function showInfoModal(d) {
       <dt>Status för värdet</dt>
       <dd>${d.valueStatus || "Ej klassad"}<br>${d.valueStatusDetail || ""}</dd>
       <dt>Källa</dt>
-      <dd>${d.source}</dd>
+      <dd>${sourceHTML(d)}</dd>
     </dl>
   `;
   infoModal.hidden = false;
@@ -108,7 +129,7 @@ function renderChart() {
 
   svg.setAttribute("viewBox", `0 0 ${width} ${height}`);
 
-  const xMin = -0.18, xMax = 0.95;
+  const xMin = -0.65, xMax = 0.95;
   const yMin = 0.5, yMax = 6.95;
 
   const x = val => margin.left + (val - xMin) / (xMax - xMin) * innerW;
@@ -149,7 +170,7 @@ function renderChart() {
   }
 
   // X grid and ticks
-  const xTicks = [0, 0.2, 0.4, 0.6, 0.8];
+  const xTicks = [-0.6, -0.4, -0.2, 0, 0.2, 0.4, 0.6, 0.8];
   xTicks.forEach(t => {
     make("line", {x1:x(t), x2:x(t), y1:margin.top, y2:margin.top+innerH, class:"grid-line"}, g);
     make("text", {x:x(t), y:height-88, "text-anchor":"middle", class:"axis"}, g).textContent = t.toFixed(1);
@@ -185,10 +206,10 @@ function renderChart() {
     class: "y-axis-title-top"
   }, g).textContent = "Evidensstyrka för kausal tolkning";
 
-  const positions = computePositions(chartData, y);
+  const positions = computePositions(plottedData, y);
 
   // Bubbles
-  chartData.forEach((d, i) => {
+  plottedData.forEach((d, i) => {
     const px = x(d.d);
     const py = y(positions[i]);
     const err = tierErr[d.tier] ?? 0.15;
@@ -216,8 +237,9 @@ function renderChart() {
 
     point.addEventListener("mousemove", e => showTooltip(e, d));
     point.addEventListener("mouseleave", hideTooltip);
-    if (d.info && d.tier <= 2) {
+    if (d.info) {
       point.addEventListener("click", () => showInfoModal(d));
+      makeAccessible(point, d);
     }
 
     const labelX = d.d > 0.52 ? px - r - 8 : px + r + 8;
@@ -227,12 +249,13 @@ function renderChart() {
       x:labelX,
       y:py+4,
       "text-anchor":anchor,
-      class: d.info && d.tier <= 2 ? "label clickable-label" : "label"
+      class: d.info ? "label clickable-label" : "label"
     }, g);
     labelEl.textContent = label;
 
-    if (d.info && d.tier <= 2) {
+    if (d.info) {
       labelEl.addEventListener("click", () => showInfoModal(d));
+      makeAccessible(labelEl, d);
     }
   });
 }
@@ -241,9 +264,10 @@ function showTooltip(e, d) {
   tooltip.hidden = false;
   tooltip.innerHTML = `
     <strong>${d.method}</strong>
-    <div>d/g ≈ ${d.d.toFixed(2)}</div>
+    <div>d/g ≈ ${effectText(d)}</div>
     <div>Tier: ${d.tier} – stöd för kausal tolkning</div>
-    <div>Studier: cirka ${d.studies}</div>
+    <div>Studier: ${d.studies ?? "ej angivet"} (se underlag i informationsrutan)</div>
+    <div>${d.perspective || ""}</div>
     <div>Typ: ${d.type}</div>
     <div>${d.note}</div>
     <div>Status: ${d.valueStatusShort || "Ej klassad"}</div><div>Källa: ${d.source}</div>
@@ -261,16 +285,18 @@ function renderTable() {
   chartData.forEach(d => {
     const tr = document.createElement("tr");
     tr.innerHTML = `
-      <td>${d.method}</td>
-      <td>${d.d.toFixed(3)}</td>
-      <td>${d.tier}</td>
-      <td>${d.studies}</td>
+      <td>${d.info ? `<button type="button" class="method-link">${d.method}</button>` : d.method}${d.perspective ? `<br><small>${d.perspective}</small>` : ""}</td>
+      <td>${effectText(d, 3)}</td>
+      <td>${d.tier ?? "Ej tillämpligt"}</td>
+      <td>${d.studies ?? "Ej angivet"}</td>
       <td>${d.type}</td>
       <td>${d.valueStatusShort || ""}</td>
       <td>${d.note}</td>
-      <td>${d.source}</td>
+      <td>${sourceHTML(d)}</td>
     `;
     tbody.appendChild(tr);
+    const button = tr.querySelector("button");
+    if (button) button.addEventListener("click", () => showInfoModal(d));
   });
 }
 
@@ -284,3 +310,28 @@ if (heightRange) {
 
 renderChart();
 renderTable();
+
+const unplotted = document.getElementById('unplottedMethods');
+unplotted.innerHTML = '<h3>Metoder och begrepp utan valt jämförbart d/g</h3><p>Dessa ingår i evidenskartan, men placeras inte på effektaxeln. Klicka för att läsa om underlaget. Saknat värde betyder inte noll effekt.</p>';
+chartData.filter(d => !Number.isFinite(d.d)).forEach(d => {
+  const row = document.createElement('p');
+  const button = document.createElement('button');
+  button.type = 'button'; button.className = 'method-link'; button.textContent = d.method;
+  button.addEventListener('click', () => showInfoModal(d));
+  row.appendChild(button);
+  const detail = document.createElement('span');
+  detail.textContent = ` — ${d.tier == null ? "Begrepp; ej effektklassat" : "Tier " + d.tier}. ${d.outcome}.`;
+  row.appendChild(detail); unplotted.appendChild(row);
+});
+
+const conceptContainer = document.getElementById('socialCognitiveConcepts');
+['Samspel och agens', 'Självuppfattningar', 'Fyra källor till self-efficacy', 'Självreglerat lärande'].forEach(group => {
+  const heading = document.createElement('h3'); heading.textContent = group; conceptContainer.appendChild(heading);
+  chartData.filter(d => d.conceptGroup === group).forEach(d => {
+    const row = document.createElement('p');
+    const button = document.createElement('button'); button.type = 'button'; button.className = 'method-link'; button.textContent = d.method;
+    button.addEventListener('click', () => showInfoModal(d)); row.appendChild(button);
+    const summary = document.createElement('span'); summary.textContent = ' — ' + d.info;
+    row.appendChild(summary); conceptContainer.appendChild(row);
+  });
+});

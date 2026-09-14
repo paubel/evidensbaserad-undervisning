@@ -497,3 +497,7 @@ a {
   width: 30px;
   height: 30px;
 }
+
+.method-link { font: inherit; color: #0f766e; background: none; border: 0; padding: 0; text-align: left; text-decoration: underline; cursor: pointer; }
+.method-link:focus-visible, .clickable-label:focus-visible, .point:focus-visible { outline: 2px solid #1d4ed8; outline-offset: 3px; }
+#unplottedMethods { margin-top: 24px; }
