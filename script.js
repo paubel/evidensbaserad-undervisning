@@ -117,17 +117,22 @@ document.addEventListener("keydown", (event) => {
 function renderChart() {
   svg.innerHTML = `
     <title id="chartTitle">Evidenskarta över pedagogiska metoder</title>
-    <desc id="chartDesc">Graf där x-axeln visar ungefärlig effektstorlek och y-axeln visar evidensnivå.</desc>
+    <desc id="chartDesc">Graf med klickbara begreppsnoder utan effektvärde överst och effektpunkter på d/g- och Tier-axlarna nedanför.</desc>
   `;
 
   // Samma layout som tidigare, men högre SVG.
   const width = 1280;
   const height = currentChartHeight;
+  const conceptGroups = [
+    {title: 'Socialkognitiva perspektiv', items: chartData.filter(d => !Number.isFinite(d.d) && (d.perspective || '').includes('Socialkognitiva'))},
+    {title: 'Övriga poster utan jämförbart effektvärde', items: chartData.filter(d => !Number.isFinite(d.d) && !(d.perspective || '').includes('Socialkognitiva'))}
+  ];
+  const conceptHeight = 130 + conceptGroups.reduce((sum, group) => sum + 46 + Math.ceil(group.items.length / 2) * 64, 0);
   const margin = {top: 50, right: 64, bottom: 130, left: 300};
   const innerW = width - margin.left - margin.right;
   const innerH = height - margin.top - margin.bottom;
 
-  svg.setAttribute("viewBox", `0 0 ${width} ${height}`);
+  svg.setAttribute("viewBox", `0 0 ${width} ${height + conceptHeight}`);
 
   const xMin = -0.65, xMax = 0.95;
   const yMin = 0.5, yMax = 6.95;
@@ -143,7 +148,30 @@ function renderChart() {
     return el;
   };
 
-  const g = make("g");
+  // Begreppen är noder i samma SVG, men ligger utanför d/g- och Tier-skalorna.
+  const conceptPanel = make('g', {'data-section': 'concepts'});
+  make('rect', {x: 8, y: 8, width: width - 16, height: conceptHeight - 20, rx: 12, fill: '#f1f5f9', stroke: '#94a3b8'}, conceptPanel);
+  make('text', {x: 28, y: 38, 'font-size': 20, 'font-weight': 700}, conceptPanel).textContent = 'Begrepp och metoder utan jämförbart d/g';
+  make('text', {x: 28, y: 64, 'font-size': 14}, conceptPanel).textContent = 'Klicka på en nod. Placeringen här anger varken effektstorlek, evidensnivå eller antal studier.';
+  let conceptY = 100;
+  conceptGroups.forEach(group => {
+    make('text', {x: 28, y: conceptY, 'font-size': 17, 'font-weight': 700}, conceptPanel).textContent = group.title;
+    group.items.forEach((d, i) => {
+      const cx = 28 + (i % 2) * 610;
+      const cy = conceptY + 18 + Math.floor(i / 2) * 64;
+      const node = make('g', {'data-method': d.method, class: 'concept-node'}, conceptPanel);
+      make('rect', {x: cx, y: cy, width: 586, height: 54, rx: 8, fill: '#ffffff', stroke: '#64748b'}, node);
+      const words = d.method.split(' '); const lines = [''];
+      words.forEach(word => {const last = lines.length - 1; if ((lines[last] + ' ' + word).trim().length > 62) lines.push(word); else lines[last] = (lines[last] + ' ' + word).trim();});
+      const label = make('text', {x: cx + 12, y: cy + 22, 'font-size': 14, fill: '#0f766e'}, node);
+      lines.forEach((line, j) => make('tspan', {x: cx + 12, dy: j === 0 ? 0 : 18}, label).textContent = line);
+      node.addEventListener('click', () => showInfoModal(d));
+      makeAccessible(node, d);
+    });
+    conceptY += 46 + Math.ceil(group.items.length / 2) * 64;
+  });
+  make('text', {x: 28, y: conceptHeight - 36, 'font-size': 14}, conceptPanel).textContent = 'Självreglerat lärande (SRL) & metakognition finns som klickbar effektpunkt i Tier 1 nedan.';
+  const g = make("g", {transform: `translate(0 ${conceptHeight})`});
 
   // Background bands
   for (let tier = 1; tier <= 6; tier++) {
@@ -310,19 +338,6 @@ if (heightRange) {
 
 renderChart();
 renderTable();
-
-const unplotted = document.getElementById('unplottedMethods');
-unplotted.innerHTML = '<h3>Metoder och begrepp utan valt jämförbart d/g</h3><p>Dessa ingår i evidenskartan, men placeras inte på effektaxeln. Klicka för att läsa om underlaget. Saknat värde betyder inte noll effekt.</p>';
-chartData.filter(d => !Number.isFinite(d.d)).forEach(d => {
-  const row = document.createElement('p');
-  const button = document.createElement('button');
-  button.type = 'button'; button.className = 'method-link'; button.textContent = d.method;
-  button.addEventListener('click', () => showInfoModal(d));
-  row.appendChild(button);
-  const detail = document.createElement('span');
-  detail.textContent = ` — ${d.tier == null ? "Begrepp; ej effektklassat" : "Tier " + d.tier}. ${d.outcome}.`;
-  row.appendChild(detail); unplotted.appendChild(row);
-});
 
 const conceptContainer = document.getElementById('socialCognitiveConcepts');
 ['Samspel och agens', 'Självuppfattningar', 'Fyra källor till self-efficacy', 'Självreglerat lärande'].forEach(group => {

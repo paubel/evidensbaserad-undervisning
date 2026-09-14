@@ -19,11 +19,11 @@
 <main class="container">
   <section class="card">
     <h2>Graf</h2>
-    <p class="small">Ändra grafens höjd med reglaget. Klicka på ett metodnamn för beskrivning och källor. Områdena används som etiketter, inte som egna effektpunkter.</p>
+    <p class="small">Begreppen syns som klickbara noder överst i grafen. Effektpunkterna finns nedanför. Ändra effektdelens höjd med reglaget. Klicka på ett metodnamn för beskrivning och källor. Områdena används som etiketter, inte som egna effektpunkter.</p>
 
     <div class="chart-controls">
       <label for="heightRange">
-        Grafhöjd:
+        Effektdelens höjd:
         <span id="heightValue">1220 px</span>
       </label>
       <input id="heightRange" type="range" min="900" max="2200" value="1220" step="20">
@@ -32,7 +32,7 @@
     <div class="chart-wrap">
       <svg id="evidenceChart" role="img" aria-labelledby="chartTitle chartDesc"></svg>
     </div>
-    <div id="unplottedMethods"></div>
+    
     <div id="tooltip" class="tooltip" hidden></div>
     <div class="bubble-explanation" aria-label="Förklaring av bubbelstorlek">
       <p><strong>Bubbelstorlek:</strong> större cirkel/diamant betyder ungefär fler studier bakom området. Detta är inte exakt för alla metoder, utan en grov indikator på mängden forskning.</p>
@@ -59,7 +59,7 @@
 <h2>Socialkognitiva perspektiv</h2>
 <p>Begreppen nedan beskriver samspel, självuppfattningar, källor till självtillit och självreglerat lärande. Klicka på namnet för förklaring, exempel och källor. Självbild och självkänsla tas med som närliggande begrepp för att tydliggöra skillnaderna.</p>
 <div id="socialCognitiveConcepts"></div>
-<p class="small">Teoretiska begrepp får ingen effektstorlek eller Tier-placering. De befintliga posterna för självtillit och SRL behåller sina underlag; deras värden avser angiven forskning, inte teoriområdet som helhet.</p>
+<p class="small">Teoretiska begrepp visas som noder i grafens övre fält, utan effektstorlek eller Tier-placering. De befintliga posterna för självtillit och SRL behåller sina underlag; deras värden avser angiven forskning, inte teoriområdet som helhet.</p>
 </section>
   <section class="grid">
     <article class="card">
@@ -81,7 +81,7 @@
     <p><strong>Nej. Alla värden i grafen är inte exakta värden direkt hämtade från forskning, och alla studier visar inte kausalitet.</strong> Grafen är ett diskussionsunderlag och en syntes. Vissa punkter ligger nära publicerade forskningssammanställningar, medan andra är mer bedömningsbaserade.</p>
 
     <p class="warning"><strong>Delmetoder, inte hela teoriområden:</strong> Version 16 skiljer mellan oguidad discovery, guidad discovery, guidad inquiry och PBL. Perspektiven är överlappande etiketter. Befintliga SoL-metoder, mastery learning och självreglering har behållits utan dubbletter. Värden från överlappande översikter ska inte adderas.</p>
-<p><strong>Olika utfall och jämförelser:</strong> Ett negativt d/g betyder sämre resultat än jämförelseundervisningen; Tier anger evidensstyrka, inte om utfallet är positivt. Beteendeeffekter och korrelationer har inte omvandlats till effekter på ämneslärande. Poster utan valt jämförbart d/g finns direkt under grafen och i datatabellen; tomt värde betyder inte noll. Nya publicerade värden är knutna till en särskild översikt och är inte universella metodkonstanter. Antalet studier kan avse hela översikten, vilket framgår i informationsrutan. Äldre uppskattningar från v15 finns kvar med sin värdestatus, inklusive PLATO.</p>
+<p><strong>Olika utfall och jämförelser:</strong> Ett negativt d/g betyder sämre resultat än jämförelseundervisningen; Tier anger evidensstyrka, inte om utfallet är positivt. Beteendeeffekter och korrelationer har inte omvandlats till effekter på ämneslärande. Poster utan valt jämförbart d/g visas som klickbara noder överst i grafen och i datatabellen; tomt värde betyder inte noll. Nya publicerade värden är knutna till en särskild översikt och är inte universella metodkonstanter. Antalet studier kan avse hela översikten, vilket framgår i informationsrutan. Äldre uppskattningar från v15 finns kvar med sin värdestatus, inklusive PLATO.</p>
     <p><strong>Tillägg i version 17 (14 september 2026):</strong> Socialkognitiva begrepp har lagts till. Tom Tier på en begreppspost betyder att effektklassificering inte är tillämplig, inte att begreppet saknar forskning. De fyra källorna till self-efficacy är mekanismer, inte fyra fristående insatser vars effekter kan adderas.</p>
 <div class="status-grid">
       <article class="status-card status-direct">
