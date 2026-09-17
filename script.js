@@ -81,6 +81,7 @@ function showInfoModal(d) {
     <dl class="modal-facts">
       <dt>Ungefärlig effektstorlek</dt>
       <dd>${Number.isFinite(d.d) ? "d/g ≈ " + effectText(d) : "Inget jämförbart d/g valt"}</dd>
+      ${d.pdfPages ? `<dt>Koppling till PDF</dt><dd>Boksidor ${d.pdfPages}. ${d.pdfContext}</dd>` : ""}
       <dt>Perspektiv</dt><dd>${d.perspective || "Ej kategoriserat"}</dd>
       <dt>Utfall och jämförelse</dt><dd>${d.outcome || "Se kommentar"}<br>${d.comparator || "Se källan"}</dd>
       <dt>Studieunderlag</dt><dd>${d.studyCountDetail || "Antal i v15; kan vara uppskattat."}</dd>
@@ -217,11 +218,11 @@ function renderChart() {
     const px = hasEffect ? x(d.d) : margin.left + 38;
     const py = y(positions[i]);
     const err = tierErr[d.tier] ?? 0.15;
-    const r = hasEffect ? 5 + Math.sqrt(d.studies ?? 0) * 0.78 : 7;
-    const left = x(d.d - err);
-    const right = x(d.d + err);
+    const r = hasEffect && Number.isFinite(d.studies) ? 5 + Math.sqrt(d.studies) * 0.78 : 7;
+    const left = x(d.ciLow ?? (d.d - err));
+    const right = x(d.ciHigh ?? (d.d + err));
 
-    if (hasEffect) {
+    if (hasEffect && !d.suppressInterval) {
     make("line", {x1:left, x2:right, y1:py, y2:py, stroke:"#111827", opacity:"0.55"}, g);
     make("line", {x1:left, x2:left, y1:py-5, y2:py+5, stroke:"#111827", opacity:"0.55"}, g);
     make("line", {x1:right, x2:right, y1:py-5, y2:py+5, stroke:"#111827", opacity:"0.55"}, g);
