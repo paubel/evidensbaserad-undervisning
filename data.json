@@ -476,18 +476,20 @@
     "studies": null,
     "type": "Other",
     "perspective": "Konstruktivism",
-    "source": "Gijbels m.fl. (2005) — https://doi.org/10.3102/00346543075001027",
+    "source": "Gijbels m.fl. (2005) — https://doi.org/10.3102/00346543075001027; Dochy et al. (2003), Effects of Problem-Based Learning: A Meta-Analysis — https://doi.org/10.1016/S0959-4752(02)00025-7; Critical Thinking and Clinical Skills in PBL: Umbrella Review (2025) — https://pubmed.ncbi.nlm.nih.gov/40155947/",
     "info": "Elever utgår från ett problem, identifierar kunskapsbehov och söker samt tillämpar kunskap med handledning.",
-    "note": "Utfallet beror på vad provet mäter; översikten fann mest positiva resultat för förståelse av principer. Inget enda samlat värde väljs här.",
+    "note": "PBL är brett undersökt, särskilt i högre utbildning. Tier 3 avser det blandade underlaget för denna breda post. Resultaten varierar mellan faktakunskap, förståelse av principer och tillämpning. Kartan anger inget gemensamt d/g för dessa utfall.",
     "comparator": "PBL jämfört med konventionell undervisning",
-    "outcome": "Läranderesultat",
-    "studyCountDetail": "Studieantal anges inte i denna version.",
-    "valueStatus": "Forskningsunderlag finns; jämförbart d/g anges inte",
-    "valueStatusShort": "Ej jämförbart d/g",
-    "valueStatusDetail": "Ingen numerisk placering på d/g-axeln. Det betyder inte noll effekt eller att forskning saknas. Se utfall, jämförelse och begränsningar. Punkten visas inom grafens Tier-band i kolumnen Ej d/g. Inget numeriskt effektvärde eller konfidensintervall tillskrivs posten.",
-    "plotStatus": "Visas på sin Tier-rad vid Ej d/g; inte nolleffekt",
+    "outcome": "Ämneskunskap, begreppsförståelse och tillämpning av kunskap",
+    "studyCountDetail": "Dochy m.fl. (2003) inkluderade 43 artiklar om högre utbildning. Det är antalet i den översikten.",
+    "valueStatus": "Publicerade utfallsskattningar",
+    "valueStatusShort": "Publicerade utfallsskattningar",
     "classificationNote": "I den etablerade PBL-traditionen bygger elever förståelse genom att aktivera förkunskaper och arbeta med autentiska problem i grupper. Det ger en grund för den konstruktivistiska etiketten.",
-    "classificationSources": "Hmelo-Silver (2004), Problem-Based Learning: What and How Do Students Learn? — https://doi.org/10.1023/B:EDPR.0000034022.16470.f3; Schmidt, Rotgans & Yew (2011), The Process of Problem-Based Learning — https://pubmed.ncbi.nlm.nih.gov/21752076/; Gijbels et al. (2005), Effects of Problem-Based Learning — https://doi.org/10.3102/00346543075001027"
+    "classificationSources": "Hmelo-Silver (2004), Problem-Based Learning: What and How Do Students Learn? — https://doi.org/10.1023/B:EDPR.0000034022.16470.f3; Schmidt, Rotgans & Yew (2011), The Process of Problem-Based Learning — https://pubmed.ncbi.nlm.nih.gov/21752076/; Gijbels et al. (2005), Effects of Problem-Based Learning — https://doi.org/10.3102/00346543075001027",
+    "effectSummary": "Dochy m.fl. (2003): kunskapsmått −0,22 och tillämpning +0,46. Kunskapsresultatet är känsligt för urvalet.",
+    "effectRangeLow": -0.223,
+    "effectRangeHigh": 0.46,
+    "studySetting": "education"
   },
   {
     "method": "Peer instruction",
@@ -572,7 +574,8 @@
     "type": "Other",
     "note": "Studier undersöker samband mellan relationer, engagemang och prestation.",
     "source": "Roorda m.fl.; Quin m.fl.; Roorda et al. (2011), Teacher–Student Relationships, Engagement and Achievement: A Meta-Analysis — https://doi.org/10.3102/0034654311421793",
-    "evidenceScope": "Empiriskt undersökt samband eller process"
+    "evidenceScope": "Empiriskt undersökt samband eller process",
+    "backgroundUse": "Förstå lärande och elevers erfarenheter"
   },
   {
     "method": "Relationskompetens",
@@ -582,7 +585,8 @@
     "type": "Other",
     "note": "Observationer beskriver hur lärares relationella kompetens kommer till uttryck.",
     "source": "Relationsforskning; Roorda et al. (2011), Teacher–Student Relationships, Engagement and Achievement: A Meta-Analysis — https://doi.org/10.3102/0034654311421793",
-    "evidenceScope": "Empiriskt undersökt samband eller process"
+    "evidenceScope": "Empiriskt undersökt samband eller process",
+    "backgroundUse": "Förstå lärande och elevers erfarenheter"
   },
   {
     "method": "Elevinflytande",
@@ -592,7 +596,8 @@
     "type": "Other",
     "note": "Underlaget här beskriver samband mellan elevinflytande och elevutfall.",
     "source": "Blandade studier",
-    "evidenceScope": "Empiriskt undersökt samband eller process"
+    "evidenceScope": "Empiriskt undersökt samband eller process",
+    "backgroundUse": "Förstå lärande och elevers erfarenheter"
   },
   {
     "method": "Entreprenöriellt lärande",
@@ -852,7 +857,8 @@
     "valueStatusDetail": "Ingen numerisk placering på d/g-axeln. Det betyder inte noll effekt eller att forskning saknas. Se utfall, jämförelse och begränsningar. Punkten visas inom grafens Tier-band i kolumnen Ej d/g. Inget numeriskt effektvärde eller konfidensintervall tillskrivs posten.",
     "plotStatus": "Visas på sin Tier-rad vid Ej d/g; inte nolleffekt",
     "classificationNote": "Token economy bygger på att symboliska belöningar följer observerbara målbeteenden. Det är en tillämpning av operant förstärkning och tillämpad beteendeanalys.",
-    "classificationSources": "Kim et al. (2022), Systematic Review and Meta-Analysis of Token Economy Practices — https://pubmed.ncbi.nlm.nih.gov/34784784/; Maggin et al. (2011), Token Economies as a Classroom Management Tool — https://www.sciencedirect.com/science/article/pii/S0022440511000495"
+    "classificationSources": "Kim et al. (2022), Systematic Review and Meta-Analysis of Token Economy Practices — https://pubmed.ncbi.nlm.nih.gov/34784784/; Maggin et al. (2011), Token Economies as a Classroom Management Tool — https://www.sciencedirect.com/science/article/pii/S0022440511000495",
+    "effectSummary": "Metaanalyser rapporterar bland annat utfall från single-case-design för klassrumsbeteende. De läggs inte på samma d/g-axel som jämförelser mellan grupper."
   },
   {
     "method": "PBIS / skolövergripande positivt beteendestöd",
@@ -872,7 +878,9 @@
     "valueStatusDetail": "Ingen numerisk placering på d/g-axeln. Det betyder inte noll effekt eller att forskning saknas. Se utfall, jämförelse och begränsningar. Punkten visas inom grafens Tier-band i kolumnen Ej d/g. Inget numeriskt effektvärde eller konfidensintervall tillskrivs posten.",
     "plotStatus": "Visas på sin Tier-rad vid Ej d/g; inte nolleffekt",
     "classificationNote": "PBIS har rötter i tillämpad beteendeanalys och organiseras som ett skolövergripande stödsystem. Det motiverar både ett forskningsperspektiv och ett organisatoriskt tema.",
-    "classificationSources": "Bradshaw, Mitchell & Leaf (2010), Schoolwide Positive Behavioral Interventions and Supports — https://doi.org/10.1177/1098300709334798; Sugai & Horner (2002), The Evolution of Discipline Practices: School-Wide Positive Behavior Supports — https://doi.org/10.1300/J019V24N01_03"
+    "classificationSources": "Bradshaw, Mitchell & Leaf (2010), Schoolwide Positive Behavioral Interventions and Supports — https://doi.org/10.1177/1098300709334798; Sugai & Horner (2002), The Evolution of Discipline Practices: School-Wide Positive Behavior Supports — https://doi.org/10.1300/J019V24N01_03",
+    "effectSummary": "Den klusterrandomiserade studien på 37 skolor fann ingen statistiskt säkerställd förbättring på läs- eller matematikprov. Beteende och skolresultat är separata utfall. Inget jämförbart d/g har valts.",
+    "studySetting": "education"
   },
   {
     "method": "Kognitiv modellering / tänka högt",
@@ -894,7 +902,8 @@
     "pdfPages": "82–85",
     "pdfContext": "Läraren visar hur texten kan läsas och bearbetas, varefter eleven arbetar mer självständigt.",
     "classificationNote": "Här avses Schunks studie där en modell visar sin strategi och elevens tilltro till sin förmåga mäts. Den socialkognitiva etiketten gäller just den operationaliseringen av tänk-högt-modellering.",
-    "classificationSources": "Schunk (1981), Modeling and Attributional Effects on Children’s Achievement — https://libres.uncg.edu/ir/uncg/f/D_Schunk_Modeling_1981.pdf; Bandura (2001), Social Cognitive Theory: An Agentic Perspective — https://doi.org/10.1146/annurev.psych.52.1.1"
+    "classificationSources": "Schunk (1981), Modeling and Attributional Effects on Children’s Achievement — https://libres.uncg.edu/ir/uncg/f/D_Schunk_Modeling_1981.pdf; Bandura (2001), Social Cognitive Theory: An Agentic Perspective — https://doi.org/10.1146/annurev.psych.52.1.1",
+    "effectSummary": "Inget verifierat standardiserat värde valt för det exakta upplägget. Se underlag och källor."
   },
   {
     "method": "Observationslärande / kamratmodell",
@@ -914,7 +923,8 @@
     "valueStatusDetail": "Ingen numerisk placering på d/g-axeln. Det betyder inte noll effekt eller att forskning saknas. Se utfall, jämförelse och begränsningar. Punkten visas inom grafens Tier-band i kolumnen Ej d/g. Inget numeriskt effektvärde eller konfidensintervall tillskrivs posten.",
     "plotStatus": "Visas på sin Tier-rad vid Ej d/g; inte nolleffekt",
     "classificationNote": "Eleven observerar en kamrat som modell. Studierna prövar hur observation påverkar tilltro och färdighet. Båda är centrala i den socialkognitiva förklaringen.",
-    "classificationSources": "Schunk & Hanson (1985), Peer Models: Influence on Children’s Self-Efficacy and Achievement — https://libres.uncg.edu/ir/uncg/f/D_Schunk_Peer_1985.pdf; Bandura (2001), Social Cognitive Theory: An Agentic Perspective — https://doi.org/10.1146/annurev.psych.52.1.1"
+    "classificationSources": "Schunk & Hanson (1985), Peer Models: Influence on Children’s Self-Efficacy and Achievement — https://libres.uncg.edu/ir/uncg/f/D_Schunk_Peer_1985.pdf; Bandura (2001), Social Cognitive Theory: An Agentic Perspective — https://doi.org/10.1146/annurev.psych.52.1.1",
+    "effectSummary": "Inget verifierat standardiserat värde valt för det exakta upplägget. Se underlag och källor."
   },
   {
     "method": "Självtillit / self-efficacy",
@@ -928,7 +938,9 @@
     "note": "Översikten undersöker samband mellan upplevd förmåga och akademisk prestation.",
     "studyCountDetail": "59 studier i översikten; huvudsakligen korrelationsunderlag.",
     "conceptGroup": "Självuppfattningar",
-    "evidenceScope": "Empiriskt undersökt samband eller process"
+    "evidenceScope": "Empiriskt undersökt samband eller process",
+    "backgroundUse": "Förstå lärande och elevers erfarenheter",
+    "relatedPractices": "Kognitiv modellering / tänka högt; Observationslärande / kamratmodell"
   },
   {
     "method": "Triarkisk ömsesidig kausalitet / triadisk reciprocitet",
@@ -942,7 +954,8 @@
     "source": "Bandura (2001), Social Cognitive Theory: An Agentic Perspective — https://doi.org/10.1146/annurev.psych.52.1.1",
     "studyCountDetail": "Källorna förklarar begreppet; inget studieantal har sammanställts här.",
     "conceptGroup": "Samspel och agens",
-    "evidenceScope": "Teoretiskt, analytiskt eller metodologiskt ramverk"
+    "evidenceScope": "Teoretiskt, analytiskt eller metodologiskt ramverk",
+    "backgroundUse": "Förstå lärande och elevers erfarenheter"
   },
   {
     "method": "Agens / handlingsförmåga",
@@ -956,7 +969,8 @@
     "source": "Bandura (2001), Social Cognitive Theory: An Agentic Perspective — https://doi.org/10.1146/annurev.psych.52.1.1",
     "studyCountDetail": "Källorna förklarar begreppet; inget studieantal har sammanställts här.",
     "conceptGroup": "Samspel och agens",
-    "evidenceScope": "Teoretiskt, analytiskt eller metodologiskt ramverk"
+    "evidenceScope": "Teoretiskt, analytiskt eller metodologiskt ramverk",
+    "backgroundUse": "Förstå lärande och elevers erfarenheter"
   },
   {
     "method": "Självbild / self-concept",
@@ -969,7 +983,8 @@
     "source": "Bong & Skaalvik (2003), Academic Self-Concept and Self-Efficacy — https://doi.org/10.1023/A:1021302408382; Huang (2011), Self-concept and academic achievement: A meta-analysis of longitudinal relations — https://www.sciencedirect.com/science/article/pii/S0022440511000537",
     "studyCountDetail": "Källorna förklarar begreppet; inget studieantal har sammanställts här.",
     "conceptGroup": "Självuppfattningar",
-    "evidenceScope": "Empiriskt undersökt samband eller process"
+    "evidenceScope": "Empiriskt undersökt samband eller process",
+    "backgroundUse": "Förstå lärande och elevers erfarenheter"
   },
   {
     "method": "Självkänsla / self-esteem",
@@ -982,7 +997,8 @@
     "source": "Baumeister m.fl. (2003), Does High Self-Esteem Cause Better Performance? — https://doi.org/10.1111/1529-1006.01431",
     "studyCountDetail": "Källorna förklarar begreppet; inget studieantal har sammanställts här.",
     "conceptGroup": "Självuppfattningar",
-    "evidenceScope": "Empiriskt undersökt samband eller process"
+    "evidenceScope": "Empiriskt undersökt samband eller process",
+    "backgroundUse": "Förstå lärande och elevers erfarenheter"
   },
   {
     "method": "Bemästringserfarenhet / mastery experience",
@@ -996,7 +1012,8 @@
     "source": "Bandura (1977), Self-efficacy: Toward a unifying theory of behavioral change — https://doi.org/10.1037/0033-295X.84.2.191; Unique effects and moderators of effects of sources on self-efficacy (2017) — https://pubmed.ncbi.nlm.nih.gov/29154576/",
     "studyCountDetail": "Källorna förklarar begreppet; inget studieantal har sammanställts här.",
     "conceptGroup": "Fyra källor till self-efficacy",
-    "evidenceScope": "Empiriskt undersökt samband eller process"
+    "evidenceScope": "Empiriskt undersökt samband eller process",
+    "backgroundUse": "Förstå lärande och elevers erfarenheter"
   },
   {
     "method": "Ställföreträdande erfarenheter / vicarious experience",
@@ -1010,7 +1027,9 @@
     "source": "Bandura (1977), Self-efficacy: Toward a unifying theory of behavioral change — https://doi.org/10.1037/0033-295X.84.2.191; Unique effects and moderators of effects of sources on self-efficacy (2017) — https://pubmed.ncbi.nlm.nih.gov/29154576/",
     "studyCountDetail": "Källorna förklarar begreppet; inget studieantal har sammanställts här.",
     "conceptGroup": "Fyra källor till self-efficacy",
-    "evidenceScope": "Empiriskt undersökt samband eller process"
+    "evidenceScope": "Empiriskt undersökt samband eller process",
+    "backgroundUse": "Förstå lärande och elevers erfarenheter",
+    "relatedPractices": "Observationslärande / kamratmodell"
   },
   {
     "method": "Social övertalning / verbal persuasion",
@@ -1024,7 +1043,8 @@
     "source": "Bandura (1977), Self-efficacy: Toward a unifying theory of behavioral change — https://doi.org/10.1037/0033-295X.84.2.191; Unique effects and moderators of effects of sources on self-efficacy (2017) — https://pubmed.ncbi.nlm.nih.gov/29154576/",
     "studyCountDetail": "Källorna förklarar begreppet; inget studieantal har sammanställts här.",
     "conceptGroup": "Fyra källor till self-efficacy",
-    "evidenceScope": "Empiriskt undersökt samband eller process"
+    "evidenceScope": "Empiriskt undersökt samband eller process",
+    "backgroundUse": "Förstå lärande och elevers erfarenheter"
   },
   {
     "method": "Fysiologisk och emotionell arousal",
@@ -1038,7 +1058,8 @@
     "source": "Bandura (1977), Self-efficacy: Toward a unifying theory of behavioral change — https://doi.org/10.1037/0033-295X.84.2.191; Unique effects and moderators of effects of sources on self-efficacy (2017) — https://pubmed.ncbi.nlm.nih.gov/29154576/; Jamieson m.fl. (2016) — https://doi.org/10.1177/1948550616644656",
     "studyCountDetail": "Källorna förklarar begreppet; inget studieantal har sammanställts här.",
     "conceptGroup": "Fyra källor till self-efficacy",
-    "evidenceScope": "Empiriskt undersökt samband eller process"
+    "evidenceScope": "Empiriskt undersökt samband eller process",
+    "backgroundUse": "Förstå lärande och elevers erfarenheter"
   },
   {
     "method": "Didaktiska triangeln / didaktisk lästriangel",
@@ -1054,7 +1075,8 @@
     "pdfContext": "Identifierat i bokutdraget; evidensbedömningen är en separat granskning, inte ett resultat från boken.",
     "studyCountDetail": "Bokutdraget redovisar ingen effektstudie av denna modell.",
     "addedVersion": 20,
-    "evidenceScope": "Teoretiskt, analytiskt eller metodologiskt ramverk"
+    "evidenceScope": "Teoretiskt, analytiskt eller metodologiskt ramverk",
+    "backgroundUse": "Planera och utforma undervisning"
   },
   {
     "method": "Närmaste utvecklingszonen / ZPD",
@@ -1070,7 +1092,9 @@
     "pdfContext": "Identifierat i bokutdraget; evidensbedömningen är en separat granskning, inte ett resultat från boken.",
     "studyCountDetail": "Bokutdraget redovisar ingen effektstudie av denna modell.",
     "addedVersion": 20,
-    "evidenceScope": "Teoretiskt, analytiskt eller metodologiskt ramverk"
+    "evidenceScope": "Teoretiskt, analytiskt eller metodologiskt ramverk",
+    "backgroundUse": "Planera och utforma undervisning",
+    "relatedPractices": "Lärarstöttning / scaffolding med avtrappat stöd; Ömsesidig undervisning / reciprocal teaching"
   },
   {
     "method": "Läsförlopp: före–under–efter",
@@ -1094,7 +1118,8 @@
     "addedVersion": 20,
     "suppressInterval": true,
     "classificationNote": "Indelningen före, under och efter används här för läsning. Handboken beskriver det lokala upplägget, medan läsforskningen behandlar centrala delar som förförståelse och uppföljning.",
-    "classificationSources": "Hallesson & Visén, Att arbeta med yrkes- och ämnestexter i gymnasieskolan, kapitel 4, s. 79–85.; IES, Improving Adolescent Literacy — https://ies.ed.gov/ncee/wwc/PracticeGuide/8; Supporting Students’ Knowledge Activation Before, During, and After Reading — https://doi.org/10.1002/trtr.2322"
+    "classificationSources": "Hallesson & Visén, Att arbeta med yrkes- och ämnestexter i gymnasieskolan, kapitel 4, s. 79–85.; IES, Improving Adolescent Literacy — https://ies.ed.gov/ncee/wwc/PracticeGuide/8; Supporting Students’ Knowledge Activation Before, During, and After Reading — https://doi.org/10.1002/trtr.2322",
+    "effectSummary": "Inget verifierat standardiserat värde valt för det namngivna upplägget. Resultat för närliggande program kan gälla andra insatser."
   },
   {
     "method": "Lärarstöttning / scaffolding med avtrappat stöd",
@@ -1118,7 +1143,8 @@
     "addedVersion": 20,
     "suppressInterval": true,
     "classificationNote": "Lärarstöttning i denna forskningslinje bygger på samspel, anpassning, gradvis avtrappning och ökande elevansvar. Det motiverar både sociokulturellt perspektiv och undervisningsstöd.",
-    "classificationSources": "Wood, Bruner & Ross (1976), The Role of Tutoring in Problem Solving — https://doi.org/10.1111/j.1469-7610.1976.tb00381.x; van de Pol, Volman & Beishuizen (2010), Scaffolding in Teacher–Student Interaction — https://doi.org/10.1007/s10648-010-9127-6; van de Pol et al. (2015), The Effects of Scaffolding in the Classroom — https://doi.org/10.1007/s11251-015-9351-z"
+    "classificationSources": "Wood, Bruner & Ross (1976), The Role of Tutoring in Problem Solving — https://doi.org/10.1111/j.1469-7610.1976.tb00381.x; van de Pol, Volman & Beishuizen (2010), Scaffolding in Teacher–Student Interaction — https://doi.org/10.1007/s10648-010-9127-6; van de Pol et al. (2015), The Effects of Scaffolding in the Classroom — https://doi.org/10.1007/s11251-015-9351-z",
+    "effectSummary": "Klassrumsstudien skattar effekter med flernivåmodeller och redovisar bland annat förklarad varians. Resultatet beror på kombinationen av anpassat stöd och självständig arbetstid. Ingen omräkning till d/g har valts."
   },
   {
     "method": "Ämnesspecifik litteracitet / disciplinary literacy",
@@ -1134,7 +1160,9 @@
     "pdfContext": "Identifierat i bokutdraget; evidensbedömningen är en separat granskning, inte ett resultat från boken.",
     "studyCountDetail": "RAISE: 10 173 elever i årskurs 9–12 enligt WWC. Det är ett programexempel, inte antal studier av hela perspektivet.",
     "addedVersion": 20,
-    "evidenceScope": "Teoretiskt, analytiskt eller metodologiskt ramverk"
+    "evidenceScope": "Teoretiskt, analytiskt eller metodologiskt ramverk",
+    "backgroundUse": "Planera och utforma undervisning",
+    "relatedPractices": "Explicit undervisning om sakprosans textstruktur; Skriva om läst text / writing to read"
   },
   {
     "method": "Explicit undervisning om sakprosans textstruktur",
@@ -1188,7 +1216,7 @@
   },
   {
     "method": "Skriva om läst text / writing to read",
-    "d": null,
+    "d": 0.4,
     "tier": 3,
     "studies": null,
     "type": "Utbildningsforskning",
@@ -1201,14 +1229,14 @@
     "outcome": "Läsförståelse.",
     "comparator": "Skrivaktiviteter kopplade till läst text mot respektive studies kontrollvillkor.",
     "studyCountDetail": "Metaanalys av experimentella och kvasiexperimentella skrivinsatser; inget studietal tillskrivs den här breda posten.",
-    "valueStatus": "Bedömd evidensnivå; inget jämförbart d/g",
-    "valueStatusShort": "Tier-bedömning / d saknas",
-    "valueStatusDetail": "Tier 3: metaanalysen sammanför experiment och kvasiexperiment och stödjer skrivande om text för läsförståelse. Deluppgifter och utfall varierar; inget gemensamt d/g väljs här. Detta val innebär inte att numeriska resultat saknas i forskningen.",
-    "plotStatus": "Visas i grafens Tier-band; Ej d/g betyder inte nolleffekt.",
+    "valueStatus": "Publicerade utfallsskattningar",
+    "valueStatusShort": "Publicerade utfallsskattningar",
     "addedVersion": 20,
     "suppressInterval": true,
     "classificationNote": "Här skriver elever om läst text för att förbättra förståelsen av den. Det språkliga utfallet är läsförståelse, vilket avgränsar posten från skrivande för att lära ämnesinnehåll.",
-    "classificationSources": "Graham & Hebert (2011), Writing to Read: A Meta-Analysis — https://doi.org/10.17763/haer.81.4.t2k0m13756113566; IES, Improving Adolescent Literacy — https://ies.ed.gov/ncee/wwc/PracticeGuide/8"
+    "classificationSources": "Graham & Hebert (2011), Writing to Read: A Meta-Analysis — https://doi.org/10.17763/haer.81.4.t2k0m13756113566; IES, Improving Adolescent Literacy — https://ies.ed.gov/ncee/wwc/PracticeGuide/8",
+    "effectSummary": "Graham & Hebert: skrivande om läst text, läsförståelse på normerade test (0,40).",
+    "studySetting": "education"
   },
   {
     "method": "Explicit begrepps- och ordförrådsundervisning / explicit vocabulary instruction",
@@ -1217,11 +1245,16 @@
     "studies": null,
     "type": "Utbildningsforskning",
     "info": "Undervisningen kombinerar definitioner, exempel och aktiv bearbetning av undervisade ord. Översikten ger stöd för förståelse av texter med målord. Överföringen till generell läsförståelse är osäkrare.",
-    "source": "Wright & Cervetti (2017) https://doi.org/10.1002/rrq.163",
+    "source": "Wright & Cervetti (2017) https://doi.org/10.1002/rrq.163; Elleman et al. (2009) — https://doi.org/10.1080/19345740802539200",
     "perspective": "Språkutveckling",
-    "valueStatus": "Preliminär Tier-bedömning; jämförbart d/g har inte valts",
+    "valueStatus": "Publicerade utfallsskattningar",
     "classificationNote": "Målorden och förståelse av texter som innehåller dem är direkta språkliga utfall. Översikterna behandlar explicit ordförrådsundervisning.",
-    "classificationSources": "Wright & Cervetti (2017), Vocabulary Instruction and Text Comprehension — https://doi.org/10.1002/rrq.163; Elleman et al. (2009), The Impact of Vocabulary Instruction on Passage-Level Comprehension — https://doi.org/10.1080/19345740802539200"
+    "classificationSources": "Wright & Cervetti (2017), Vocabulary Instruction and Text Comprehension — https://doi.org/10.1002/rrq.163; Elleman et al. (2009), The Impact of Vocabulary Instruction on Passage-Level Comprehension — https://doi.org/10.1080/19345740802539200",
+    "effectRangeLow": 0.1,
+    "effectRangeHigh": 0.5,
+    "effectSummary": "Elleman m.fl. (2009): standardiserade läsförståelsetest 0,10 och forskarskapade test 0,50.",
+    "valueStatusShort": "Publicerade utfallsskattningar",
+    "studySetting": "education"
   },
   {
     "method": "Explicit undervisning i skrivstrategier / writing strategy instruction",
@@ -1230,50 +1263,67 @@
     "studies": null,
     "type": "Utbildningsforskning",
     "info": "Läraren modellerar strategier för att planera, skriva och revidera, följt av vägledd övning. Metaanalysen gäller skrivutfall i årskurs 6–12 och omfattar olika upplägg.",
-    "source": "Graham et al. (2023) https://doi.org/10.1037/edu0000819",
+    "source": "Graham et al. (2023) https://doi.org/10.1037/edu0000819; Graham et al. (2025) — https://escholarship.org/uc/item/9qw34780",
     "perspective": "Språkutveckling",
-    "valueStatus": "Preliminär Tier-bedömning; jämförbart d/g har inte valts",
+    "valueStatus": "Publicerade utfallsskattningar",
     "classificationNote": "Studierna gäller explicit undervisning i strategier för skrivprocessen. Skrivkvalitet är det centrala utfallet. Inom kategorin ingår flera olika strategimodeller.",
-    "classificationSources": "Graham et al. (2023), A Meta-Analysis of Writing Treatments for Students in Grades 6–12 — https://escholarship.org/uc/item/3hm2v7j8; Graham et al. (2025), Effective Writing Instruction for Students in Grades 6 to 12 — https://escholarship.org/uc/item/9qw34780; IES (2016), Teaching Secondary Students to Write Effectively — https://ies.ed.gov/ncee/wwc/PracticeGuide/22"
+    "classificationSources": "Graham et al. (2023), A Meta-Analysis of Writing Treatments for Students in Grades 6–12 — https://escholarship.org/uc/item/3hm2v7j8; Graham et al. (2025), Effective Writing Instruction for Students in Grades 6 to 12 — https://escholarship.org/uc/item/9qw34780; IES (2016), Teaching Secondary Students to Write Effectively — https://ies.ed.gov/ncee/wwc/PracticeGuide/22",
+    "effectRangeLow": 0.51,
+    "effectRangeHigh": 0.76,
+    "effectSummary": "Skrivutfall i årskurs 6–12: 0,51 för strategier utan SRSD i det striktare urvalet (2025) och 0,76 för den bredare strategikategorin (2023). Urvalen överlappar.",
+    "valueStatusShort": "Publicerade utfallsskattningar",
+    "studySetting": "education"
   },
   {
     "method": "Självreglerad skrivstrategiutveckling / SRSD",
-    "d": null,
+    "d": 0.84,
     "tier": 3,
     "studies": null,
     "type": "Utbildningsforskning",
     "info": "En strukturerad skrivmodell som kombinerar modellering och vägledd övning med mål, självövervakning och gradvis ansvar. Skrivutfall och jämförelser varierar i underlaget.",
     "source": "Graham et al. (2025) https://escholarship.org/uc/item/9qw34780",
     "perspective": "Språkutveckling",
-    "valueStatus": "Preliminär Tier-bedömning; jämförbart d/g har inte valts",
+    "valueStatus": "Publicerade utfallsskattningar",
     "classificationNote": "SRSD är en avgränsad modell för explicit skrivstrategiundervisning och självreglering. Modellens utvecklare beskriver en integration av flera teorier. Etiketten avser det direkta forskningsfältet i posten, skrivundervisning.",
-    "classificationSources": "Harris (2024), The Self-Regulated Strategy Development Instructional Model — https://doi.org/10.1007/s10648-024-09921-x; Graham et al. (2025), Effective Writing Instruction for Students in Grades 6 to 12 — https://escholarship.org/uc/item/9qw34780; Harris, Graham & Mason (2006), Improving the Writing, Knowledge, and Motivation of Struggling Young Writers — https://doi.org/10.3102/00028312043002295"
+    "classificationSources": "Harris (2024), The Self-Regulated Strategy Development Instructional Model — https://doi.org/10.1007/s10648-024-09921-x; Graham et al. (2025), Effective Writing Instruction for Students in Grades 6 to 12 — https://escholarship.org/uc/item/9qw34780; Harris, Graham & Mason (2006), Improving the Writing, Knowledge, and Motivation of Struggling Young Writers — https://doi.org/10.3102/00028312043002295",
+    "effectSummary": "Graham m.fl. (2025): SRSD och skrivutfall i årskurs 6–12, effektstorlek 0,84.",
+    "suppressInterval": true,
+    "valueStatusShort": "Publicerade utfallsskattningar",
+    "studySetting": "education"
   },
   {
     "method": "Modelltexter / model texts",
-    "d": null,
+    "d": 0.46,
     "tier": 3,
     "studies": null,
     "type": "Utbildningsforskning",
     "info": "Elever analyserar hur förebildstexter fungerar och använder drag från dem i eget skrivande. Syntesen gäller skrivresultat och omfattar olika sätt att arbeta med förebilder.",
     "source": "Graham et al. (2023) https://doi.org/10.1037/edu0000819",
     "perspective": "Språkutveckling",
-    "valueStatus": "Preliminär Tier-bedömning; jämförbart d/g har inte valts",
+    "valueStatus": "Publicerade utfallsskattningar",
     "classificationNote": "Översikterna behandlar analys och efterlikning av goda modelltexter som skrivundervisning. Posten avser modelltexterna och deras skrivutfall.",
-    "classificationSources": "Graham et al. (2023), A Meta-Analysis of Writing Treatments for Students in Grades 6–12 — https://escholarship.org/uc/item/3hm2v7j8; Graham et al. (2025), Effective Writing Instruction for Students in Grades 6 to 12 — https://escholarship.org/uc/item/9qw34780; IES (2016), Teaching Secondary Students to Write Effectively — https://ies.ed.gov/ncee/wwc/PracticeGuide/22"
+    "classificationSources": "Graham et al. (2023), A Meta-Analysis of Writing Treatments for Students in Grades 6–12 — https://escholarship.org/uc/item/3hm2v7j8; Graham et al. (2025), Effective Writing Instruction for Students in Grades 6 to 12 — https://escholarship.org/uc/item/9qw34780; IES (2016), Teaching Secondary Students to Write Effectively — https://ies.ed.gov/ncee/wwc/PracticeGuide/22",
+    "effectSummary": "Graham m.fl. (2023): efterlikna modelltexter, skrivutfall i årskurs 6–12.",
+    "suppressInterval": true,
+    "valueStatusShort": "Publicerade utfallsskattningar",
+    "studySetting": "education"
   },
   {
     "method": "Textstruktur i skrivundervisning / writing text structures",
-    "d": null,
+    "d": 0.39,
     "tier": 3,
     "studies": null,
     "type": "Utbildningsforskning",
     "info": "Läraren visar hur delar av en text fyller olika funktioner och vägleder elever i att bygga egna texter. Underlaget här gäller skrivande, medan den befintliga textstrukturposten gäller lästest.",
     "source": "Graham et al. (2023) https://doi.org/10.1037/edu0000819",
     "perspective": "Språkutveckling",
-    "valueStatus": "Preliminär Tier-bedömning; jämförbart d/g har inte valts",
+    "valueStatus": "Publicerade utfallsskattningar",
     "classificationNote": "Textstruktur ingår här i undervisning om hur elever organiserar egna texter. De aktuella översikterna avser skrivutfall.",
-    "classificationSources": "Graham et al. (2023), A Meta-Analysis of Writing Treatments for Students in Grades 6–12 — https://escholarship.org/uc/item/3hm2v7j8; Graham et al. (2025), Effective Writing Instruction for Students in Grades 6 to 12 — https://escholarship.org/uc/item/9qw34780"
+    "classificationSources": "Graham et al. (2023), A Meta-Analysis of Writing Treatments for Students in Grades 6–12 — https://escholarship.org/uc/item/3hm2v7j8; Graham et al. (2025), Effective Writing Instruction for Students in Grades 6 to 12 — https://escholarship.org/uc/item/9qw34780",
+    "effectSummary": "Graham m.fl. (2023): undervisning i textstruktur med skrivutfall i årskurs 6–12.",
+    "suppressInterval": true,
+    "valueStatusShort": "Publicerade utfallsskattningar",
+    "studySetting": "education"
   },
   {
     "method": "Skrivande för att lära / writing to learn",
@@ -1292,20 +1342,25 @@
     "studyCountDetail": "56 randomiserade eller kvasi-experimentella jämförelser i metaanalysen",
     "note": "Metaanalysen rapporterar en sammanvägd effektstorlek på 0,30. Tier 3 speglar att experiment och kvasiexperiment ingår.",
     "classificationNote": "Insatsen använder skrivande som ett redskap för att lära sig ämnesinnehåll. Metaanalysen mäter ämneskunskap i naturvetenskap, samhällsämnen och matematik. Det är en undervisningsdesign med ett annat utfall än skrivförmåga.",
-    "classificationSources": "Graham, Kiuhara & MacKay (2020), The Effects of Writing on Learning in Science, Social Studies, and Mathematics — https://doi.org/10.3102/0034654320914744; Graham & Hebert (2011), Writing to Read: A Meta-Analysis — https://doi.org/10.17763/haer.81.4.t2k0m13756113566"
+    "classificationSources": "Graham, Kiuhara & MacKay (2020), The Effects of Writing on Learning in Science, Social Studies, and Mathematics — https://doi.org/10.3102/0034654320914744; Graham & Hebert (2011), Writing to Read: A Meta-Analysis — https://doi.org/10.17763/haer.81.4.t2k0m13756113566",
+    "studySetting": "education"
   },
   {
     "method": "Skriftlig korrigerande återkoppling / written corrective feedback",
-    "d": null,
+    "d": 0.589,
     "tier": 3,
     "studies": null,
     "type": "Utbildningsforskning",
     "info": "Skriftlig respons gör ett språkligt problem synligt och ger eleven möjlighet att rätta eller revidera. Den angivna syntesen gäller precision i andraspråksskrivande. Resultaten varierar med utformning och målgrupp.",
-    "source": "Kang & Han (2015) https://doi.org/10.1111/modl.12189",
+    "source": "Kang & Han (2015) https://doi.org/10.1111/modl.12189; Efficacy of Written Corrective Feedback in Writing Instruction: A Meta-Analysis (2020) — https://tesl-ej.org/wordpress/issues/volume24/ej95/ej95a3/",
     "perspective": "Språkutveckling; Bedömning",
-    "valueStatus": "Preliminär Tier-bedömning; jämförbart d/g har inte valts",
+    "valueStatus": "Publicerat medelvärde med rapporterat konfidensintervall",
     "classificationNote": "Korrigerande respons på skrift är ett etablerat forskningsområde inom andraspråksskrivande. Den andra etiketten avser funktionen att identifiera fel och vägleda rättning i elevens text.",
-    "classificationSources": "Kang & Han (2015), Written Corrective Feedback in L2 Written Accuracy — https://doi.org/10.1111/modl.12189; How Effective Is Feedback for L1, L2, and FL Learners’ Writing? A Meta-Analysis (2024) — https://doi.org/10.1016/j.learninstruc.2024.101961; Wisniewski, Zierer & Hattie (2020), The Power of Feedback Revisited — https://doi.org/10.3389/fpsyg.2019.03087"
+    "classificationSources": "Kang & Han (2015), Written Corrective Feedback in L2 Written Accuracy — https://doi.org/10.1111/modl.12189; How Effective Is Feedback for L1, L2, and FL Learners’ Writing? A Meta-Analysis (2024) — https://doi.org/10.1016/j.learninstruc.2024.101961; Wisniewski, Zierer & Hattie (2020), The Power of Feedback Revisited — https://doi.org/10.3389/fpsyg.2019.03087",
+    "effectSummary": "Metaanalys 2020: grammatisk precision direkt efter insatsen g = 0,59 (95 % KI 0,42–0,76, 35 studier). Vid fördröjt test g = 0,57 (23 studier). Punkten avser det första utfallet.",
+    "ciLow": 0.423,
+    "ciHigh": 0.755,
+    "suppressInterval": false
   },
   {
     "method": "Morfologisk undervisning / morphological instruction",
@@ -1316,9 +1371,14 @@
     "info": "Elever får explicit undervisning om ordled och hur de bidrar till ordets betydelse eller form. Metaanalysen avser engelsk litteracitet hos skolbarn. Överföring till tekniska gymnasieämnen är en separat fråga.",
     "source": "Goodwin & Ahn (2013) https://doi.org/10.1080/10888438.2012.689791",
     "perspective": "Språkutveckling",
-    "valueStatus": "Preliminär Tier-bedömning; jämförbart d/g har inte valts",
+    "valueStatus": "Publicerade utfallsskattningar",
     "classificationNote": "Morfologisk undervisning riktar sig uttryckligen mot ordens uppbyggnad och kunskaper om morfem. Utfallen i översikterna omfattar ordförråd och litteracitet.",
-    "classificationSources": "Goodwin & Ahn (2013), A Meta-Analysis of Morphological Interventions in English — https://doi.org/10.1080/10888438.2012.689791; Colenbrander et al. (2024), The Effects of Morphological Instruction on Literacy Outcomes — https://doi.org/10.1007/s10648-024-09953-3"
+    "classificationSources": "Goodwin & Ahn (2013), A Meta-Analysis of Morphological Interventions in English — https://doi.org/10.1080/10888438.2012.689791; Colenbrander et al. (2024), The Effects of Morphological Instruction on Literacy Outcomes — https://doi.org/10.1007/s10648-024-09953-3",
+    "effectRangeLow": 0.3,
+    "effectRangeHigh": 0.59,
+    "effectSummary": "Goodwin & Ahn (2013): stavning 0,30, ordförråd 0,34, morfologisk kunskap 0,44, fonologisk medvetenhet 0,48 och avkodning 0,59. Spännvidden avser dessa rapporterade utfall. Läsförståelse och läsflyt visade ingen statistiskt säkerställd effekt.",
+    "valueStatusShort": "Publicerade utfallsskattningar",
+    "studySetting": "education"
   },
   {
     "method": "Explicit andraspråksundervisning / explicit L2 instruction",
@@ -1331,7 +1391,8 @@
     "perspective": "Språkutveckling",
     "valueStatus": "Preliminär Tier-bedömning; jämförbart d/g har inte valts",
     "classificationNote": "Synteserna jämför språkdidaktiska upplägg och mäter inlärning av målspråkliga drag. Det ger en direkt koppling till andraspråksutveckling.",
-    "classificationSources": "Norris & Ortega (2000), Effectiveness of L2 Instruction — https://doi.org/10.1111/0023-8333.00136; Spada & Tomita (2010), Interactions Between Type of Instruction and Type of Language Feature — https://doi.org/10.1111/j.1467-9922.2010.00562.x"
+    "classificationSources": "Norris & Ortega (2000), Effectiveness of L2 Instruction — https://doi.org/10.1111/0023-8333.00136; Spada & Tomita (2010), Interactions Between Type of Instruction and Type of Language Feature — https://doi.org/10.1111/j.1467-9922.2010.00562.x",
+    "effectSummary": "Inget verifierat standardiserat värde valt för det exakta upplägget. Se underlag och källor."
   },
   {
     "method": "Strukturerade ämnessamtal / structured subject discussion",
@@ -1340,11 +1401,12 @@
     "studies": null,
     "type": "Modell, begrepp eller arbetssätt",
     "info": "Elever förbereder sig och samtalar med tydliga ämnesmål och samtalsstöd. Den angivna källan är vägledning. Det breda formatet har inget avgränsat effektunderlag här.",
-    "source": "Education Endowment Foundation (2019) https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/literacy-ks3-ks4",
+    "source": "Education Endowment Foundation (2019) https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/literacy-ks3-ks4; EEF, Dialogic Teaching trial — https://files.eric.ed.gov/fulltext/ED581114.pdf",
     "perspective": "Språkutveckling",
     "valueStatus": "Preliminär Tier-bedömning; jämförbart d/g har inte valts",
     "classificationNote": "Posten gäller strukturerade samtal som stöd för ämnesspråk och textförståelse. Dialogisk undervisning och textdiskussion är angränsande väletablerade forskningsfält. Det specifika lokala formatet bedöms separat.",
-    "classificationSources": "EEF, Improving Literacy in Secondary Schools — https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/literacy-ks3-ks4; Murphy et al. (2009), Effects of Classroom Discussion on Students’ Comprehension of Text — https://eric.ed.gov/?id=EJ861185; Alexander (2018), Developing Dialogic Teaching: Genesis, Process, Trial — https://doi.org/10.1080/02671522.2018.1481140"
+    "classificationSources": "EEF, Improving Literacy in Secondary Schools — https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/literacy-ks3-ks4; Murphy et al. (2009), Effects of Classroom Discussion on Students’ Comprehension of Text — https://eric.ed.gov/?id=EJ861185; Alexander (2018), Developing Dialogic Teaching: Genesis, Process, Trial — https://doi.org/10.1080/02671522.2018.1481140",
+    "effectSummary": "EEF-studien prövar ett avgränsat Dialogic Teaching-program. Den breda posten om strukturerade ämnessamtal får inget effektvärde lånat från programmet."
   },
   {
     "method": "Gibbons: språkmediering i ämnesundervisning",
@@ -1356,7 +1418,10 @@
     "source": "Gibbons (2003) https://doi.org/10.2307/3588504",
     "perspective": "Språkutveckling; Sociokulturellt perspektiv",
     "evidenceScope": "Empiriskt undersökt samband eller process",
-    "note": "Gibbons analyserar hur språkbruk och lärar–elevsamtal fungerar i ett naturvetenskapligt klassrum."
+    "note": "Gibbons analyserar hur språkbruk och lärar–elevsamtal fungerar i ett naturvetenskapligt klassrum.",
+    "backgroundUse": "Förstå lärande och elevers erfarenheter",
+    "relatedPractices": "Oral language interventions; Strukturerade ämnessamtal / structured subject discussion",
+    "studySetting": "observation"
   },
   {
     "method": "Cirkelmodellen / teaching and learning cycle",
@@ -1370,7 +1435,8 @@
     "valueStatus": "Preliminär Tier-bedömning; jämförbart d/g har inte valts",
     "note": "Tier 6 gäller det namngivna upplägget som undervisningsinsats. Ingående delar kan ha eget forskningsstöd.",
     "classificationNote": "Cirkelmodellen är ett genrebaserat upplägg för språk och text. Översikten av genreteori och systemisk-funktionell lingvistik visar varför en språketikett är motiverad även när underlaget för paketets direkta effekt är begränsat.",
-    "classificationSources": "Systematic Narrative Synthesis of Genre Theory and Systemic Functional Linguistics (2024) — https://doi.org/10.1007/s44020-024-00060-y; Gibbons (2003), Mediating Language Learning — https://doi.org/10.2307/3588504"
+    "classificationSources": "Systematic Narrative Synthesis of Genre Theory and Systemic Functional Linguistics (2024) — https://doi.org/10.1007/s44020-024-00060-y; Gibbons (2003), Mediating Language Learning — https://doi.org/10.2307/3588504",
+    "effectSummary": "Inget verifierat standardiserat värde valt för det namngivna upplägget. Resultat för närliggande program kan gälla andra insatser."
   },
   {
     "method": "Systemisk-funktionell lingvistik / SFL",
@@ -1382,7 +1448,8 @@
     "source": "Halliday (1985), cited in the genre and SFL review (2024) https://doi.org/10.1007/s44020-024-00060-y",
     "perspective": "Språkutveckling",
     "evidenceScope": "Teoretiskt, analytiskt eller metodologiskt ramverk",
-    "note": "SFL analyserar hur språkets form och funktion samspelar i olika sammanhang."
+    "note": "SFL analyserar hur språkets form och funktion samspelar i olika sammanhang.",
+    "backgroundUse": "Planera och utforma undervisning"
   },
   {
     "method": "Vardagsspråk och akademiskt språk / BICS och CALP",
@@ -1394,7 +1461,8 @@
     "source": "Cummins, as cited in VAK Part 3",
     "perspective": "Språkutveckling",
     "evidenceScope": "Teoretiskt, analytiskt eller metodologiskt ramverk",
-    "note": "Distinktionen används för att analysera vardagliga och akademiska språkkrav."
+    "note": "Distinktionen används för att analysera vardagliga och akademiska språkkrav.",
+    "backgroundUse": "Planera och utforma undervisning"
   },
   {
     "method": "Semantiska vågor / semantic waves",
@@ -1406,7 +1474,8 @@
     "source": "Legitimation Code Theory, VAK Part 3",
     "perspective": "Språkutveckling",
     "evidenceScope": "Teoretiskt, analytiskt eller metodologiskt ramverk",
-    "note": "Ramverket analyserar rörelser mellan konkreta sammanhang och abstrakt ämnesspråk."
+    "note": "Ramverket analyserar rörelser mellan konkreta sammanhang och abstrakt ämnesspråk.",
+    "backgroundUse": "Planera och utforma undervisning"
   },
   {
     "method": "Skrivloopar / short writing cycles",
@@ -1419,7 +1488,8 @@
     "perspective": "Språkutveckling",
     "valueStatus": "Preliminär Tier-bedömning; jämförbart d/g har inte valts",
     "classificationNote": "Skrivloopar är ett lokalt skrivformat. Språketiketten beskriver aktiviteten. Forskning om skrivande för lärande och skrivundervisning ger endast närliggande underlag för den lokala varianten.",
-    "classificationSources": "Lokalt underlag, Språk- och kunskapsutvecklande undervisning i tekniska gymnasieämnen, avsnitt 5.; Graham, Kiuhara & MacKay (2020), The Effects of Writing on Learning in Science, Social Studies, and Mathematics — https://doi.org/10.3102/0034654320914744; Graham et al. (2023), A Meta-Analysis of Writing Treatments for Students in Grades 6–12 — https://escholarship.org/uc/item/3hm2v7j8"
+    "classificationSources": "Lokalt underlag, Språk- och kunskapsutvecklande undervisning i tekniska gymnasieämnen, avsnitt 5.; Graham, Kiuhara & MacKay (2020), The Effects of Writing on Learning in Science, Social Studies, and Mathematics — https://doi.org/10.3102/0034654320914744; Graham et al. (2023), A Meta-Analysis of Writing Treatments for Students in Grades 6–12 — https://escholarship.org/uc/item/3hm2v7j8",
+    "effectSummary": "Inget verifierat standardiserat värde valt för det namngivna upplägget. Resultat för närliggande program kan gälla andra insatser."
   },
   {
     "method": "Trespaltaren / three-column organiser",
@@ -1432,20 +1502,25 @@
     "perspective": "Språkutveckling",
     "valueStatus": "Preliminär Tier-bedömning; jämförbart d/g har inte valts",
     "classificationNote": "Trespaltaren är en lokal ord- och begreppsmall. Etiketten följer mallens syfte. Ordförrådsöversikten gäller en bredare metodfamilj.",
-    "classificationSources": "Lokalt underlag, Språk- och kunskapsutvecklande undervisning i tekniska gymnasieämnen, avsnitt 5.; Wright & Cervetti (2017), Vocabulary Instruction and Text Comprehension — https://doi.org/10.1002/rrq.163"
+    "classificationSources": "Lokalt underlag, Språk- och kunskapsutvecklande undervisning i tekniska gymnasieämnen, avsnitt 5.; Wright & Cervetti (2017), Vocabulary Instruction and Text Comprehension — https://doi.org/10.1002/rrq.163",
+    "effectSummary": "Inget verifierat standardiserat värde valt för det namngivna upplägget. Resultat för närliggande program kan gälla andra insatser."
   },
   {
     "method": "THIEVES: förhandsgranskning av sakprosa",
     "d": null,
-    "tier": 6,
+    "tier": 3,
     "studies": null,
     "type": "Modell, begrepp eller arbetssätt",
     "info": "En minnesregel för att överblicka exempelvis rubriker, bilder och inledning före läsning. Materialet identifierar en metodbeskrivning och begränsat direkt effektunderlag.",
-    "source": "Manz (2002); ReadWriteThink https://www.readwritethink.org/classroom-resources/lesson-plans/using-thieves-preview-nonfiction",
+    "source": "Manz (2002); ReadWriteThink https://www.readwritethink.org/classroom-resources/lesson-plans/using-thieves-preview-nonfiction; THIEVES in junior high school — https://journal.uii.ac.id/JEE/article/view/33400/",
     "perspective": "Språkutveckling",
     "valueStatus": "Preliminär Tier-bedömning; jämförbart d/g har inte valts",
     "classificationNote": "Metodbeskrivningen presenterar THIEVES som en minnesregel för att förhandsgranska faktatexter. Det avgränsar den till lässtrategier. Därmed följer heller ingen särskild kognitiv forskningstillhörighet.",
-    "classificationSources": "ReadWriteThink, Using THIEVES to Preview Nonfiction Texts, strategy description citing Manz (2002) — https://www.readwritethink.org/classroom-resources/lesson-plans/using-thieves-preview-nonfiction; IES, Improving Adolescent Literacy — https://ies.ed.gov/ncee/wwc/PracticeGuide/8"
+    "classificationSources": "ReadWriteThink, Using THIEVES to Preview Nonfiction Texts, strategy description citing Manz (2002) — https://www.readwritethink.org/classroom-resources/lesson-plans/using-thieves-preview-nonfiction; IES, Improving Adolescent Literacy — https://ies.ed.gov/ncee/wwc/PracticeGuide/8",
+    "note": "En lokal kvasiexperimentell studie jämför två befintliga klasser med för- och eftertest i andraspråksläsning. Tier 3 avser den designen. Två klasser ger begränsad möjlighet att skilja metodens effekt från klasskillnader.",
+    "effectSummary": "Inget verifierat standardiserat värde valt för det namngivna upplägget. Resultat för närliggande program kan gälla andra insatser.",
+    "studyCountDetail": "En lokal studie med två klasser.",
+    "studySetting": "education"
   },
   {
     "method": "Ord i fyra fält / Frayer-liknande modell",
@@ -1458,7 +1533,8 @@
     "perspective": "Språkutveckling",
     "valueStatus": "Preliminär Tier-bedömning; jämförbart d/g har inte valts",
     "classificationNote": "Fyrfältaren används här för ord och begrepp. Den lokala Frayer-liknande varianten får sin etikett från det språkliga syftet. Generell ordförrådsforskning gäller en bredare metodfamilj.",
-    "classificationSources": "Lokalt underlag, Språk- och kunskapsutvecklande undervisning i tekniska gymnasieämnen, avsnitt 5.; Vanderbilt IRIS Center, Building Vocabulary and Conceptual Knowledge Using the Frayer Model — https://iris.peabody.vanderbilt.edu/module/sec-rdng/cresource/q2/p07/; Wright & Cervetti (2017), Vocabulary Instruction and Text Comprehension — https://doi.org/10.1002/rrq.163"
+    "classificationSources": "Lokalt underlag, Språk- och kunskapsutvecklande undervisning i tekniska gymnasieämnen, avsnitt 5.; Vanderbilt IRIS Center, Building Vocabulary and Conceptual Knowledge Using the Frayer Model — https://iris.peabody.vanderbilt.edu/module/sec-rdng/cresource/q2/p07/; Wright & Cervetti (2017), Vocabulary Instruction and Text Comprehension — https://doi.org/10.1002/rrq.163",
+    "effectSummary": "Inget verifierat standardiserat värde valt för det namngivna upplägget. Resultat för närliggande program kan gälla andra insatser."
   },
   {
     "method": "Multimedialt lärande / cognitive theory of multimedia learning",
@@ -1470,7 +1546,9 @@
     "source": "Mayer (2021), Multimedia Learning; Mayer (2021), Multimedia Learning — https://doi.org/10.1017/9781316941355",
     "perspective": "Kognitivt perspektiv / Science of Learning",
     "evidenceScope": "Teori eller modell med empirisk forskningsgrund",
-    "note": "Experiment inom multimedialt lärande prövar särskilda principer för hur ord och bilder presenteras."
+    "note": "Experiment inom multimedialt lärande prövar särskilda principer för hur ord och bilder presenteras.",
+    "backgroundUse": "Förstå lärande och elevers erfarenheter",
+    "relatedPractices": "Signalering i multimedial undervisning; Rumslig närhet / spatial contiguity; Segmentering i multimedial undervisning"
   },
   {
     "method": "Arbetsminnes- och långtidsminnesmodell / modal model of memory",
@@ -1482,7 +1560,10 @@
     "source": "Atkinson & Shiffrin (1968), Human Memory: A Proposed System and Its Control Processes; Atkinson & Shiffrin (1968), Human Memory: A Proposed System and Its Control Processes — https://doi.org/10.1016/S0079-7421(08)60422-3",
     "perspective": "Kognitivt perspektiv / Science of Learning",
     "evidenceScope": "Teori eller modell med empirisk forskningsgrund",
-    "note": "Minnesmodellen sammanfattar experimentell forskning om hur information registreras, lagras och hämtas."
+    "note": "Minnesmodellen sammanfattar experimentell forskning om hur information registreras, lagras och hämtas.",
+    "backgroundUse": "Förstå lärande och elevers erfarenheter",
+    "relatedPractices": "Retrieval practice / testeffekten; Spacing / distribuerad repetition",
+    "studySetting": "lab"
   },
   {
     "method": "Kognitiv belastningsteori / Cognitive Load Theory",
@@ -1494,7 +1575,9 @@
     "source": "Sweller, van Merriënboer & Paas (2019) https://doi.org/10.1007/s10648-019-09465-5",
     "perspective": "Kognitivt perspektiv / Science of Learning",
     "evidenceScope": "Teori eller modell med empirisk forskningsgrund",
-    "note": "Experiment prövar särskilda förutsägelser om arbetsminnets begränsningar och undervisningsdesign, till exempel effekten av genomarbetade exempel."
+    "note": "Experiment prövar särskilda förutsägelser om arbetsminnets begränsningar och undervisningsdesign, till exempel effekten av genomarbetade exempel.",
+    "backgroundUse": "Förstå lärande och elevers erfarenheter",
+    "relatedPractices": "Worked examples / genomarbetade exempel; Belastningsdesign: minska onödig information; Rumslig närhet / spatial contiguity"
   },
   {
     "method": "Direct Instruction / Engelmanns modell",
@@ -1507,7 +1590,9 @@
     "perspective": "Didaktik",
     "valueStatus": "Preliminär Tier-bedömning; jämförbart d/g har inte valts",
     "classificationNote": "Den här posten gäller Engelmanns specifika programtradition med noggrant sekvenserade uppgifter, lärarledning, elevsvar och korrigering. Forskning om allmän explicit undervisning behandlas separat.",
-    "classificationSources": "Stockard et al. (2018), The Effectiveness of Direct Instruction Curricula — https://doi.org/10.3102/0034654317751919; Rosenshine (2012), Principles of Instruction — https://eric.ed.gov/?id=EJ971753"
+    "classificationSources": "Stockard et al. (2018), The Effectiveness of Direct Instruction Curricula — https://doi.org/10.3102/0034654317751919; Rosenshine (2012), Principles of Instruction — https://eric.ed.gov/?id=EJ971753",
+    "effectSummary": "Inget verifierat standardiserat värde valt för det exakta upplägget. Se underlag och källor.",
+    "studySetting": "education"
   },
   {
     "method": "Kombination av explicit undervisning och undersökande arbete",
@@ -1521,7 +1606,8 @@
     "valueStatus": "Preliminär Tier-bedömning; jämförbart d/g har inte valts",
     "note": "Tier 6 gäller det namngivna upplägget som undervisningsinsats. Ingående delar kan ha eget forskningsstöd.",
     "classificationNote": "Posten gäller ett undervisningsupplägg som kombinerar vägledd undersökning och explicita moment. Litteraturen handlar om när olika moment kan användas och stödjer en didaktisk etikett för kombinationsförslaget.",
-    "classificationSources": "Lokalt kursunderlag, VAK del 2, avsnitt 2.3.; de Jong et al. (2023), The Case for Combining Inquiry-Based and Direct Instruction — https://doi.org/10.1016/j.edurev.2023.100536"
+    "classificationSources": "Lokalt kursunderlag, VAK del 2, avsnitt 2.3.; de Jong et al. (2023), The Case for Combining Inquiry-Based and Direct Instruction — https://doi.org/10.1016/j.edurev.2023.100536",
+    "effectSummary": "Inget verifierat standardiserat värde valt för det namngivna upplägget. Resultat för närliggande program kan gälla andra insatser."
   },
   {
     "method": "Undervisningsskicklighet: mångdimensionell modell",
@@ -1533,7 +1619,8 @@
     "source": "VAK Part 2, teaching competence",
     "perspective": "Professions- och skolutveckling",
     "evidenceScope": "Teoretiskt, analytiskt eller metodologiskt ramverk",
-    "note": "Modellen beskriver dimensioner av undervisningsskicklighet."
+    "note": "Modellen beskriver dimensioner av undervisningsskicklighet.",
+    "backgroundUse": "Kollegialt lärande och professionsutveckling"
   },
   {
     "method": "Fyra teoriperspektiv på undervisning",
@@ -1545,7 +1632,8 @@
     "source": "Håkansson & Sundberg (2020), cited in VAK Part 2",
     "perspective": "Didaktik",
     "evidenceScope": "Teoretiskt, analytiskt eller metodologiskt ramverk",
-    "note": "Modellen använder flera lärandeteorier för att tolka samma undervisningssituation."
+    "note": "Modellen använder flera lärandeteorier för att tolka samma undervisningssituation.",
+    "backgroundUse": "Kollegialt lärande och professionsutveckling"
   },
   {
     "method": "Självbestämmandeteorin / Self-Determination Theory",
@@ -1556,7 +1644,8 @@
     "info": "En motivationsteori där autonomi, kompetens och samhörighet har betydelse för motivationens kvalitet. Posten gäller förklaringsramen som helhet.",
     "source": "Ryan & Deci (2000) https://doi.org/10.1037/0003-066X.55.1.68",
     "evidenceScope": "Teori eller modell med empirisk forskningsgrund",
-    "note": "Motivationsforskningen undersöker autonomi, kompetens och samhörighet i relation till motivation och välbefinnande."
+    "note": "Motivationsforskningen undersöker autonomi, kompetens och samhörighet i relation till motivation och välbefinnande.",
+    "backgroundUse": "Förstå lärande och elevers erfarenheter"
   },
   {
     "method": "Lärandeobjekt, kritiska aspekter och variationsmönster",
@@ -1568,7 +1657,9 @@
     "source": "Marton (2015), Necessary Conditions of Learning; VAK Parts 1 and 3; Kullberg, Runesson Kempe & Marton (2017), What Is Made Possible to Learn When Using the Variation Theory of Learning? — https://doi.org/10.1007/s11858-017-0858-4",
     "perspective": "Didaktik",
     "evidenceScope": "Teori eller modell med empirisk forskningsgrund",
-    "note": "Ämnesdidaktiska studier undersöker vilka aspekter av ett innehåll elever behöver urskilja och hur dessa kan göras synliga."
+    "note": "Ämnesdidaktiska studier undersöker vilka aspekter av ett innehåll elever behöver urskilja och hur dessa kan göras synliga.",
+    "backgroundUse": "Planera och utforma undervisning",
+    "relatedPractices": "Variationsteori: kontrast och invarians; Learning Study"
   },
   {
     "method": "Fyra bedömningsmetaforer",
@@ -1580,7 +1671,8 @@
     "source": "VAK Part 1, assessment theory and psychometrics",
     "perspective": "Bedömning",
     "evidenceScope": "Teoretiskt, analytiskt eller metodologiskt ramverk",
-    "note": "Metaforerna erbjuder olika sätt att tolka vad bedömning gör och vilka belägg den kräver."
+    "note": "Metaforerna erbjuder olika sätt att tolka vad bedömning gör och vilka belägg den kräver.",
+    "backgroundUse": "Bedöma och utvärdera"
   },
   {
     "method": "PLATO: observationsprotokoll för undervisning",
@@ -1592,7 +1684,9 @@
     "source": "Stanford CSET https://cset.stanford.edu/research/project/protocol-language-arts-teaching-observations-plato",
     "perspective": "Bedömning",
     "evidenceScope": "Teoretiskt, analytiskt eller metodologiskt ramverk",
-    "note": "PLATO mäter och beskriver observerbara aspekter av undervisning. Kartan har en separat post för PLATO-baserad återkoppling."
+    "note": "PLATO mäter och beskriver observerbara aspekter av undervisning. Kartan har en separat post för PLATO-baserad återkoppling.",
+    "backgroundUse": "Bedöma och utvärdera",
+    "relatedPractices": "PLATO-baserad observation/feedback"
   },
   {
     "method": "Forskningslitteracitet och kunskapstransformation",
@@ -1604,7 +1698,8 @@
     "source": "Swedish Institute for Educational Research, as cited in VAK Parts 1 and 2",
     "perspective": "Forskningsmetodik",
     "evidenceScope": "Teoretiskt, analytiskt eller metodologiskt ramverk",
-    "note": "Ramverket beskriver hur forskningsresultat kan förstås, granskas och anpassas till en lokal praktik."
+    "note": "Ramverket beskriver hur forskningsresultat kan förstås, granskas och anpassas till en lokal praktik.",
+    "backgroundUse": "Kollegialt lärande och professionsutveckling"
   },
   {
     "method": "Intelligent problemlösning i forskningsinformerad praktik",
@@ -1616,7 +1711,8 @@
     "source": "Biesta and Serder, as cited in VAK Part 2",
     "perspective": "Forskningsmetodik",
     "evidenceScope": "Teoretiskt, analytiskt eller metodologiskt ramverk",
-    "note": "Principen beskriver hur forskningskunskap kan vägas samman med erfarenhet och lokala villkor."
+    "note": "Principen beskriver hur forskningskunskap kan vägas samman med erfarenhet och lokala villkor.",
+    "backgroundUse": "Kollegialt lärande och professionsutveckling"
   },
   {
     "method": "Strukturerad undervisningsdesign i sju steg",
@@ -1630,7 +1726,8 @@
     "valueStatus": "Preliminär Tier-bedömning; jämförbart d/g har inte valts",
     "note": "Tier 6 gäller det namngivna upplägget som undervisningsinsats. Ingående delar kan ha eget forskningsstöd.",
     "classificationNote": "Kursmaterialet beskriver en lokal planeringssekvens i sju steg. Etiketten gäller lektionsdesignen. Rosenshine är en närliggande syntes för vissa komponenter.",
-    "classificationSources": "Lokalt kursunderlag, VAK del 1, avsnitt 7.1.; Rosenshine (2012), Principles of Instruction — https://eric.ed.gov/?id=EJ971753"
+    "classificationSources": "Lokalt kursunderlag, VAK del 1, avsnitt 7.1.; Rosenshine (2012), Principles of Instruction — https://eric.ed.gov/?id=EJ971753",
+    "effectSummary": "Inget verifierat standardiserat värde valt för det namngivna upplägget. Resultat för närliggande program kan gälla andra insatser."
   },
   {
     "method": "Mekanismer i lärares kompetensutveckling",
@@ -1642,7 +1739,8 @@
     "source": "Sims et al. (2023), cited in VAK Part 1",
     "perspective": "Professions- och skolutveckling",
     "evidenceScope": "Teoretiskt, analytiskt eller metodologiskt ramverk",
-    "note": "Ramverket beskriver mekanismer i professionsutveckling. De konkreta program som ingår i forskningen har egna utfall."
+    "note": "Ramverket beskriver mekanismer i professionsutveckling. De konkreta program som ingår i forskningen har egna utfall.",
+    "backgroundUse": "Kollegialt lärande och professionsutveckling"
   },
   {
     "method": "Datalogiskt tänkande / computational thinking",
@@ -1654,7 +1752,8 @@
     "source": "VAK Part 2, computational thinking",
     "perspective": "Didaktik",
     "evidenceScope": "Teoretiskt, analytiskt eller metodologiskt ramverk",
-    "note": "Ramverket beskriver exempelvis nedbrytning, mönsterigenkänning, abstraktion och algoritmiskt tänkande."
+    "note": "Ramverket beskriver exempelvis nedbrytning, mönsterigenkänning, abstraktion och algoritmiskt tänkande.",
+    "backgroundUse": "Planera och utforma undervisning"
   },
   {
     "method": "Fenomenografi / phenomenography",
@@ -1666,7 +1765,8 @@
     "source": "Marton (1981), Phenomenography — Describing Conceptions of the World Around Us; Marton (1981), Phenomenography — https://doi.org/10.1007/BF00132516",
     "perspective": "Forskningsmetodik",
     "evidenceScope": "Teoretiskt, analytiskt eller metodologiskt ramverk",
-    "note": "Fenomenografi är en forskningsansats för att beskriva kvalitativt olika sätt att uppfatta ett fenomen."
+    "note": "Fenomenografi är en forskningsansats för att beskriva kvalitativt olika sätt att uppfatta ett fenomen.",
+    "backgroundUse": "Undersöka undervisning och tolka forskning"
   },
   {
     "method": "Lesson Study / japansk forskningslektion",
@@ -1678,7 +1778,8 @@
     "source": "Doig & Groves (2011), Japanese Lesson Study: Teacher Professional Development through Communities of Inquiry; Doig & Groves (2011), Japanese Lesson Study — https://eric.ed.gov/?id=EJ960950",
     "perspective": "Professions- och skolutveckling; Forskningsmetodik",
     "evidenceScope": "Empiriskt undersökt samband eller process",
-    "note": "Den citerade artikeln beskriver hur lärare planerar, observerar och analyserar en forskningslektion tillsammans."
+    "note": "Den citerade artikeln beskriver hur lärare planerar, observerar och analyserar en forskningslektion tillsammans.",
+    "backgroundUse": "Kollegialt lärande och professionsutveckling"
   },
   {
     "method": "Klinisk ämnesdidaktisk forskning / det partikuläras vetenskap",
@@ -1690,7 +1791,8 @@
     "source": "Carlgren (2012), as cited in VAK Part 3",
     "perspective": "Didaktik; Forskningsmetodik",
     "evidenceScope": "Teoretiskt, analytiskt eller metodologiskt ramverk",
-    "note": "Ramverket beskriver hur ämnesdidaktiska frågor kan undersökas i konkreta sammanhang."
+    "note": "Ramverket beskriver hur ämnesdidaktiska frågor kan undersökas i konkreta sammanhang.",
+    "backgroundUse": "Undersöka undervisning och tolka forskning"
   },
   {
     "method": "Tunn data och tjock dataanvändning",
@@ -1702,7 +1804,9 @@
     "source": "Mausethagen, Prøitz & Skedsmo (2018), as cited in VAK Part 3",
     "perspective": "Professions- och skolutveckling",
     "evidenceScope": "Empiriskt undersökt samband eller process",
-    "note": "Studier av resultatmöten undersöker hur lärare tolkar provresultat tillsammans med sin professionella kunskap."
+    "note": "Studier av resultatmöten undersöker hur lärare tolkar provresultat tillsammans med sin professionella kunskap.",
+    "backgroundUse": "Kollegialt lärande och professionsutveckling",
+    "studySetting": "observation"
   },
   {
     "method": "Språketnografi / linguistic ethnography",
@@ -1714,7 +1818,8 @@
     "source": "VAK Part 3, linguistic ethnography and practitioner research ethics",
     "perspective": "Forskningsmetodik",
     "evidenceScope": "Teoretiskt, analytiskt eller metodologiskt ramverk",
-    "note": "Språketnografi undersöker språkbruk i dess sociala och institutionella sammanhang."
+    "note": "Språketnografi undersöker språkbruk i dess sociala och institutionella sammanhang.",
+    "backgroundUse": "Undersöka undervisning och tolka forskning"
   },
   {
     "method": "Pragmatism / erfarenhetsbaserat lärande",
@@ -1726,7 +1831,8 @@
     "source": "Dewey, cited in VAK Part 2",
     "perspective": "Pragmatism",
     "evidenceScope": "Teoretiskt, analytiskt eller metodologiskt ramverk",
-    "note": "Den pragmatiska traditionen tolkar lärande genom handling, undersökning och reflektion."
+    "note": "Den pragmatiska traditionen tolkar lärande genom handling, undersökning och reflektion.",
+    "backgroundUse": "Förstå lärande och elevers erfarenheter"
   },
   {
     "method": "Kunskapstyper: fakta, procedurer och metakognition",
@@ -1738,7 +1844,8 @@
     "source": "Håkansson & Sundberg (2020), cited in VAK Part 2",
     "perspective": "Didaktik",
     "evidenceScope": "Teoretiskt, analytiskt eller metodologiskt ramverk",
-    "note": "Indelningen beskriver olika typer av kunnande och kan användas för att analysera uppgifter."
+    "note": "Indelningen beskriver olika typer av kunnande och kan användas för att analysera uppgifter.",
+    "backgroundUse": "Förstå lärande och elevers erfarenheter"
   },
   {
     "method": "Abstraktions- och nedbrytningsspiralen i programmering",
@@ -1750,7 +1857,9 @@
     "source": "Eckert and colleagues, as cited in VAK Part 2",
     "perspective": "Didaktik",
     "evidenceScope": "Teori eller modell med empirisk forskningsgrund",
-    "note": "Kursunderlaget redovisar en kvalitativ analys av hur elever växlar mellan planering, abstraktion och kod."
+    "note": "Kursunderlaget redovisar en kvalitativ analys av hur elever växlar mellan planering, abstraktion och kod.",
+    "backgroundUse": "Förstå lärande och elevers erfarenheter",
+    "studySetting": "observation"
   },
   {
     "method": "Förklarings- och förståelseorienterad forskning",
@@ -1762,7 +1871,8 @@
     "source": "VAK Parts 1 and 2, research literacy",
     "perspective": "Forskningsmetodik",
     "evidenceScope": "Teoretiskt, analytiskt eller metodologiskt ramverk",
-    "note": "Ramverket beskriver forskningsfrågor och vilka typer av underlag som kan besvara dem."
+    "note": "Ramverket beskriver forskningsfrågor och vilka typer av underlag som kan besvara dem.",
+    "backgroundUse": "Undersöka undervisning och tolka forskning"
   },
   {
     "method": "Förkunskapsaktiverande faktablad",
@@ -1775,7 +1885,8 @@
     "perspective": "Språkutveckling",
     "valueStatus": "Preliminär Tier-bedömning; jämförbart d/g har inte valts",
     "classificationNote": "Under lokal användning introducerar faktabladet bakgrund inför ämnesläsning. Språketiketten avser den tillämpningen. Den citerade forskningen gäller förkunskapsaktivering i bredare mening.",
-    "classificationSources": "Lokalt underlag, Språk- och kunskapsutvecklande undervisning i tekniska gymnasieämnen, avsnitt 5.; Supporting Students’ Knowledge Activation Before, During, and After Reading — https://doi.org/10.1002/trtr.2322; IES, Improving Adolescent Literacy — https://ies.ed.gov/ncee/wwc/PracticeGuide/8"
+    "classificationSources": "Lokalt underlag, Språk- och kunskapsutvecklande undervisning i tekniska gymnasieämnen, avsnitt 5.; Supporting Students’ Knowledge Activation Before, During, and After Reading — https://doi.org/10.1002/trtr.2322; IES, Improving Adolescent Literacy — https://ies.ed.gov/ncee/wwc/PracticeGuide/8",
+    "effectSummary": "Inget verifierat standardiserat värde valt för det namngivna upplägget. Resultat för närliggande program kan gälla andra insatser."
   },
   {
     "method": "Tankekartor / mind mapping",
@@ -1784,11 +1895,12 @@
     "studies": null,
     "type": "Modell, begrepp eller arbetssätt",
     "info": "Elever organiserar egna associationer och idéer kring ett centralt ämne. Underlaget skiljer formatet från begreppskartor, där relationer mellan begreppen ofta uttrycks tydligt.",
-    "source": "Local language-development materials",
+    "source": "Local language-development materials; Farrand et al. (2002), Mind Map Study Technique — https://doi.org/10.1046/j.1365-2923.2002.01205.x",
     "valueStatus": "Preliminär Tier-bedömning; jämförbart d/g har inte valts",
     "perspective": "Didaktik",
     "classificationNote": "Tankekartan är här ett organiseringsverktyg för idéer. Studier av enskilda mind-map-tekniker och forskningen om formella begreppskartor gäller mer avgränsade format. Etiketten avser den lokala undervisningsanvändningen.",
-    "classificationSources": "Lokalt underlag, Språk- och kunskapsutvecklande undervisning i tekniska gymnasieämnen, avsnitt 5.; Farrand, Hussain & Hennessy (2002), The Efficacy of the Mind Map Study Technique — https://doi.org/10.1046/j.1365-2923.2002.01205.x; Novak & Gowin (1984), Concept Mapping for Meaningful Learning — https://www.cambridge.org/core/books/abs/learning-how-to-learn/concept-mapping-for-meaningful-learning/86A5FBE63CD28A3CA97D30053E746D9E"
+    "classificationSources": "Lokalt underlag, Språk- och kunskapsutvecklande undervisning i tekniska gymnasieämnen, avsnitt 5.; Farrand, Hussain & Hennessy (2002), The Efficacy of the Mind Map Study Technique — https://doi.org/10.1046/j.1365-2923.2002.01205.x; Novak & Gowin (1984), Concept Mapping for Meaningful Learning — https://www.cambridge.org/core/books/abs/learning-how-to-learn/concept-mapping-for-meaningful-learning/86A5FBE63CD28A3CA97D30053E746D9E",
+    "effectSummary": "En studie prövade en specificerad mind-map-teknik med medicinstudenter. Posten här gäller en bredare användning av tankekartor, utan valt gemensamt d/g."
   },
   {
     "method": "Progressiv brainstorming",
@@ -1801,7 +1913,8 @@
     "perspective": "Didaktik",
     "valueStatus": "Preliminär Tier-bedömning; jämförbart d/g har inte valts",
     "classificationNote": "Progressiv brainstorming är här en lokal struktur där elever bygger vidare på idéer i flera omgångar. Klassisk forskning om gruppbrainstorming behandlar bredare grupprocesser.",
-    "classificationSources": "Lokalt underlag, Språk- och kunskapsutvecklande undervisning i tekniska gymnasieämnen, avsnitt 5.; Diehl & Stroebe (1987), Productivity Loss in Brainstorming Groups — https://doi.org/10.1037/0022-3514.53.3.497"
+    "classificationSources": "Lokalt underlag, Språk- och kunskapsutvecklande undervisning i tekniska gymnasieämnen, avsnitt 5.; Diehl & Stroebe (1987), Productivity Loss in Brainstorming Groups — https://doi.org/10.1037/0022-3514.53.3.497",
+    "effectSummary": "Inget verifierat standardiserat värde valt för det namngivna upplägget. Resultat för närliggande program kan gälla andra insatser."
   },
   {
     "method": "Lär känna källan / vägledd källgranskning",
@@ -1814,7 +1927,8 @@
     "perspective": "Språkutveckling",
     "valueStatus": "Preliminär Tier-bedömning; jämförbart d/g har inte valts",
     "classificationNote": "Posten gäller vägledd läsning och bedömning av textkällor. Sekundärskolevägledning stödjer det bredare litteracitetstemat. Den lokala uppgiften bedöms för sig.",
-    "classificationSources": "Lokalt underlag, Språk- och kunskapsutvecklande undervisning i tekniska gymnasieämnen, avsnitt 5.; EEF, Improving Literacy in Secondary Schools — https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/literacy-ks3-ks4"
+    "classificationSources": "Lokalt underlag, Språk- och kunskapsutvecklande undervisning i tekniska gymnasieämnen, avsnitt 5.; EEF, Improving Literacy in Secondary Schools — https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/literacy-ks3-ks4",
+    "effectSummary": "Inget verifierat standardiserat värde valt för det namngivna upplägget. Resultat för närliggande program kan gälla andra insatser."
   },
   {
     "method": "Titeln och första meningen som ledtråd",
@@ -1827,7 +1941,8 @@
     "perspective": "Språkutveckling",
     "valueStatus": "Preliminär Tier-bedömning; jämförbart d/g har inte valts",
     "classificationNote": "Eleven gör en förutsägelse utifrån titel och inledning och kontrollerar den under läsning. Det är en variant av läsförberedelse. Källorna beskriver närliggande lässtrategier.",
-    "classificationSources": "Lokalt underlag, Språk- och kunskapsutvecklande undervisning i tekniska gymnasieämnen, avsnitt 5.; ReadWriteThink, Using THIEVES to Preview Nonfiction Texts, strategy description citing Manz (2002) — https://www.readwritethink.org/classroom-resources/lesson-plans/using-thieves-preview-nonfiction; IES, Improving Adolescent Literacy — https://ies.ed.gov/ncee/wwc/PracticeGuide/8"
+    "classificationSources": "Lokalt underlag, Språk- och kunskapsutvecklande undervisning i tekniska gymnasieämnen, avsnitt 5.; ReadWriteThink, Using THIEVES to Preview Nonfiction Texts, strategy description citing Manz (2002) — https://www.readwritethink.org/classroom-resources/lesson-plans/using-thieves-preview-nonfiction; IES, Improving Adolescent Literacy — https://ies.ed.gov/ncee/wwc/PracticeGuide/8",
+    "effectSummary": "Inget verifierat standardiserat värde valt för det namngivna upplägget. Resultat för närliggande program kan gälla andra insatser."
   },
   {
     "method": "Bilda ord / word building",
@@ -1840,7 +1955,8 @@
     "perspective": "Språkutveckling",
     "valueStatus": "Preliminär Tier-bedömning; jämförbart d/g har inte valts",
     "classificationNote": "Den lokala övningen går ut på att bygga ord av ordled. Språketiketten följer innehållet. Översikterna behandlar morfologisk undervisning i bredare mening.",
-    "classificationSources": "Lokalt underlag, Språk- och kunskapsutvecklande undervisning i tekniska gymnasieämnen, avsnitt 5.; Goodwin & Ahn (2013), A Meta-Analysis of Morphological Interventions in English — https://doi.org/10.1080/10888438.2012.689791; Colenbrander et al. (2024), The Effects of Morphological Instruction on Literacy Outcomes — https://doi.org/10.1007/s10648-024-09953-3"
+    "classificationSources": "Lokalt underlag, Språk- och kunskapsutvecklande undervisning i tekniska gymnasieämnen, avsnitt 5.; Goodwin & Ahn (2013), A Meta-Analysis of Morphological Interventions in English — https://doi.org/10.1080/10888438.2012.689791; Colenbrander et al. (2024), The Effects of Morphological Instruction on Literacy Outcomes — https://doi.org/10.1007/s10648-024-09953-3",
+    "effectSummary": "Inget verifierat standardiserat värde valt för det namngivna upplägget. Resultat för närliggande program kan gälla andra insatser."
   },
   {
     "method": "Arbetsminnets flerkomponentsmodell / multicomponent working memory",
@@ -1849,10 +1965,13 @@
     "studies": null,
     "type": "Modell, begrepp eller arbetssätt",
     "info": "Baddeley och Hitchs modell beskriver hur en central exekutiv funktion samordnar tillfällig bearbetning och lagring i flera delsystem. Modellen utvecklades utifrån kognitionspsykologiska experiment, bland annat försök där deltagarna utförde två uppgifter samtidigt.",
-    "source": "Baddeley & Hitch (1974), Working Memory — https://doi.org/10.1016/S0079-7421(08)60452-1; Baddeley (2012), Working Memory: Theories, Models, and Controversies — https://doi.org/10.1146/annurev-psych-120710-100422",
+    "source": "Baddeley & Hitch (1974), Working Memory — https://doi.org/10.1016/S0079-7421(08)60452-1; Baddeley (2012), Working Memory: Theories, Models, and Controversies — https://doi.org/10.1146/annurev-psych-120710-100422; Chen & Bailey (2021), Dual-Task Studies of Working Memory and Arithmetic Performance — https://doi.org/10.1037/xlm0000822",
     "perspective": "Kognitivt perspektiv / Science of Learning",
-    "note": "Kognitionspsykologiska experiment, bland annat försök med dubbla uppgifter, undersöker tillfällig lagring och bearbetning i arbetsminnet.",
-    "evidenceScope": "Teori eller modell med empirisk forskningsgrund"
+    "note": "Kognitionspsykologiska experiment, bland annat försök med dubbla uppgifter, undersöker tillfällig lagring och bearbetning i arbetsminnet. Chen och Bailey sammanställde 21 studier med dubbla uppgifter. Ökad arbetsminnesbelastning hängde samman med 7–19 % lägre räknehastighet. Det är ett resultat för en specifik experimentuppgift.",
+    "evidenceScope": "Teori eller modell med empirisk forskningsgrund",
+    "backgroundUse": "Förstå lärande och elevers erfarenheter",
+    "relatedPractices": "Belastningsdesign: minska onödig information; Rumslig närhet / spatial contiguity",
+    "studySetting": "lab"
   },
   {
     "method": "Fyrkomponentsmodellen för undervisningsdesign / 4C/ID",
@@ -1864,7 +1983,8 @@
     "source": "Van Merriënboer, Clark & de Croock (2002), Blueprints for Complex Learning; Van Merriënboer, Clark & de Croock (2002), Blueprints for Complex Learning — https://doi.org/10.1007/BF02504993",
     "perspective": "Didaktik",
     "evidenceScope": "Teoretiskt, analytiskt eller metodologiskt ramverk",
-    "note": "4C/ID är ett ramverk för att utforma undervisning. Studier kan pröva specifika tillämpningar och uppgifter."
+    "note": "4C/ID är ett ramverk för att utforma undervisning. Studier kan pröva specifika tillämpningar och uppgifter.",
+    "backgroundUse": "Planera och utforma undervisning"
   },
   {
     "method": "Undersökningscykeln / inquiry cycle",
@@ -1876,7 +1996,9 @@
     "source": "Pedaste et al. (2015) https://doi.org/10.1016/j.edurev.2015.02.003",
     "perspective": "Didaktik",
     "evidenceScope": "Teoretiskt, analytiskt eller metodologiskt ramverk",
-    "note": "Översikten sammanställer hur litteraturen beskriver faser i undersökande lärande. Vägledd inquiry har en separat effektpost."
+    "note": "Översikten sammanställer hur litteraturen beskriver faser i undersökande lärande. Vägledd inquiry har en separat effektpost.",
+    "backgroundUse": "Planera och utforma undervisning",
+    "relatedPractices": "Guidad inquiry / undersökande lärande"
   },
   {
     "method": "Expertisomvändning / expertise reversal effect",
@@ -1888,6 +2010,621 @@
     "source": "Sweller, van Merriënboer & Paas (2019) https://doi.org/10.1007/s10648-019-09465-5",
     "perspective": "Kognitivt perspektiv / Science of Learning",
     "evidenceScope": "Teori eller modell med empirisk forskningsgrund",
-    "note": "Experiment om kognitiv belastning undersöker hur effekten av ett stöd kan variera med elevens förkunskaper."
+    "note": "Experiment om kognitiv belastning undersöker hur effekten av ett stöd kan variera med elevens förkunskaper.",
+    "backgroundUse": "Förstå lärande och elevers erfarenheter"
+  },
+  {
+    "method": "Abduktivt ramskapande / frame creation",
+    "d": null,
+    "tier": null,
+    "studies": null,
+    "source": "Dorst (2011) — https://doi.org/10.1016/j.destud.2011.07.006",
+    "perspective": "Människocentrerad design",
+    "type": "Teori, modell eller forskningsramverk",
+    "classificationSources": "Dorst (2011) — https://doi.org/10.1016/j.destud.2011.07.006",
+    "evidenceScope": "Teoretiskt, analytiskt eller metodologiskt ramverk",
+    "note": "Designern omformulerar både problemet och möjliga lösningar genom att utveckla nya ramar.",
+    "classificationNote": "Källorna beskriver postens forskningsfält eller ramverk. Bedömningen avser postens roll och användning i litteraturen.",
+    "backgroundUse": "Planera och utforma undervisning",
+    "classroomRelevance": "När en digital uppgift är svår att komma igång med kan läraren omformulera problemet kring elevens första steg. Dorsts forskning avser designarbete.",
+    "studySetting": "framework"
+  },
+  {
+    "method": "Double Diamond och AI-stöd i design",
+    "d": null,
+    "tier": null,
+    "studies": null,
+    "source": "Design Council — https://www.designcouncil.org.uk/our-resources/the-double-diamond/; Interaction Design with Generative AI — https://arxiv.org/abs/2411.02662",
+    "perspective": "Människocentrerad design",
+    "type": "Teori, modell eller forskningsramverk",
+    "classificationSources": "Design Council — https://www.designcouncil.org.uk/our-resources/the-double-diamond/; Interaction Design with Generative AI — https://arxiv.org/abs/2411.02662",
+    "evidenceScope": "Teoretiskt, analytiskt eller metodologiskt ramverk",
+    "note": "Fyra faser växlar mellan att bredda och avgränsa problem och lösningar. AI-studien undersöker designarbete.",
+    "classificationNote": "Källorna beskriver postens forskningsfält eller ramverk. Bedömningen avser postens roll och användning i litteraturen.",
+    "backgroundUse": "Planera och utforma undervisning",
+    "classroomRelevance": "Använd faserna för att undersöka ett behov, avgränsa det och prova en prototyp av ett digitalt läromedel. AI-underlaget gäller designprocessen."
+  },
+  {
+    "method": "Människocentrerade designprinciper för generativ AI",
+    "d": null,
+    "tier": null,
+    "studies": null,
+    "source": "Weisz et al. (2024), CHI — https://programs.sigchi.org/chi/2024/program/content/147832",
+    "perspective": "Människocentrerad design",
+    "type": "Teori, modell eller forskningsramverk",
+    "classificationSources": "Weisz et al. (2024), CHI — https://programs.sigchi.org/chi/2024/program/content/147832",
+    "evidenceScope": "Teoretiskt, analytiskt eller metodologiskt ramverk",
+    "note": "Principerna vägleder design av interaktiva AI-system, till exempel hantering av fel och användarkontroll.",
+    "classificationNote": "Källorna beskriver postens forskningsfält eller ramverk. Bedömningen avser postens roll och användning i litteraturen.",
+    "backgroundUse": "Planera och utforma undervisning",
+    "classroomRelevance": "Använd principerna när du utformar en AI-baserad elevtjänst, till exempel för att ge eleven kontroll över AI-förslag. Källan gäller interaktionsdesign."
+  },
+  {
+    "method": "Människocentrerad design enligt ISO 13407 och ISO 9241-210",
+    "d": null,
+    "tier": null,
+    "studies": null,
+    "source": "ISO 9241-210:2019 — https://www.iso.org/standard/77520.html",
+    "perspective": "Människocentrerad design",
+    "type": "Teori, modell eller forskningsramverk",
+    "classificationSources": "ISO 9241-210:2019 — https://www.iso.org/standard/77520.html",
+    "evidenceScope": "Teoretiskt, analytiskt eller metodologiskt ramverk",
+    "note": "Den nyare standarden beskriver användarkontext, krav, designlösningar och iterativ utvärdering.",
+    "classificationNote": "Källorna beskriver postens forskningsfält eller ramverk. Bedömningen avser postens roll och användning i litteraturen.",
+    "backgroundUse": "Planera och utforma undervisning",
+    "classroomRelevance": "Testa ett digitalt läromedel med elever och revidera utifrån observerade problem. ISO-källan är en standard för designprocessen.",
+    "studySetting": "framework"
+  },
+  {
+    "method": "Universell utformning för lärande / UDL",
+    "d": null,
+    "tier": null,
+    "studies": null,
+    "source": "CAST — https://udlguidelines.cast.org/; Systematic review (2023) — https://doi.org/10.1080/2331186X.2023.2218191; Critical evidence review — https://doi.org/10.1177/14782103241255428",
+    "perspective": "Undervisningsstöd och anpassning",
+    "type": "Teori, modell eller forskningsramverk",
+    "classificationSources": "CAST — https://udlguidelines.cast.org/; Systematic review (2023) — https://doi.org/10.1080/2331186X.2023.2218191; Critical evidence review — https://doi.org/10.1177/14782103241255428",
+    "evidenceScope": "Teoretiskt, analytiskt eller metodologiskt ramverk",
+    "note": "Ramverket föreslår varierade sätt att engagera sig, ta del av innehåll och visa kunnande. Studierna av konkreta tillämpningar varierar i design och genomförande.",
+    "classificationNote": "Källorna beskriver postens forskningsfält eller ramverk. Bedömningen avser postens roll och användning i litteraturen.",
+    "backgroundUse": "Planera och utforma undervisning"
+  },
+  {
+    "method": "Universell utformning av undervisning / UDI",
+    "d": null,
+    "tier": null,
+    "studies": null,
+    "source": "McGuire, Scott & Shaw (2006) — https://doi.org/10.1177/07419325060270030501",
+    "perspective": "Undervisningsstöd och anpassning",
+    "type": "Teori, modell eller forskningsramverk",
+    "classificationSources": "McGuire, Scott & Shaw (2006) — https://doi.org/10.1177/07419325060270030501",
+    "evidenceScope": "Teoretiskt, analytiskt eller metodologiskt ramverk",
+    "note": "Principer för proaktiv tillgänglighet i undervisningsmiljöer, med en egen tradition vid sidan av CAST:s UDL.",
+    "classificationNote": "Källorna beskriver postens forskningsfält eller ramverk. Bedömningen avser postens roll och användning i litteraturen.",
+    "backgroundUse": "Planera och utforma undervisning"
+  },
+  {
+    "method": "ADDIE / instruktionsdesign",
+    "d": null,
+    "tier": null,
+    "studies": null,
+    "source": "Branch (2009) — https://doi.org/10.1007/978-0-387-09506-6",
+    "perspective": "Didaktik",
+    "type": "Teori, modell eller forskningsramverk",
+    "classificationSources": "Branch (2009) — https://doi.org/10.1007/978-0-387-09506-6",
+    "evidenceScope": "Teoretiskt, analytiskt eller metodologiskt ramverk",
+    "note": "Analys, design, utveckling, genomförande och utvärdering strukturerar arbetet med att ta fram undervisning.",
+    "classificationNote": "Källorna beskriver postens forskningsfält eller ramverk. Bedömningen avser postens roll och användning i litteraturen.",
+    "backgroundUse": "Planera och utforma undervisning",
+    "classroomRelevance": "Kartlägg vad eleverna behöver lära sig, utforma och testa materialet och följ upp hur det används. Branch beskriver arbetsprocessen för instruktionsdesign.",
+    "studySetting": "framework"
+  },
+  {
+    "method": "Merrills första principer för undervisning",
+    "d": null,
+    "tier": null,
+    "studies": null,
+    "source": "Merrill (2002) — https://doi.org/10.1007/BF02505024",
+    "perspective": "Didaktik",
+    "type": "Teori, modell eller forskningsramverk",
+    "classificationSources": "Merrill (2002) — https://doi.org/10.1007/BF02505024",
+    "evidenceScope": "Teoretiskt, analytiskt eller metodologiskt ramverk",
+    "note": "En uppgiftscentrerad syntes av aktivering, demonstration, tillämpning och integrering. Designprinciper kan prövas i enskilda upplägg.",
+    "classificationNote": "Källorna beskriver postens forskningsfält eller ramverk. Bedömningen avser postens roll och användning i litteraturen.",
+    "backgroundUse": "Planera och utforma undervisning"
+  },
+  {
+    "method": "Konstruktiv länkning / constructive alignment",
+    "d": null,
+    "tier": null,
+    "studies": null,
+    "source": "Biggs (1996) — https://doi.org/10.1007/BF00138871",
+    "perspective": "Konstruktivism; Bedömning",
+    "type": "Teori, modell eller forskningsramverk",
+    "classificationSources": "Biggs (1996) — https://doi.org/10.1007/BF00138871",
+    "evidenceScope": "Teoretiskt, analytiskt eller metodologiskt ramverk",
+    "note": "Biggs knyter lärandemål, läraktiviteter och bedömning till det kunnande eleven ska konstruera och visa.",
+    "classificationNote": "Källorna beskriver postens forskningsfält eller ramverk. Bedömningen avser postens roll och användning i litteraturen.",
+    "backgroundUse": "Planera och utforma undervisning",
+    "studySetting": "framework"
+  },
+  {
+    "method": "SOLO-taxonomin",
+    "d": null,
+    "tier": null,
+    "studies": null,
+    "source": "Biggs & Collis (1982) — https://doi.org/10.1016/c2013-0-10375-3",
+    "perspective": "Bedömning",
+    "type": "Teori, modell eller forskningsramverk",
+    "classificationSources": "Biggs & Collis (1982) — https://doi.org/10.1016/c2013-0-10375-3",
+    "evidenceScope": "Teoretiskt, analytiskt eller metodologiskt ramverk",
+    "note": "Taxonomin beskriver den observerade strukturen i ett svar, från enstaka aspekter till sammanhängande och generaliserbara samband.",
+    "classificationNote": "Källorna beskriver postens forskningsfält eller ramverk. Bedömningen avser postens roll och användning i litteraturen.",
+    "backgroundUse": "Bedöma och utvärdera",
+    "studySetting": "framework"
+  },
+  {
+    "method": "Learning by Design / åtta kunskapsprocesser",
+    "d": null,
+    "tier": null,
+    "studies": null,
+    "source": "Kalantzis & Cope (2010) — https://doi.org/10.2304/elea.2010.7.3.200",
+    "perspective": "Didaktik; Språkutveckling",
+    "type": "Teori, modell eller forskningsramverk",
+    "classificationSources": "Kalantzis & Cope (2010) — https://doi.org/10.2304/elea.2010.7.3.200",
+    "evidenceScope": "Teoretiskt, analytiskt eller metodologiskt ramverk",
+    "note": "Ett multilitteracitetsramverk som hjälper lärare planera för erfarenhet, begreppsbildning, analys och tillämpning.",
+    "classificationNote": "Källorna beskriver postens forskningsfält eller ramverk. Bedömningen avser postens roll och användning i litteraturen.",
+    "backgroundUse": "Planera och utforma undervisning"
+  },
+  {
+    "method": "Situerat lärande och autentiska lärmiljöer",
+    "d": null,
+    "tier": null,
+    "studies": null,
+    "source": "Herrington & Oliver (2000) — https://doi.org/10.1007/BF02319856; Brown, Collins & Duguid (1989) — https://doi.org/10.3102/0013189X018001032",
+    "perspective": "Didaktik",
+    "type": "Teori, modell eller forskningsramverk",
+    "classificationSources": "Herrington & Oliver (2000) — https://doi.org/10.1007/BF02319856; Brown, Collins & Duguid (1989) — https://doi.org/10.3102/0013189X018001032",
+    "evidenceScope": "Teoretiskt, analytiskt eller metodologiskt ramverk",
+    "note": "Designramverket utgår från situerad kognition och beskriver autentiska uppgifter, expertstöd, reflektion och bedömning i sammanhang.",
+    "classificationNote": "Källorna beskriver postens forskningsfält eller ramverk. Bedömningen avser postens roll och användning i litteraturen.",
+    "backgroundUse": "Planera och utforma undervisning"
+  },
+  {
+    "method": "Kirkpatricks fyranivåmodell",
+    "d": null,
+    "tier": null,
+    "studies": null,
+    "source": "Bates (2004) — https://www.sciencedirect.com/science/article/pii/S0149718904000369",
+    "perspective": "Utvärdering",
+    "type": "Teori, modell eller forskningsramverk",
+    "classificationSources": "Bates (2004) — https://www.sciencedirect.com/science/article/pii/S0149718904000369",
+    "evidenceScope": "Teoretiskt, analytiskt eller metodologiskt ramverk",
+    "note": "Reaktioner, lärande, beteende och resultat är olika utvärderingsutfall. Nivåerna bildar ingen etablerad kausal kedja.",
+    "classificationNote": "Källorna beskriver postens forskningsfält eller ramverk. Bedömningen avser postens roll och användning i litteraturen.",
+    "backgroundUse": "Bedöma och utvärdera"
+  },
+  {
+    "method": "Formativ utvärdering av undervisningsmaterial",
+    "d": null,
+    "tier": null,
+    "studies": null,
+    "source": "Weston, McAlpine & Bordonaro (1995) — https://eric.ed.gov/?id=EJ512144",
+    "perspective": "Utvärdering; Didaktik",
+    "type": "Teori, modell eller forskningsramverk",
+    "classificationSources": "Weston, McAlpine & Bordonaro (1995) — https://eric.ed.gov/?id=EJ512144",
+    "evidenceScope": "Teoretiskt, analytiskt eller metodologiskt ramverk",
+    "note": "Utkast granskas av relevanta användare och experter och revideras utifrån återkopplingen.",
+    "classificationNote": "Källorna beskriver postens forskningsfält eller ramverk. Bedömningen avser postens roll och användning i litteraturen.",
+    "backgroundUse": "Bedöma och utvärdera"
+  },
+  {
+    "method": "Dirksens lärgapsanalys",
+    "d": null,
+    "tier": null,
+    "studies": null,
+    "source": "Dirksen (2016), Design for How People Learn — https://www.oreilly.com/library/view/design-for-how/9780134211510/",
+    "perspective": "Didaktik",
+    "type": "Teori, modell eller forskningsramverk",
+    "classificationSources": "Dirksen (2016), Design for How People Learn — https://www.oreilly.com/library/view/design-for-how/9780134211510/",
+    "evidenceScope": "Teoretiskt, analytiskt eller metodologiskt ramverk",
+    "note": "En praktisk designheuristik som skiljer kunskaps-, färdighets-, motivations-, vane- och miljöhinder.",
+    "classificationNote": "Källorna beskriver postens forskningsfält eller ramverk. Bedömningen avser postens roll och användning i litteraturen.",
+    "backgroundUse": "Planera och utforma undervisning"
+  },
+  {
+    "method": "Teoretiska ramverk i kvalitativ forskning",
+    "d": null,
+    "tier": null,
+    "studies": null,
+    "source": "Collins & Stockton (2018) — https://doi.org/10.1177/1609406918797475",
+    "perspective": "Forskningsmetodik",
+    "type": "Teori, modell eller forskningsramverk",
+    "classificationSources": "Collins & Stockton (2018) — https://doi.org/10.1177/1609406918797475",
+    "evidenceScope": "Teoretiskt, analytiskt eller metodologiskt ramverk",
+    "note": "Ramverket beskriver hur teori vägleder forskningsfrågor, analys och tolkning i kvalitativa studier.",
+    "classificationNote": "Källorna beskriver postens forskningsfält eller ramverk. Bedömningen avser postens roll och användning i litteraturen.",
+    "backgroundUse": "Undersöka undervisning och tolka forskning",
+    "studySetting": "framework"
+  },
+  {
+    "method": "Ertmer och Newbys lärandeteoretiska kontinuum",
+    "d": null,
+    "tier": null,
+    "studies": null,
+    "source": "Ertmer & Newby (1993/2013) — https://doi.org/10.1111/j.1937-8327.1993.tb00605.x",
+    "perspective": "Didaktik",
+    "type": "Teori, modell eller forskningsramverk",
+    "classificationSources": "Ertmer & Newby (1993/2013) — https://doi.org/10.1111/j.1937-8327.1993.tb00605.x",
+    "evidenceScope": "Teoretiskt, analytiskt eller metodologiskt ramverk",
+    "note": "En jämförande designheuristik för val mellan behavioristiska, kognitiva och konstruktivistiska ansatser utifrån uppgift och tidigare kunnande. Kursunderlagets metodvalskurva är en syntes.",
+    "classificationNote": "Källorna beskriver postens forskningsfält eller ramverk. Bedömningen avser postens roll och användning i litteraturen.",
+    "backgroundUse": "Planera och utforma undervisning",
+    "studySetting": "framework"
+  },
+  {
+    "method": "Great Teaching Toolkit",
+    "d": null,
+    "tier": null,
+    "studies": null,
+    "source": "Coe et al. (2020) — https://www.cambridgeinternational.org/support-and-training-for-schools/leading-learning-and-teaching-with-cambridge/reflective-practice-and-school-evaluation/great-teaching-toolkit/",
+    "perspective": "Professions- och skolutveckling",
+    "type": "Teori, modell eller forskningsramverk",
+    "classificationSources": "Coe et al. (2020) — https://www.cambridgeinternational.org/support-and-training-for-schools/leading-learning-and-teaching-with-cambridge/reflective-practice-and-school-evaluation/great-teaching-toolkit/",
+    "evidenceScope": "Teoretiskt, analytiskt eller metodologiskt ramverk",
+    "note": "Forskningsöversikten organiserar undervisningskvalitet i fyra dimensioner och ger en grund för professionsutveckling.",
+    "classificationNote": "Källorna beskriver postens forskningsfält eller ramverk. Bedömningen avser postens roll och användning i litteraturen.",
+    "backgroundUse": "Kollegialt lärande och professionsutveckling",
+    "classroomRelevance": "Använd dimensionerna som underlag för kollegial observation och samtal om undervisning. Coe m.fl. sammanställer forskning bakom dimensionerna.",
+    "studySetting": "framework"
+  },
+  {
+    "method": "Klassisk betingning / Pavlovian conditioning",
+    "d": null,
+    "tier": null,
+    "studies": null,
+    "source": "Pavlovian Learning and Conditioned Reinforcement — https://pmc.ncbi.nlm.nih.gov/articles/PMC10364091/",
+    "perspective": "Behaviorism",
+    "type": "Teori, modell eller forskningsramverk",
+    "classificationSources": "Pavlovian Learning and Conditioned Reinforcement — https://pmc.ncbi.nlm.nih.gov/articles/PMC10364091/",
+    "evidenceScope": "Teori eller modell med empirisk forskningsgrund",
+    "note": "Experiment undersöker hur en signal kan utlösa en inlärd respons efter att ha förknippats med en annan händelse.",
+    "classificationNote": "Källorna beskriver postens forskningsfält eller ramverk. Bedömningen avser postens roll och användning i litteraturen.",
+    "backgroundUse": "Förstå lärande och elevers erfarenheter",
+    "studySetting": "lab"
+  },
+  {
+    "method": "Operant betingning, ABC och förstärkningsscheman",
+    "d": null,
+    "tier": null,
+    "studies": null,
+    "source": "Ferster & Skinner (1957) — https://www.bfskinner.org/wp-content/uploads/2015/05/Schedules_of_Reinforcement_PDF.pdf",
+    "perspective": "Behaviorism",
+    "type": "Teori, modell eller forskningsramverk",
+    "classificationSources": "Ferster & Skinner (1957) — https://www.bfskinner.org/wp-content/uploads/2015/05/Schedules_of_Reinforcement_PDF.pdf",
+    "evidenceScope": "Teori eller modell med empirisk forskningsgrund",
+    "note": "Experiment undersöker hur konsekvenser förändrar beteendefrekvens. ABC beskriver antecedent, beteende och konsekvens. Schemana anger när förstärkning ges.",
+    "classificationNote": "Källorna beskriver postens forskningsfält eller ramverk. Bedömningen avser postens roll och användning i litteraturen.",
+    "backgroundUse": "Förstå lärande och elevers erfarenheter",
+    "relatedPractices": "Förstärkning / token economy; PBIS / skolövergripande positivt beteendestöd; Programmerad undervisning och undervisningsmaskiner",
+    "studySetting": "lab"
+  },
+  {
+    "method": "Tillämpad beteendeanalys / TBA",
+    "d": null,
+    "tier": null,
+    "studies": null,
+    "source": "Baer, Wolf & Risley (1968) — https://doi.org/10.1901/jaba.1968.1-91",
+    "perspective": "Behaviorism",
+    "type": "Teori, modell eller forskningsramverk",
+    "classificationSources": "Baer, Wolf & Risley (1968) — https://doi.org/10.1901/jaba.1968.1-91",
+    "evidenceScope": "Teoretiskt, analytiskt eller metodologiskt ramverk",
+    "note": "En forskningstradition som mäter socialt betydelsefulla beteenden och prövar avgränsade förändringar. Kartans token economy och PBIS är konkreta tillämpningar med egna underlag.",
+    "classificationNote": "Källorna beskriver postens forskningsfält eller ramverk. Bedömningen avser postens roll och användning i litteraturen.",
+    "backgroundUse": "Undersöka undervisning och tolka forskning",
+    "relatedPractices": "Förstärkning / token economy; PBIS / skolövergripande positivt beteendestöd"
+  },
+  {
+    "method": "Programmerad undervisning och undervisningsmaskiner",
+    "d": null,
+    "tier": 3,
+    "studies": null,
+    "source": "Skinner (1958) — https://doi.org/10.1126/science.128.3330.969; Programmed Instruction in Secondary Education — https://doi.org/10.1080/00220671.1982.10885369",
+    "perspective": "Behaviorism; Didaktik",
+    "info": "Eleven arbetar i små sekvenser med aktiva svar och snabb respons. Tier 3 avser varierade utvärderingar av programmerad undervisning i sekundärskolan. Ingen enskild maskin tillskrivs ett effektvärde.",
+    "type": "Undervisningsinsats",
+    "classificationSources": "Skinner (1958) — https://doi.org/10.1126/science.128.3330.969; Programmed Instruction in Secondary Education — https://doi.org/10.1080/00220671.1982.10885369",
+    "classificationNote": "Eleven arbetar i små sekvenser med aktiva svar och snabb respons. Tier 3 avser varierade utvärderingar av programmerad undervisning i sekundärskolan. Ingen enskild maskin tillskrivs ett effektvärde.",
+    "valueStatus": "Redaktionell Tier-bedömning. Jämförbart d/g har inte valts.",
+    "effectSummary": "Inget verifierat standardiserat värde valt för det exakta upplägget. Se underlag och källor.",
+    "studyCountDetail": "Kulik m.fl. (1982) inkluderade 48 oberoende utvärderingar i sekundärskolan.",
+    "studySetting": "education"
+  },
+  {
+    "method": "Kognitiva scheman och ACT-teorin",
+    "d": null,
+    "tier": null,
+    "studies": null,
+    "source": "Anderson (1982), Acquisition of Cognitive Skill — https://doi.org/10.1037/0033-295X.89.4.369",
+    "perspective": "Kognitivt perspektiv / Science of Learning",
+    "type": "Teori, modell eller forskningsramverk",
+    "classificationSources": "Anderson (1982), Acquisition of Cognitive Skill — https://doi.org/10.1037/0033-295X.89.4.369",
+    "evidenceScope": "Teori eller modell med empirisk forskningsgrund",
+    "note": "Scheman beskriver organiserad kunskap. Andersons ACT-teori är en särskild modell för hur deklarativ kunskap och procedurer utvecklas vid färdighetsinlärning.",
+    "classificationNote": "Källorna beskriver postens forskningsfält eller ramverk. Bedömningen avser postens roll och användning i litteraturen.",
+    "backgroundUse": "Förstå lärande och elevers erfarenheter"
+  },
+  {
+    "method": "Lärandevetenskap / Learning Sciences",
+    "d": null,
+    "tier": null,
+    "studies": null,
+    "source": "Sawyer (ed.), The Cambridge Handbook of the Learning Sciences — https://doi.org/10.1017/9781108888295",
+    "perspective": "Forskningsmetodik",
+    "type": "Teori, modell eller forskningsramverk",
+    "classificationSources": "Sawyer (ed.), The Cambridge Handbook of the Learning Sciences — https://doi.org/10.1017/9781108888295",
+    "evidenceScope": "Teoretiskt, analytiskt eller metodologiskt ramverk",
+    "note": "Ett tvärvetenskapligt forskningsfält om lärande i olika miljöer. Fältet rymmer flera teorier och forskningsmetoder.",
+    "classificationNote": "Källorna beskriver postens forskningsfält eller ramverk. Bedömningen avser postens roll och användning i litteraturen.",
+    "backgroundUse": "Undersöka undervisning och tolka forskning"
+  },
+  {
+    "method": "Piagets genetiska epistemologi och konstruktivism",
+    "d": null,
+    "tier": null,
+    "studies": null,
+    "source": "Piaget, Genetic Epistemology — https://doi.org/10.7312/piag91272",
+    "perspective": "Konstruktivism",
+    "type": "Teori, modell eller forskningsramverk",
+    "classificationSources": "Piaget, Genetic Epistemology — https://doi.org/10.7312/piag91272",
+    "evidenceScope": "Teoretiskt, analytiskt eller metodologiskt ramverk",
+    "note": "Teorin beskriver kunskapsutveckling genom bland annat assimilation och ackommodation. Specifika undervisningsupplägg behöver egna effektbedömningar.",
+    "classificationNote": "Källorna beskriver postens forskningsfält eller ramverk. Bedömningen avser postens roll och användning i litteraturen.",
+    "backgroundUse": "Förstå lärande och elevers erfarenheter"
+  },
+  {
+    "method": "Vygotskijs sociokulturella teori",
+    "d": null,
+    "tier": null,
+    "studies": null,
+    "source": "John-Steiner & Mahn (1996) — https://doi.org/10.1207/s15326985ep3103-4_4",
+    "perspective": "Sociokulturellt perspektiv",
+    "type": "Teori, modell eller forskningsramverk",
+    "classificationSources": "John-Steiner & Mahn (1996) — https://doi.org/10.1207/s15326985ep3103-4_4",
+    "evidenceScope": "Teoretiskt, analytiskt eller metodologiskt ramverk",
+    "note": "Språk, kulturella redskap och social interaktion medierar lärande och utveckling. Utvecklingszonen och konkret lärarstöttning har egna poster.",
+    "classificationNote": "Källorna beskriver postens forskningsfält eller ramverk. Bedömningen avser postens roll och användning i litteraturen.",
+    "backgroundUse": "Förstå lärande och elevers erfarenheter"
+  },
+  {
+    "method": "Spiralprincipen i läroplanen / spiral curriculum",
+    "d": null,
+    "tier": null,
+    "studies": null,
+    "source": "Bruner (1960), The Process of Education — https://www.hup.harvard.edu/books/9780674710016",
+    "perspective": "Didaktik",
+    "type": "Teori, modell eller forskningsramverk",
+    "classificationSources": "Bruner (1960), The Process of Education — https://www.hup.harvard.edu/books/9780674710016",
+    "evidenceScope": "Teoretiskt, analytiskt eller metodologiskt ramverk",
+    "note": "En princip för att återvända till centrala idéer med ökande komplexitet och fördjupning.",
+    "classificationNote": "Källorna beskriver postens forskningsfält eller ramverk. Bedömningen avser postens roll och användning i litteraturen.",
+    "backgroundUse": "Planera och utforma undervisning"
+  },
+  {
+    "method": "Kognitivt lärlingskap / cognitive apprenticeship",
+    "d": null,
+    "tier": null,
+    "studies": null,
+    "source": "Collins, Brown & Holum (1991) — https://eric.ed.gov/?id=EJ440511",
+    "perspective": "Didaktik",
+    "type": "Teori, modell eller forskningsramverk",
+    "classificationSources": "Collins, Brown & Holum (1991) — https://eric.ed.gov/?id=EJ440511",
+    "evidenceScope": "Teoretiskt, analytiskt eller metodologiskt ramverk",
+    "note": "Ett designramverk som gör expertens tänkande synligt genom modellering, coachning, stöd, artikulering, reflektion och utforskning.",
+    "classificationNote": "Källorna beskriver postens forskningsfält eller ramverk. Bedömningen avser postens roll och användning i litteraturen.",
+    "backgroundUse": "Planera och utforma undervisning",
+    "relatedPractices": "Kognitiv modellering / tänka högt; Lärarstöttning / scaffolding med avtrappat stöd; Ömsesidig undervisning / reciprocal teaching",
+    "studySetting": "framework"
+  },
+  {
+    "method": "Ömsesidig undervisning / reciprocal teaching",
+    "d": null,
+    "tier": 3,
+    "studies": null,
+    "source": "Palincsar & Brown (1984) — https://doi.org/10.1207/s1532690xci0102_1; Rosenshine & Meister (1994) — https://doi.org/10.3102/00346543064004479; Palincsar, Zone of Proximal Development — https://eric.ed.gov/?id=ED246385; National Reading Panel, chapter 4, part II — https://www.nichd.nih.gov/sites/default/files/publications/pubs/nrp/Documents/ch4-II.pdf",
+    "perspective": "Språkutveckling; Sociokulturellt perspektiv",
+    "info": "Elever turas om att leda textsamtal med förutsägelser, frågor, klargöranden och sammanfattningar. Tier 3 speglar blandade upplägg och olika läsförståelsemått i översikten.",
+    "type": "Undervisningsinsats",
+    "classificationSources": "Palincsar & Brown (1984) — https://doi.org/10.1207/s1532690xci0102_1; Rosenshine & Meister (1994) — https://doi.org/10.3102/00346543064004479; Palincsar, Zone of Proximal Development — https://eric.ed.gov/?id=ED246385",
+    "classificationNote": "Elever turas om att leda textsamtal med förutsägelser, frågor, klargöranden och sammanfattningar. Tier 3 speglar blandade upplägg och olika läsförståelsemått i översikten.",
+    "valueStatus": "Publicerade utfallsskattningar",
+    "effectRangeLow": 0.34,
+    "effectRangeHigh": 0.88,
+    "effectSummary": "National Reading Panel: medianeffekter 0,34 på standardiserade test och 0,88 på forskarskapade test i delunderlaget om ömsesidig undervisning.",
+    "valueStatusShort": "Publicerade utfallsskattningar",
+    "studySetting": "education"
+  },
+  {
+    "method": "Sju handlingsmöjligheter i CSCL",
+    "d": null,
+    "tier": null,
+    "studies": null,
+    "source": "Jeong & Hmelo-Silver (2016) — https://doi.org/10.1080/00461520.2016.1158654",
+    "perspective": "Digitalt lärande; Samarbetslärande",
+    "type": "Teori, modell eller forskningsramverk",
+    "classificationSources": "Jeong & Hmelo-Silver (2016) — https://doi.org/10.1080/00461520.2016.1158654",
+    "evidenceScope": "Teoretiskt, analytiskt eller metodologiskt ramverk",
+    "note": "Ramverket beskriver vad digitala verktyg kan möjliggöra vid gemensamt lärande. Kartans CSCL-post gäller studerade insatser.",
+    "classificationNote": "Källorna beskriver postens forskningsfält eller ramverk. Bedömningen avser postens roll och användning i litteraturen.",
+    "backgroundUse": "Planera och utforma undervisning",
+    "relatedPractices": "CSCL / digitalt kollaborativt lärande",
+    "studySetting": "framework"
+  },
+  {
+    "method": "Gemensamt reglerat lärande / SSRL",
+    "d": null,
+    "tier": null,
+    "studies": null,
+    "source": "Järvelä et al. (2016) — https://www.sciencedirect.com/science/article/pii/S0959475215300384",
+    "perspective": "Samarbetslärande",
+    "type": "Teori, modell eller forskningsramverk",
+    "classificationSources": "Järvelä et al. (2016) — https://www.sciencedirect.com/science/article/pii/S0959475215300384",
+    "evidenceScope": "Teori eller modell med empirisk forskningsgrund",
+    "note": "Studier undersöker hur grupper kollektivt reglerar mål, strategier och framsteg. Det är en lärprocess som kan mätas i flera olika uppgifter.",
+    "classificationNote": "Källorna beskriver postens forskningsfält eller ramverk. Bedömningen avser postens roll och användning i litteraturen.",
+    "backgroundUse": "Förstå lärande och elevers erfarenheter",
+    "studySetting": "observation"
+  },
+  {
+    "method": "Pusselmetoden / Jigsaw",
+    "d": null,
+    "tier": 3,
+    "studies": null,
+    "source": "Systematic review and meta-analyses (2023) — https://pubmed.ncbi.nlm.nih.gov/37599768/; Systematic review (2024) — https://doi.org/10.3102/00346543241230064",
+    "perspective": "Samarbetslärande",
+    "info": "Elever fördjupar sig i expertgrupper och återvänder för att undervisa sin hemgrupp. Tier 3 tar hänsyn till heterogena jämförelser och metodproblem.",
+    "type": "Undervisningsinsats",
+    "classificationSources": "Systematic review and meta-analyses (2023) — https://pubmed.ncbi.nlm.nih.gov/37599768/; Systematic review (2024) — https://doi.org/10.3102/00346543241230064",
+    "classificationNote": "Elever fördjupar sig i expertgrupper och återvänder för att undervisa sin hemgrupp. Tier 3 tar hänsyn till heterogena jämförelser och metodproblem.",
+    "valueStatus": "Publicerade utfallsskattningar",
+    "effectRangeLow": 0.28,
+    "effectRangeHigh": 0.77,
+    "effectSummary": "Översikten från 2023: självuppfattad självkänsla i skolan g = 0,28 (osäkert resultat) och skolprestation g = 0,77 (stor variation mellan studier).",
+    "valueStatusShort": "Publicerade utfallsskattningar",
+    "studySetting": "education"
+  },
+  {
+    "method": "Paperts konstruktionism",
+    "d": null,
+    "tier": null,
+    "studies": null,
+    "source": "Constructionism, Cambridge Handbook — https://www.cambridge.org/core/books/abs/cambridge-handbook-of-the-learning-sciences/constructionism/F2B7A74BE6D50C91EA0E4F3AF766065C",
+    "perspective": "Konstruktivism",
+    "type": "Teori, modell eller forskningsramverk",
+    "classificationSources": "Constructionism, Cambridge Handbook — https://www.cambridge.org/core/books/abs/cambridge-handbook-of-the-learning-sciences/constructionism/F2B7A74BE6D50C91EA0E4F3AF766065C",
+    "evidenceScope": "Teoretiskt, analytiskt eller metodologiskt ramverk",
+    "note": "En teori om lärande genom att skapa meningsfulla artefakter som kan delas och undersökas av andra.",
+    "classificationNote": "Källorna beskriver postens forskningsfält eller ramverk. Bedömningen avser postens roll och användning i litteraturen.",
+    "backgroundUse": "Planera och utforma undervisning"
+  },
+  {
+    "method": "Socialkonstruktionism",
+    "d": null,
+    "tier": null,
+    "studies": null,
+    "source": "Gergen (1985) — https://doi.org/10.1037/0003-066X.40.3.266",
+    "perspective": "Forskningsmetodik",
+    "type": "Teori, modell eller forskningsramverk",
+    "classificationSources": "Gergen (1985) — https://doi.org/10.1037/0003-066X.40.3.266",
+    "evidenceScope": "Teoretiskt, analytiskt eller metodologiskt ramverk",
+    "note": "En kunskapsteoretisk tradition som analyserar hur kategorier och förståelser formas i social praktik.",
+    "classificationNote": "Källorna beskriver postens forskningsfält eller ramverk. Bedömningen avser postens roll och användning i litteraturen.",
+    "backgroundUse": "Undersöka undervisning och tolka forskning"
+  },
+  {
+    "method": "Banduras socialkognitiva teori",
+    "d": null,
+    "tier": null,
+    "studies": null,
+    "source": "Bandura (2001) — https://doi.org/10.1146/annurev.psych.52.1.1; Bandura (1965) — https://doi.org/10.1037/h0022070",
+    "perspective": "Socialkognitiva perspektiv",
+    "type": "Teori, modell eller forskningsramverk",
+    "classificationSources": "Bandura (2001) — https://doi.org/10.1146/annurev.psych.52.1.1; Bandura (1965) — https://doi.org/10.1037/h0022070",
+    "evidenceScope": "Teori eller modell med empirisk forskningsgrund",
+    "note": "Ramverket kopplar modellinlärning, förväntningar, agens och självtillit. Experiment kan pröva en mekanism i taget, till exempel skillnaden mellan inlärning och uppvisat beteende.",
+    "classificationNote": "Källorna beskriver postens forskningsfält eller ramverk. Bedömningen avser postens roll och användning i litteraturen.",
+    "backgroundUse": "Förstå lärande och elevers erfarenheter",
+    "relatedPractices": "Kognitiv modellering / tänka högt; Observationslärande / kamratmodell; Självreglerat lärande (SRL) & metakognition"
+  },
+  {
+    "method": "Biologiskt primär och sekundär kunskap",
+    "d": null,
+    "tier": null,
+    "studies": null,
+    "source": "Geary (2008) — https://doi.org/10.1080/00461520802392133; Sweller, van Merriënboer & Paas (2019) — https://doi.org/10.1007/s10648-019-09465-5",
+    "perspective": "Kognitivt perspektiv / Science of Learning",
+    "type": "Teori, modell eller forskningsramverk",
+    "classificationSources": "Geary (2008) — https://doi.org/10.1080/00461520802392133; Sweller, van Merriënboer & Paas (2019) — https://doi.org/10.1007/s10648-019-09465-5",
+    "evidenceScope": "Teoretiskt, analytiskt eller metodologiskt ramverk",
+    "note": "En evolutionär förklaringsmodell som skiljer förmågor människor är predisponerade att tillägna sig från kulturellt utvecklade kunskaper. Distinktionen ger inget generellt effektmått för explicit undervisning.",
+    "classificationNote": "Källorna beskriver postens forskningsfält eller ramverk. Bedömningen avser postens roll och användning i litteraturen.",
+    "backgroundUse": "Förstå lärande och elevers erfarenheter"
+  },
+  {
+    "method": "Signalering i multimedial undervisning",
+    "d": null,
+    "tier": 3,
+    "studies": null,
+    "source": "Schneider et al. (2018) — https://doi.org/10.1016/j.edurev.2017.11.001; Mayer & Fiorella, Reducing Extraneous Processing — https://doi.org/10.1017/9781108894333.019",
+    "perspective": "Kognitivt perspektiv / Science of Learning",
+    "info": "Visuella eller verbala ledtrådar framhäver viktig information. Tier 3 gäller en bred sammanställning av olika ledtrådar, material och lärandemått.",
+    "type": "Undervisningsinsats",
+    "classificationSources": "Schneider et al. (2018) — https://doi.org/10.1016/j.edurev.2017.11.001; Mayer & Fiorella, Reducing Extraneous Processing — https://doi.org/10.1017/9781108894333.019",
+    "classificationNote": "Visuella eller verbala ledtrådar framhäver viktig information. Tier 3 gäller en bred sammanställning av olika ledtrådar, material och lärandemått.",
+    "valueStatus": "Publicerade utfallsskattningar",
+    "effectRangeLow": 0.33,
+    "effectRangeHigh": 0.53,
+    "effectSummary": "Schneider m.fl. (2018): överföring g = 0,33 och retention g = 0,53.",
+    "valueStatusShort": "Publicerade utfallsskattningar"
+  },
+  {
+    "method": "Rumslig närhet / spatial contiguity",
+    "d": null,
+    "tier": 3,
+    "studies": null,
+    "source": "Schroeder & Cenkci (2018) — https://eric.ed.gov/?id=EJ1186641; Multimedia design meta-analysis (2025) — https://doi.org/10.1016/j.edurev.2025.100730",
+    "perspective": "Kognitivt perspektiv / Science of Learning",
+    "info": "Relaterad text och bild placeras nära varandra. Översikternas olika urval och resultat motiverar Tier 3 och att inget gemensamt d/g anges här.",
+    "type": "Undervisningsinsats",
+    "classificationSources": "Schroeder & Cenkci (2018) — https://eric.ed.gov/?id=EJ1186641; Multimedia design meta-analysis (2025) — https://doi.org/10.1016/j.edurev.2025.100730",
+    "classificationNote": "Relaterad text och bild placeras nära varandra. Översikternas olika urval och resultat motiverar Tier 3 och att inget gemensamt d/g anges här.",
+    "valueStatus": "Publicerade utfallsskattningar",
+    "effectRangeLow": 0.13,
+    "effectRangeHigh": 0.63,
+    "effectSummary": "Rumslig närhet: g = 0,13 i den Mayer-avgränsade syntesen (2025) och g = 0,63 i Schroeder och Cenkci (2018). Skillnaden speglar olika urval.",
+    "valueStatusShort": "Publicerade utfallsskattningar"
+  },
+  {
+    "method": "Segmentering i multimedial undervisning",
+    "d": 0.19,
+    "tier": 3,
+    "studies": null,
+    "source": "Rey et al. (2019) — https://doi.org/10.1007/s10648-018-9456-4; Multimedia design meta-analysis (2025) — https://doi.org/10.1016/j.edurev.2025.100730",
+    "perspective": "Kognitivt perspektiv / Science of Learning",
+    "info": "Materialet presenteras i hanterbara avsnitt. Sammanställningarna ger olika resultat beroende på urval och genomförande. Tier 3 gäller detta blandade underlag.",
+    "type": "Undervisningsinsats",
+    "classificationSources": "Rey et al. (2019) — https://doi.org/10.1007/s10648-018-9456-4; Multimedia design meta-analysis (2025) — https://doi.org/10.1016/j.edurev.2025.100730",
+    "classificationNote": "Materialet presenteras i hanterbara avsnitt. Sammanställningarna ger olika resultat beroende på urval och genomförande. Tier 3 gäller detta blandade underlag.",
+    "valueStatus": "Publicerade utfallsskattningar",
+    "effectSummary": "Den Mayer-avgränsade syntesen (2025) skattade g = 0,19, statistiskt osäkert. En tidigare bredare syntes rapporterade mer gynnsamma resultat.",
+    "suppressInterval": true,
+    "valueStatusShort": "Publicerade utfallsskattningar"
+  },
+  {
+    "method": "Rosenshines tio undervisningsprinciper",
+    "d": null,
+    "tier": null,
+    "studies": null,
+    "type": "Forskningsramverk",
+    "source": "Rosenshine (2012) — https://eric.ed.gov/?id=EJ971753",
+    "note": "Syntes av forskning som ger planeringsstöd för bland annat modellering, små steg och förståelsekontroller. Den bredare insatsen explicit undervisning ligger i kartan.",
+    "perspective": "Didaktik",
+    "evidenceScope": "Teoretiskt, analytiskt eller metodologiskt ramverk",
+    "backgroundUse": "Planera och utforma undervisning",
+    "relatedPractices": "Direkt undervisning / explicit instruction; Worked examples / genomarbetade exempel",
+    "studySetting": "framework"
+  },
+  {
+    "method": "Radikal konstruktivism / von Glasersfeld",
+    "d": null,
+    "tier": null,
+    "studies": null,
+    "type": "Forskningsramverk",
+    "source": "von Glasersfeld (1991) — https://doi.org/10.1007/0-306-47201-5",
+    "note": "Kunskapsteoretiskt ramverk om hur den lärande bygger och reviderar sin förståelse. I matematikdidaktik används det för att tolka elevers resonemang.",
+    "perspective": "Konstruktivism",
+    "evidenceScope": "Teoretiskt, analytiskt eller metodologiskt ramverk",
+    "backgroundUse": "Förstå lärande och elevers erfarenheter"
   }
 ]

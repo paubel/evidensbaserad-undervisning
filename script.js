@@ -1,12 +1,25 @@
 const english = document.documentElement.lang === "en";
 const t = (sv, en) => english ? en : sv;
 const get = id => document.getElementById(id);
+const masthead = document.querySelector(".masthead");
+const updateMastheadHeight = () => {
+  document.documentElement.style.setProperty("--masthead-height", `${masthead.offsetHeight}px`);
+};
+updateMastheadHeight();
+new ResizeObserver(updateMastheadHeight).observe(masthead);
 const svg = get("evidenceChart");
 const dialog = get("infoModal");
 const modalTitle = get("modalTitle");
 const modalBody = get("modalBody");
 const search = get("methodSearch");
 const tierFilter = get("tierFilter");
+const settingFilter = get("settingFilter");
+const settingLabels = {
+  education: t("Prövning i undervisningsmiljö", "Tests in educational settings"),
+  lab: t("Laboratorieexperiment", "Laboratory experiments"),
+  observation: t("Observation eller processstudier", "Observation or process studies"),
+  framework: t("Ramverk eller syntes", "Framework or synthesis"),
+};
 const perspectiveFilter = get("perspectiveFilter");
 const clearFilters = get("clearFilters");
 const list = get("listView");
@@ -21,12 +34,13 @@ const number = (value, digits = 2) => value.toLocaleString(locale, {
   minimumFractionDigits: digits,
   maximumFractionDigits: digits
 });
-const effect = entry => Number.isFinite(entry.d)
+const effect = entry => entry.effectRangeLow != null
+  ? `${number(entry.effectRangeLow)} … ${number(entry.effectRangeHigh)}`
+  : Number.isFinite(entry.d)
   ? `d/g ≈ ${entry.d.toLocaleString(locale, { minimumFractionDigits: 2, maximumFractionDigits: 3 })}`
   : t("Ej d/g", "No d/g");
-const teachingEntries = chartData.filter(entry => entry.tier !== null);
-const backgroundEntries = chartData.filter(entry => entry.tier === null);
-const effectLimit = Math.max(...teachingEntries.filter(entry => Number.isFinite(entry.d)).map(entry => Math.abs(entry.d)));
+const researchPage = t("forskning.html", "research-en.html");
+const effectLimit = Math.max(...chartData.filter(entry => Number.isFinite(entry.d)).map(entry => Math.abs(entry.d)));
 
 function markEffect(node, entry) {
   if (!Number.isFinite(entry.d)) return;
@@ -94,28 +108,25 @@ function showInfoModal(entry, trigger) {
     dd.append(value);
     facts.append(element("dt", label), dd);
   };
-  if (entry.tier === null) {
-    addFact(t("Typ av forskningsunderlag", "Type of research evidence"), entry.evidenceScope);
-  } else {
-    const tier = element("a", `Tier ${entry.tier}`);
-    tier.href = `#tier-${entry.tier}`;
-    tier.addEventListener("click", () => {
-      opener = null;
-      dialog.close();
-      const target = get(`tier-${entry.tier}`);
-      target.tabIndex = -1;
-      target.focus({ preventScroll: true });
-    });
-    addFact(t("Evidensstyrka för kausal tolkning", "Strength of evidence for causal interpretation"), tier);
-    addFact(t("Effektstorlek", "Effect size"), Number.isFinite(entry.d) ? effect(entry) : t("Jämförbart d/g saknas", "No comparable d/g selected"));
-    if (Number.isFinite(entry.d) && !entry.suppressInterval) {
-      const reported = Number.isFinite(entry.ciLow) && Number.isFinite(entry.ciHigh);
-      const value = reported
-        ? `${number(entry.ciLow)}${t(" till ", " to ")}${number(entry.ciHigh)}`
-        : t("Illustrativt intervall i kartan", "Illustrative interval in the map");
-      addFact(reported ? t("Rapporterat 95 % konfidensintervall", "Reported 95% confidence interval") : t("Osäkerhet", "Uncertainty"), value);
-    }
+  const tier = element("a", `Tier ${entry.tier}`);
+  tier.href = `#tier-${entry.tier}`;
+  tier.addEventListener("click", () => {
+    opener = null;
+    dialog.close();
+    const target = get(`tier-${entry.tier}`);
+    target.tabIndex = -1;
+    target.focus({ preventScroll: true });
+  });
+  addFact(t("Evidensstyrka för kausal tolkning", "Strength of evidence for causal interpretation"), tier);
+  addFact(t("Effektstorlek", "Effect size"), entry.effectSummary || (Number.isFinite(entry.d) ? effect(entry) : t("Jämförbart d/g saknas", "No comparable d/g selected")));
+  if (Number.isFinite(entry.d) && !entry.suppressInterval) {
+    const reported = Number.isFinite(entry.ciLow) && Number.isFinite(entry.ciHigh);
+    const value = reported
+      ? `${number(entry.ciLow)}${t(" till ", " to ")}${number(entry.ciHigh)}`
+      : t("Illustrativt intervall i kartan", "Illustrative interval in the map");
+    addFact(reported ? t("Rapporterat 95 % konfidensintervall", "Reported 95% confidence interval") : t("Osäkerhet", "Uncertainty"), value);
   }
+  addFact(t("Forskningsmiljö och underlag", "Research setting and evidence"), settingLabels[entry.studySetting] || t("Ej särskilt klassificerad här", "Not separately classified here"));
   addFact(t("Utfall", "Outcome"), entry.outcome);
   addFact(t("Jämförelse", "Comparison"), entry.comparator);
   addFact(t("Studieunderlag", "Study evidence"), entry.studyCountDetail ||
@@ -129,12 +140,28 @@ function showInfoModal(entry, trigger) {
   }
   addFact(t("Begreppsgrupp", "Concept group"), entry.conceptGroup);
   addFact(t("Typ", "Type"), entry.type);
-  addFact(entry.tier === null ? t("Vad underlaget handlar om", "What the evidence examines") : t("Kommentar och underlag för Tier", "Notes and basis for the tier"), entry.note);
+  addFact(t("Kommentar och underlag för Tier", "Notes and basis for the tier"), entry.note);
+  const related = Object.hasOwn(researchByMethod, entry.method) && researchByMethod[entry.method];
+  if (related) {
+    const links = element("ul");
+    for (const background of related) {
+      const row = element("li");
+      const link = element("a", background);
+      link.href = `${researchPage}?${new URLSearchParams({ post: background })}`;
+      row.append(link);
+      links.append(row);
+    }
+    addFact(t("Närliggande forskningsbakgrund", "Related research background"), links);
+  }
   addFact(t("Status för värdet", "Effect value status"), [entry.valueStatus, entry.valueStatusDetail].filter(Boolean).join(" · "));
   addFact(t("Koppling till handbok", "Handbook reference"), entry.pdfPages && `${t("Sidor", "Pages")} ${entry.pdfPages}. ${entry.pdfContext || ""}`);
   if (entry.info) modalBody.append(element("p", entry.info));
   modalBody.append(sourceContent(entry.source || ""), facts);
-  dialog.showModal();
+  if (!dialog.open) dialog.showModal();
+  else {
+    modalTitle.tabIndex = -1;
+    modalTitle.focus();
+  }
   dialog.scrollTop = 0;
 }
 dialog.addEventListener("close", () => opener?.focus({ preventScroll: true }));
@@ -164,7 +191,7 @@ function tagList(entry) {
   return tags;
 }
 
-const availablePerspectives = [...new Set(teachingEntries.flatMap(perspectives))];
+const availablePerspectives = [...new Set(chartData.flatMap(perspectives))];
 availablePerspectives.sort((a, b) => a.localeCompare(b, locale));
 const researchPerspectives = new Set([
   t("Kognitivt perspektiv / Science of Learning", "Cognitive perspective / Science of Learning"),
@@ -182,7 +209,7 @@ function normalise(value) {
   return value.toLowerCase().normalize("NFD").replace(/\p{M}/gu, "");
 }
 const entryText = entry => normalise([entry.method, entry.info, entry.note, entry.perspective, entry.conceptGroup, entry.evidenceScope].join(" "));
-const searchIndex = teachingEntries.map(entry => ({
+const searchIndex = chartData.map(entry => ({
   entry,
   text: entryText(entry),
   perspectives: perspectives(entry)
@@ -190,34 +217,35 @@ const searchIndex = teachingEntries.map(entry => ({
 
 function renderResults() {
   const terms = normalise(search.value.trim()).split(/\s+/);
-  const filtered = expanded ? teachingEntries : searchIndex.filter(item =>
+  const matches = expanded ? chartData : searchIndex.filter(item =>
     terms.every(term => item.text.includes(term)) &&
+    (!settingFilter.value || item.entry.studySetting === settingFilter.value) &&
     (!tierFilter.value || String(item.entry.tier) === tierFilter.value) &&
     (!perspectiveFilter.value || item.perspectives.includes(perspectiveFilter.value))
   ).map(item => item.entry);
-  resultCount.textContent = `${filtered.length} ${t("av", "of")} ${teachingEntries.length} ${t("poster", "entries")}`;
-  clearFilters.disabled = expanded || (!search.value && !tierFilter.value && !perspectiveFilter.value);
-  list.hidden = !expanded && currentView !== "list";
-  get("listKey").hidden = currentView !== "list" || !filtered.length;
-  get("mapKey").hidden = currentView !== "map" || !filtered.length;
+  resultCount.textContent = `${matches.length} ${t("träffar", "matches")}`;
+  clearFilters.disabled = expanded || (!search.value && !tierFilter.value && !perspectiveFilter.value && !settingFilter.value);
+  list.hidden = !matches.length || (!expanded && currentView !== "list");
+  get("listKey").hidden = currentView !== "list" || !matches.length;
+  get("mapKey").hidden = currentView !== "map" || !matches.length;
   const displayArea = get("displayArea");
   const primaryView = currentView === "map" ? map : list;
   if (displayArea.firstElementChild !== primaryView) displayArea.prepend(primaryView);
-  map.hidden = (!expanded && currentView !== "map") || !filtered.length;
+  map.hidden = (!expanded && currentView !== "map") || !matches.length;
   list.replaceChildren();
-  if (!filtered.length) {
+  if (!matches.length) {
     list.hidden = false;
     list.append(element("p", t("Inga träffar. Prova ett annat sökord eller rensa filtren.", "No matches. Try a different search term or clear the filters."), "empty-state"));
     return;
   }
-  if (!map.hidden) renderChart(filtered);
+  if (!map.hidden) renderChart(matches);
   if (list.hidden) return;
   for (let tier = 1; tier <= 6; tier++) {
-    const entries = filtered.filter(entry => entry.tier === tier);
+    const entries = matches.filter(entry => entry.tier === tier);
     if (!entries.length) continue;
     entries.sort((a, b) => {
-      const first = Number.isFinite(a.d) ? a.d : -Infinity;
-      const second = Number.isFinite(b.d) ? b.d : -Infinity;
+      const first = a.d ?? a.effectRangeHigh ?? -Infinity;
+      const second = b.d ?? b.effectRangeHigh ?? -Infinity;
       return first === second ? a.method.localeCompare(b.method, locale) : second - first;
     });
     const group = element("section", undefined, "result-group");
@@ -230,6 +258,7 @@ function renderResults() {
     group.append(heading, rows);
     list.append(group);
   }
+
 }
 
 function resultRow(entry) {
@@ -239,61 +268,26 @@ function resultRow(entry) {
   const title = element("span", undefined, "result-name");
   title.append(element("strong", entry.method));
   if (entry.conceptGroup) title.append(element("small", entry.conceptGroup));
-  if (entry.tier === null) title.append(element("small", entry.note));
+  if (entry.studySetting) title.append(element("small", settingLabels[entry.studySetting]));
   if (entry.perspective) title.append(tagList(entry));
   button.append(title);
-  if (entry.tier !== null) {
-    button.dataset.tier = String(entry.tier);
-    markEffect(button, entry);
-    button.append(element("span", effect(entry), "effect"));
-  }
+  button.dataset.tier = String(entry.tier);
+  markEffect(button, entry);
+  button.append(element("span", effect(entry), "effect"));
   button.addEventListener("click", () => showInfoModal(entry, button));
   row.append(button);
   return row;
 }
 
-const background = get("researchBackground");
-const backgroundSearch = get("backgroundSearch");
-const backgroundResults = get("backgroundResults");
-const backgroundCount = get("backgroundCount");
-const backgroundIndex = backgroundEntries
-  .slice().sort((a, b) => a.method.localeCompare(b.method, locale))
-  .map(entry => ({entry, text: entryText(entry)}));
-get("backgroundTotal").textContent = `(${backgroundEntries.length})`;
-get("backgroundLink").addEventListener("click", () => { background.open = true; });
-
-function renderBackground() {
-  const terms = normalise(backgroundSearch.value.trim()).split(/\s+/);
-  const filtered = expanded ? backgroundIndex : backgroundIndex.filter(item => terms.every(term => item.text.includes(term)));
-  backgroundCount.textContent = `${filtered.length} ${t("av", "of")} ${backgroundEntries.length} ${t("poster", "entries")}`;
-  backgroundResults.replaceChildren();
-  const groups = new Map();
-  for (const {entry} of filtered) {
-    if (!groups.has(entry.evidenceScope)) groups.set(entry.evidenceScope, []);
-    groups.get(entry.evidenceScope).push(entry);
-  }
-  for (const [scope, entries] of groups) {
-    const group = element("section", undefined, "background-group");
-    const rows = element("ul", undefined, "result-list");
-    entries.forEach(entry => rows.append(resultRow(entry)));
-    group.append(element("h3", scope), rows);
-    backgroundResults.append(group);
-  }
-}
 const expandButton = get("expandView");
-let backgroundWasOpen = false;
 function setExpanded(open) {
-  if (open) backgroundWasOpen = background.open;
   expanded = open;
-  background.open = open || backgroundWasOpen;
   get("explore").dataset.expanded = String(open);
   get("searchControls").inert = open;
   get("viewControls").inert = open;
-  get("backgroundSearchControl").hidden = open;
   expandButton.setAttribute("aria-expanded", String(open));
   get("expandLabel").textContent = open ? t("Fäll ihop", "Collapse") : t("Expandera", "Expand");
   renderResults();
-  renderBackground();
 }
 expandButton.addEventListener("click", () => {
   const displayArea = get("displayArea");
@@ -303,15 +297,14 @@ expandButton.addEventListener("click", () => {
   expandButton.focus({ preventScroll: true });
 });
 
-backgroundSearch.addEventListener("input", renderBackground);
-renderBackground();
-
 search.addEventListener("input", renderResults);
 tierFilter.addEventListener("change", renderResults);
+settingFilter.addEventListener("change", renderResults);
 perspectiveFilter.addEventListener("change", renderResults);
 clearFilters.addEventListener("click", () => {
   search.value = "";
   tierFilter.value = "";
+  settingFilter.value = "";
   perspectiveFilter.value = "";
   renderResults();
   search.focus();
@@ -327,6 +320,7 @@ document.querySelectorAll("[data-guide-tier]").forEach(link => {
   link.addEventListener("click", () => {
     search.value = "";
     perspectiveFilter.value = "";
+    settingFilter.value = "";
     tierFilter.value = link.dataset.guideTier;
     if (expanded) setExpanded(false);
     else renderResults();
@@ -360,7 +354,7 @@ function renderChart(plottedData) {
   const bands = Array.from({length: 6}, (_, index) => {
     const tier = index + 1;
     const entries = plottedData.filter(d => d.tier === tier)
-      .sort((a, b) => (b.d ?? -Infinity) - (a.d ?? -Infinity));
+      .sort((a, b) => (b.d ?? b.effectRangeHigh ?? -Infinity) - (a.d ?? a.effectRangeHigh ?? -Infinity));
     const height = Math.max(60, 20 + entries.length * rowHeight);
     const band = { tier, top: bandTop, height };
     entries.forEach((entry, row) => positions.set(entry, bandTop + 10 + (row + 0.5) * rowHeight));
@@ -384,7 +378,7 @@ function renderChart(plottedData) {
     return el;
   };
 
-  const g = make("g");
+  const g = make("g", plottedData.length ? {} : {display: "none"});
 
   // Background bands
   for (const band of bands) {
@@ -445,6 +439,7 @@ function renderChart(plottedData) {
 
   // Bubbles
   plottedData.forEach(d => {
+    const hasRange = d.effectRangeLow != null;
     const hasEffect = Number.isFinite(d.d);
     const px = hasEffect ? x(d.d) : margin.left + 38;
     const py = positions.get(d);
@@ -460,7 +455,16 @@ function renderChart(plottedData) {
 
     }
     let point;
-    if (!hasEffect) {
+    if (hasRange) {
+      point = make("g", {class:"point", "data-effect-range":"true"}, g);
+      const start = x(d.effectRangeLow);
+      const end = x(d.effectRangeHigh);
+      make("line", {x1:start, x2:end, y1:py, y2:py, stroke:"#173c57", "stroke-width":14, opacity:0}, point);
+      make("line", {x1:start, x2:end, y1:py, y2:py, stroke:"#173c57", "stroke-width":3}, point);
+      for (const position of [start, end]) {
+        make("circle", {cx:position, cy:py, r:5, fill:"white", stroke:"#173c57", "stroke-width":2}, point);
+      }
+    } else if (!hasEffect) {
       point = make('path', {d: `M ${px-6} ${py-6} L ${px+6} ${py+6} M ${px+6} ${py-6} L ${px-6} ${py+6}`, stroke: '#111827', 'stroke-width': 3, class: 'point', 'data-missing-effect': 'true'}, g);
     } else if (d.type === "SoL") {
       point = make("rect", {
@@ -490,8 +494,9 @@ function renderChart(plottedData) {
       }
     });
 
-    const labelX = d.d > 0.52 ? px - r - 8 : px + r + 8;
-    const anchor = d.d > 0.52 ? "end" : "start";
+    const alignLeft = (d.effectRangeHigh ?? d.d) > 0.52;
+    const labelX = hasRange ? (alignLeft ? x(d.effectRangeLow) - 9 : x(d.effectRangeHigh) + 9) : (alignLeft ? px - r - 8 : px + r + 8);
+    const anchor = alignLeft ? "end" : "start";
     const label = d.type === "SoL" ? "SoL: " + d.method : d.method;
     const labelEl = make("text", {
       x:labelX,
@@ -506,7 +511,12 @@ function renderChart(plottedData) {
       labelEl.addEventListener("click", () => showInfoModal(d, point));
     }
   });
+
 }
 
-
 renderResults();
+const linkedMethod = new URLSearchParams(location.search).get("post");
+if (linkedMethod) {
+  const entry = chartData.find(item => item.method === linkedMethod);
+  if (entry) showInfoModal(entry, search);
+}

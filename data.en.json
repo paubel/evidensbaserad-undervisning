@@ -465,18 +465,20 @@
     "studies": null,
     "type": "Education research",
     "perspective": "Constructivism",
-    "source": "Gijbels et al. (2005) — https://doi.org/10.3102/00346543075001027",
+    "source": "Gijbels et al. (2005) — https://doi.org/10.3102/00346543075001027; Dochy et al. (2003), Effects of Problem-Based Learning: A Meta-Analysis — https://doi.org/10.1016/S0959-4752(02)00025-7; Critical Thinking and Clinical Skills in PBL: Umbrella Review (2025) — https://pubmed.ncbi.nlm.nih.gov/40155947/",
     "info": "Pupils develop knowledge through work on a complex problem, often with guidance and reflection.",
-    "note": "The synthesis distinguishes knowledge-based and skill-based outcomes. No comparable d/g is selected here.",
+    "note": "PBL has been extensively studied, particularly in higher education. Tier 3 reflects the mixed evidence for this broad entry. Results vary across factual knowledge, understanding of principles and application. The map assigns no common d/g across these outcomes.",
     "comparator": "Problem-based learning versus conventional instruction",
-    "outcome": "Learning outcomes",
-    "studyCountDetail": "No study count assigned in this version.",
-    "valueStatus": "Research evidence available; no comparable d/g selected",
-    "valueStatusShort": "No comparable d/g",
-    "valueStatusDetail": "The entry is shown in the no-d/g column.",
-    "plotStatus": "No comparable d/g",
+    "outcome": "Subject knowledge, conceptual understanding and application of knowledge",
+    "studyCountDetail": "Dochy et al. (2003) included 43 articles on higher education. This count refers to that review.",
+    "valueStatus": "Published outcome estimates",
+    "valueStatusShort": "Published outcome estimates",
     "classificationNote": "In the established PBL tradition, pupils build understanding by activating prior knowledge and grappling with authentic problems in groups. This grounds its constructivist classification.",
-    "classificationSources": "Hmelo-Silver (2004), Problem-Based Learning: What and How Do Students Learn? — https://doi.org/10.1023/B:EDPR.0000034022.16470.f3; Schmidt, Rotgans & Yew (2011), The Process of Problem-Based Learning — https://pubmed.ncbi.nlm.nih.gov/21752076/; Gijbels et al. (2005), Effects of Problem-Based Learning — https://doi.org/10.3102/00346543075001027"
+    "classificationSources": "Hmelo-Silver (2004), Problem-Based Learning: What and How Do Students Learn? — https://doi.org/10.1023/B:EDPR.0000034022.16470.f3; Schmidt, Rotgans & Yew (2011), The Process of Problem-Based Learning — https://pubmed.ncbi.nlm.nih.gov/21752076/; Gijbels et al. (2005), Effects of Problem-Based Learning — https://doi.org/10.3102/00346543075001027",
+    "effectSummary": "Dochy et al. (2003): knowledge −0.22 and application +0.46. The knowledge finding is sensitive to study selection.",
+    "effectRangeLow": -0.223,
+    "effectRangeHigh": 0.46,
+    "studySetting": "education"
   },
   {
     "method": "Peer instruction",
@@ -562,7 +564,8 @@
     "note": "Studies examine associations between relationships, engagement and achievement.",
     "source": "Roorda et al.; Quin et al.; Roorda et al. (2011), Teacher–Student Relationships, Engagement and Achievement: A Meta-Analysis — https://doi.org/10.3102/0034654311421793",
     "info": "Supportive relationships can help pupils participate and engage with learning.",
-    "evidenceScope": "Empirically studied association or process"
+    "evidenceScope": "Empirically studied association or process",
+    "backgroundUse": "Understand learning and pupils’ experiences"
   },
   {
     "method": "Relational competence",
@@ -573,7 +576,8 @@
     "note": "Observations describe how teachers demonstrate relational competence.",
     "source": "Research on teacher–pupil relationships; Roorda et al. (2011), Teacher–Student Relationships, Engagement and Achievement: A Meta-Analysis — https://doi.org/10.3102/0034654311421793",
     "info": "Teachers use communication, responsiveness and professional judgement to build productive relationships.",
-    "evidenceScope": "Empirically studied association or process"
+    "evidenceScope": "Empirically studied association or process",
+    "backgroundUse": "Understand learning and pupils’ experiences"
   },
   {
     "method": "Pupil participation in decision-making",
@@ -584,7 +588,8 @@
     "note": "The evidence here describes associations between pupil participation and pupil outcomes.",
     "source": "Various studies",
     "info": "Pupils have a voice in aspects of their learning or school life.",
-    "evidenceScope": "Empirically studied association or process"
+    "evidenceScope": "Empirically studied association or process",
+    "backgroundUse": "Understand learning and pupils’ experiences"
   },
   {
     "method": "Entrepreneurial learning",
@@ -846,7 +851,8 @@
     "valueStatusDetail": "The entry is shown in the no-d/g column.",
     "plotStatus": "No comparable d/g",
     "classificationNote": "Token economies deliver symbolic rewards contingent on observable target behaviour. This is an application of operant reinforcement and applied behaviour analysis.",
-    "classificationSources": "Kim et al. (2022), Systematic Review and Meta-Analysis of Token Economy Practices — https://pubmed.ncbi.nlm.nih.gov/34784784/; Maggin et al. (2011), Token Economies as a Classroom Management Tool — https://www.sciencedirect.com/science/article/pii/S0022440511000495"
+    "classificationSources": "Kim et al. (2022), Systematic Review and Meta-Analysis of Token Economy Practices — https://pubmed.ncbi.nlm.nih.gov/34784784/; Maggin et al. (2011), Token Economies as a Classroom Management Tool — https://www.sciencedirect.com/science/article/pii/S0022440511000495",
+    "effectSummary": "Meta-analyses include single-case classroom behaviour outcomes. These metrics are kept off the between-group d/g axis."
   },
   {
     "method": "School-wide positive behavioural interventions and supports (PBIS)",
@@ -866,7 +872,9 @@
     "valueStatusDetail": "The entry is shown in the no-d/g column.",
     "plotStatus": "No comparable d/g",
     "classificationNote": "PBIS draws on applied behaviour analysis and operates as a school-wide support system. This warrants both a research perspective and an organisational theme.",
-    "classificationSources": "Bradshaw, Mitchell & Leaf (2010), Schoolwide Positive Behavioral Interventions and Supports — https://doi.org/10.1177/1098300709334798; Sugai & Horner (2002), The Evolution of Discipline Practices: School-Wide Positive Behavior Supports — https://doi.org/10.1300/J019V24N01_03"
+    "classificationSources": "Bradshaw, Mitchell & Leaf (2010), Schoolwide Positive Behavioral Interventions and Supports — https://doi.org/10.1177/1098300709334798; Sugai & Horner (2002), The Evolution of Discipline Practices: School-Wide Positive Behavior Supports — https://doi.org/10.1300/J019V24N01_03",
+    "effectSummary": "The cluster-randomised study of 37 schools found no statistically detectable gains on reading or mathematics tests. Behaviour and attainment are separate outcomes. No comparable d/g was selected.",
+    "studySetting": "education"
   },
   {
     "method": "Cognitive modelling and thinking aloud",
@@ -888,7 +896,8 @@
     "pdfPages": "82–85",
     "pdfContext": "The teacher models how to read and process a text before independent practice.",
     "classificationNote": "This entry concerns Schunk’s study in which a model demonstrates a strategy and pupils’ self-efficacy is measured. The social cognitive tag applies to this particular use of think-aloud modelling.",
-    "classificationSources": "Schunk (1981), Modeling and Attributional Effects on Children’s Achievement — https://libres.uncg.edu/ir/uncg/f/D_Schunk_Modeling_1981.pdf; Bandura (2001), Social Cognitive Theory: An Agentic Perspective — https://doi.org/10.1146/annurev.psych.52.1.1"
+    "classificationSources": "Schunk (1981), Modeling and Attributional Effects on Children’s Achievement — https://libres.uncg.edu/ir/uncg/f/D_Schunk_Modeling_1981.pdf; Bandura (2001), Social Cognitive Theory: An Agentic Perspective — https://doi.org/10.1146/annurev.psych.52.1.1",
+    "effectSummary": "No verified standardised estimate selected for this specific practice. See the evidence and sources."
   },
   {
     "method": "Observational learning through peer modelling",
@@ -908,7 +917,8 @@
     "valueStatusDetail": "The entry is shown in the no-d/g column.",
     "plotStatus": "No comparable d/g",
     "classificationNote": "Pupils observe a peer model. The research tests effects on self-efficacy and skill. Both are central to the social cognitive explanation.",
-    "classificationSources": "Schunk & Hanson (1985), Peer Models: Influence on Children’s Self-Efficacy and Achievement — https://libres.uncg.edu/ir/uncg/f/D_Schunk_Peer_1985.pdf; Bandura (2001), Social Cognitive Theory: An Agentic Perspective — https://doi.org/10.1146/annurev.psych.52.1.1"
+    "classificationSources": "Schunk & Hanson (1985), Peer Models: Influence on Children’s Self-Efficacy and Achievement — https://libres.uncg.edu/ir/uncg/f/D_Schunk_Peer_1985.pdf; Bandura (2001), Social Cognitive Theory: An Agentic Perspective — https://doi.org/10.1146/annurev.psych.52.1.1",
+    "effectSummary": "No verified standardised estimate selected for this specific practice. See the evidence and sources."
   },
   {
     "method": "Self-efficacy",
@@ -922,7 +932,9 @@
     "note": "The review examines associations between perceived capability and academic achievement.",
     "studyCountDetail": "59 studies in the review, largely correlational.",
     "conceptGroup": "Self-perceptions",
-    "evidenceScope": "Empirically studied association or process"
+    "evidenceScope": "Empirically studied association or process",
+    "backgroundUse": "Understand learning and pupils’ experiences",
+    "relatedPractices": "Cognitive modelling and thinking aloud; Observational learning through peer modelling"
   },
   {
     "method": "Triadic reciprocal causation",
@@ -936,7 +948,8 @@
     "source": "Bandura (2001), Social Cognitive Theory: An Agentic Perspective — https://doi.org/10.1146/annurev.psych.52.1.1",
     "studyCountDetail": "The cited sources explain or examine the concept. No study count is assigned.",
     "conceptGroup": "Interaction and agency",
-    "evidenceScope": "Theoretical, analytical or methodological framework"
+    "evidenceScope": "Theoretical, analytical or methodological framework",
+    "backgroundUse": "Understand learning and pupils’ experiences"
   },
   {
     "method": "Human agency",
@@ -950,7 +963,8 @@
     "source": "Bandura (2001), Social Cognitive Theory: An Agentic Perspective — https://doi.org/10.1146/annurev.psych.52.1.1",
     "studyCountDetail": "The cited sources explain or examine the concept. No study count is assigned.",
     "conceptGroup": "Interaction and agency",
-    "evidenceScope": "Theoretical, analytical or methodological framework"
+    "evidenceScope": "Theoretical, analytical or methodological framework",
+    "backgroundUse": "Understand learning and pupils’ experiences"
   },
   {
     "method": "Academic self-concept",
@@ -963,7 +977,8 @@
     "source": "Bong & Skaalvik (2003), Academic Self-Concept and Self-Efficacy — https://doi.org/10.1023/A:1021302408382; Huang (2011), Self-concept and academic achievement: A meta-analysis of longitudinal relations — https://www.sciencedirect.com/science/article/pii/S0022440511000537",
     "studyCountDetail": "The cited sources explain or examine the concept. No study count is assigned.",
     "conceptGroup": "Self-perceptions",
-    "evidenceScope": "Empirically studied association or process"
+    "evidenceScope": "Empirically studied association or process",
+    "backgroundUse": "Understand learning and pupils’ experiences"
   },
   {
     "method": "Self-esteem",
@@ -976,7 +991,8 @@
     "source": "Baumeister et al. (2003), Does High Self-Esteem Cause Better Performance? — https://doi.org/10.1111/1529-1006.01431",
     "studyCountDetail": "The cited sources explain or examine the concept. No study count is assigned.",
     "conceptGroup": "Self-perceptions",
-    "evidenceScope": "Empirically studied association or process"
+    "evidenceScope": "Empirically studied association or process",
+    "backgroundUse": "Understand learning and pupils’ experiences"
   },
   {
     "method": "Mastery experiences",
@@ -990,7 +1006,8 @@
     "source": "Bandura (1977), Self-efficacy: Toward a unifying theory of behavioral change — https://doi.org/10.1037/0033-295X.84.2.191; Unique effects and moderators of effects of sources on self-efficacy (2017) — https://pubmed.ncbi.nlm.nih.gov/29154576/",
     "studyCountDetail": "The cited sources explain or examine the concept. No study count is assigned.",
     "conceptGroup": "Four sources of self-efficacy",
-    "evidenceScope": "Empirically studied association or process"
+    "evidenceScope": "Empirically studied association or process",
+    "backgroundUse": "Understand learning and pupils’ experiences"
   },
   {
     "method": "Vicarious experiences",
@@ -1004,7 +1021,9 @@
     "source": "Bandura (1977), Self-efficacy: Toward a unifying theory of behavioral change — https://doi.org/10.1037/0033-295X.84.2.191; Unique effects and moderators of effects of sources on self-efficacy (2017) — https://pubmed.ncbi.nlm.nih.gov/29154576/",
     "studyCountDetail": "The cited sources explain or examine the concept. No study count is assigned.",
     "conceptGroup": "Four sources of self-efficacy",
-    "evidenceScope": "Empirically studied association or process"
+    "evidenceScope": "Empirically studied association or process",
+    "backgroundUse": "Understand learning and pupils’ experiences",
+    "relatedPractices": "Observational learning through peer modelling"
   },
   {
     "method": "Verbal persuasion",
@@ -1018,7 +1037,8 @@
     "source": "Bandura (1977), Self-efficacy: Toward a unifying theory of behavioral change — https://doi.org/10.1037/0033-295X.84.2.191; Unique effects and moderators of effects of sources on self-efficacy (2017) — https://pubmed.ncbi.nlm.nih.gov/29154576/",
     "studyCountDetail": "The cited sources explain or examine the concept. No study count is assigned.",
     "conceptGroup": "Four sources of self-efficacy",
-    "evidenceScope": "Empirically studied association or process"
+    "evidenceScope": "Empirically studied association or process",
+    "backgroundUse": "Understand learning and pupils’ experiences"
   },
   {
     "method": "Physiological and emotional arousal",
@@ -1032,7 +1052,8 @@
     "source": "Bandura (1977), Self-efficacy: Toward a unifying theory of behavioral change — https://doi.org/10.1037/0033-295X.84.2.191; Unique effects and moderators of effects of sources on self-efficacy (2017) — https://pubmed.ncbi.nlm.nih.gov/29154576/; Jamieson et al. (2016) — https://doi.org/10.1177/1948550616644656",
     "studyCountDetail": "The cited sources explain or examine the concept. No study count is assigned.",
     "conceptGroup": "Four sources of self-efficacy",
-    "evidenceScope": "Empirically studied association or process"
+    "evidenceScope": "Empirically studied association or process",
+    "backgroundUse": "Understand learning and pupils’ experiences"
   },
   {
     "method": "Didactic triangle",
@@ -1048,7 +1069,8 @@
     "pdfContext": "The handbook illustrates the concept. The map’s evidence assessment is separate.",
     "studyCountDetail": "The handbook excerpt describes the model.",
     "addedVersion": 20,
-    "evidenceScope": "Theoretical, analytical or methodological framework"
+    "evidenceScope": "Theoretical, analytical or methodological framework",
+    "backgroundUse": "Plan and design instruction"
   },
   {
     "method": "Zone of proximal development",
@@ -1064,7 +1086,9 @@
     "pdfContext": "The handbook illustrates the concept. The map’s evidence assessment is separate.",
     "studyCountDetail": "The handbook excerpt describes the model.",
     "addedVersion": 20,
-    "evidenceScope": "Theoretical, analytical or methodological framework"
+    "evidenceScope": "Theoretical, analytical or methodological framework",
+    "backgroundUse": "Plan and design instruction",
+    "relatedPractices": "Teacher scaffolding with gradual fading; Reciprocal teaching"
   },
   {
     "method": "Before-, during- and after-reading sequence",
@@ -1088,7 +1112,8 @@
     "addedVersion": 20,
     "suppressInterval": true,
     "classificationNote": "The before, during and after sequence is used here for reading. The handbook describes the design, while reading research addresses components such as prior knowledge and follow-up.",
-    "classificationSources": "Hallesson & Visén, Working with vocational and disciplinary texts in upper-secondary school, chapter 4, pp. 79–85 (translated title).; IES, Improving Adolescent Literacy — https://ies.ed.gov/ncee/wwc/PracticeGuide/8; Supporting Students’ Knowledge Activation Before, During, and After Reading — https://doi.org/10.1002/trtr.2322"
+    "classificationSources": "Hallesson & Visén, Working with vocational and disciplinary texts in upper-secondary school, chapter 4, pp. 79–85 (translated title).; IES, Improving Adolescent Literacy — https://ies.ed.gov/ncee/wwc/PracticeGuide/8; Supporting Students’ Knowledge Activation Before, During, and After Reading — https://doi.org/10.1002/trtr.2322",
+    "effectSummary": "No verified standardised estimate selected for this named practice. Related programmes can examine different interventions."
   },
   {
     "method": "Teacher scaffolding with gradual fading",
@@ -1112,7 +1137,8 @@
     "addedVersion": 20,
     "suppressInterval": true,
     "classificationNote": "Teacher scaffolding in this research line involves interaction, contingency, fading and increasing pupil responsibility. This supports both a sociocultural perspective and an instructional support theme.",
-    "classificationSources": "Wood, Bruner & Ross (1976), The Role of Tutoring in Problem Solving — https://doi.org/10.1111/j.1469-7610.1976.tb00381.x; van de Pol, Volman & Beishuizen (2010), Scaffolding in Teacher–Student Interaction — https://doi.org/10.1007/s10648-010-9127-6; van de Pol et al. (2015), The Effects of Scaffolding in the Classroom — https://doi.org/10.1007/s11251-015-9351-z"
+    "classificationSources": "Wood, Bruner & Ross (1976), The Role of Tutoring in Problem Solving — https://doi.org/10.1111/j.1469-7610.1976.tb00381.x; van de Pol, Volman & Beishuizen (2010), Scaffolding in Teacher–Student Interaction — https://doi.org/10.1007/s10648-010-9127-6; van de Pol et al. (2015), The Effects of Scaffolding in the Classroom — https://doi.org/10.1007/s11251-015-9351-z",
+    "effectSummary": "The classroom study uses multilevel models and reports metrics including explained variance. Outcomes depend on the combination of contingent support and independent working time. No conversion to d/g was selected."
   },
   {
     "method": "Disciplinary literacy",
@@ -1128,7 +1154,9 @@
     "pdfContext": "The handbook illustrates the concept. The map’s evidence assessment is separate.",
     "studyCountDetail": "The What Works Clearinghouse lists 10,173 pupils in grades 9–12 in the RAISE study.",
     "addedVersion": 20,
-    "evidenceScope": "Theoretical, analytical or methodological framework"
+    "evidenceScope": "Theoretical, analytical or methodological framework",
+    "backgroundUse": "Plan and design instruction",
+    "relatedPractices": "Explicit instruction in nonfiction text structure; Writing about texts to improve reading"
   },
   {
     "method": "Explicit instruction in nonfiction text structure",
@@ -1182,7 +1210,7 @@
   },
   {
     "method": "Writing about texts to improve reading",
-    "d": null,
+    "d": 0.4,
     "tier": 3,
     "studies": null,
     "type": "Education research",
@@ -1195,14 +1223,14 @@
     "outcome": "Reading comprehension",
     "comparator": "Writing about a text versus each study’s control condition",
     "studyCountDetail": "Synthesis of experimental and quasi-experimental studies. No study count assigned to this broad entry.",
-    "valueStatus": "Editorial tier judgement; no comparable d/g",
-    "valueStatusShort": "Tier judgement; no d/g",
-    "valueStatusDetail": "The tier describes the level of causal evidence for this entry.",
-    "plotStatus": "No comparable d/g",
+    "valueStatus": "Published outcome estimates",
+    "valueStatusShort": "Published outcome estimates",
     "addedVersion": 20,
     "suppressInterval": true,
     "classificationNote": "Here pupils write about material they have read to improve comprehension. Reading comprehension is the language outcome and distinguishes this entry from writing to learn subject content.",
-    "classificationSources": "Graham & Hebert (2011), Writing to Read: A Meta-Analysis — https://doi.org/10.17763/haer.81.4.t2k0m13756113566; IES, Improving Adolescent Literacy — https://ies.ed.gov/ncee/wwc/PracticeGuide/8"
+    "classificationSources": "Graham & Hebert (2011), Writing to Read: A Meta-Analysis — https://doi.org/10.17763/haer.81.4.t2k0m13756113566; IES, Improving Adolescent Literacy — https://ies.ed.gov/ncee/wwc/PracticeGuide/8",
+    "effectSummary": "Graham & Hebert: writing about text, comprehension on norm-referenced tests (0.40).",
+    "studySetting": "education"
   },
   {
     "method": "Explicit vocabulary instruction",
@@ -1211,11 +1239,16 @@
     "studies": null,
     "type": "Education research",
     "info": "Teach target words explicitly using definitions, examples and active processing. The review supports comprehension of texts containing the target words. Transfer to general reading comprehension is less certain.",
-    "source": "Wright & Cervetti (2017) https://doi.org/10.1002/rrq.163",
+    "source": "Wright & Cervetti (2017) https://doi.org/10.1002/rrq.163; Elleman et al. (2009) — https://doi.org/10.1080/19345740802539200",
     "perspective": "Language development",
-    "valueStatus": "Provisional tier judgement; no comparable d/g selected",
+    "valueStatus": "Published outcome estimates",
     "classificationNote": "The target words and comprehension of texts containing them are direct language outcomes. The reviews concern explicit vocabulary instruction.",
-    "classificationSources": "Wright & Cervetti (2017), Vocabulary Instruction and Text Comprehension — https://doi.org/10.1002/rrq.163; Elleman et al. (2009), The Impact of Vocabulary Instruction on Passage-Level Comprehension — https://doi.org/10.1080/19345740802539200"
+    "classificationSources": "Wright & Cervetti (2017), Vocabulary Instruction and Text Comprehension — https://doi.org/10.1002/rrq.163; Elleman et al. (2009), The Impact of Vocabulary Instruction on Passage-Level Comprehension — https://doi.org/10.1080/19345740802539200",
+    "effectRangeLow": 0.1,
+    "effectRangeHigh": 0.5,
+    "effectSummary": "Elleman et al. (2009): standardised comprehension tests 0.10 and researcher-developed tests 0.50.",
+    "valueStatusShort": "Published outcome estimates",
+    "studySetting": "education"
   },
   {
     "method": "Explicit writing strategy instruction",
@@ -1224,50 +1257,67 @@
     "studies": null,
     "type": "Education research",
     "info": "Teachers model planning, drafting and revising strategies, then guide students in using them. The synthesis covers writing outcomes in grades 6–12 across varied designs.",
-    "source": "Graham et al. (2023) https://doi.org/10.1037/edu0000819",
+    "source": "Graham et al. (2023) https://doi.org/10.1037/edu0000819; Graham et al. (2025) — https://escholarship.org/uc/item/9qw34780",
     "perspective": "Language development",
-    "valueStatus": "Provisional tier judgement; no comparable d/g selected",
+    "valueStatus": "Published outcome estimates",
     "classificationNote": "The studies examine explicit instruction in strategies for the writing process. Writing quality is the central outcome. Several strategy models fall within the category.",
-    "classificationSources": "Graham et al. (2023), A Meta-Analysis of Writing Treatments for Students in Grades 6–12 — https://escholarship.org/uc/item/3hm2v7j8; Graham et al. (2025), Effective Writing Instruction for Students in Grades 6 to 12 — https://escholarship.org/uc/item/9qw34780; IES (2016), Teaching Secondary Students to Write Effectively — https://ies.ed.gov/ncee/wwc/PracticeGuide/22"
+    "classificationSources": "Graham et al. (2023), A Meta-Analysis of Writing Treatments for Students in Grades 6–12 — https://escholarship.org/uc/item/3hm2v7j8; Graham et al. (2025), Effective Writing Instruction for Students in Grades 6 to 12 — https://escholarship.org/uc/item/9qw34780; IES (2016), Teaching Secondary Students to Write Effectively — https://ies.ed.gov/ncee/wwc/PracticeGuide/22",
+    "effectRangeLow": 0.51,
+    "effectRangeHigh": 0.76,
+    "effectSummary": "Writing in grades 6–12: 0.51 for non-SRSD strategies in the stricter 2025 review and 0.76 for the broader 2023 category. The reviews overlap.",
+    "valueStatusShort": "Published outcome estimates",
+    "studySetting": "education"
   },
   {
     "method": "Self-Regulated Strategy Development (SRSD)",
-    "d": null,
+    "d": 0.84,
     "tier": 3,
     "studies": null,
     "type": "Education research",
     "info": "This structured writing model combines modelling and guided practice with goal setting, self-monitoring and gradual independence. Writing outcomes and comparisons vary across studies.",
     "source": "Graham et al. (2025) https://escholarship.org/uc/item/9qw34780",
     "perspective": "Language development",
-    "valueStatus": "Provisional tier judgement; no comparable d/g selected",
+    "valueStatus": "Published outcome estimates",
     "classificationNote": "SRSD is a defined model combining explicit writing-strategy instruction and self-regulation. Its developer describes integrating multiple theories. The tag identifies the entry’s directly studied field, writing instruction.",
-    "classificationSources": "Harris (2024), The Self-Regulated Strategy Development Instructional Model — https://doi.org/10.1007/s10648-024-09921-x; Graham et al. (2025), Effective Writing Instruction for Students in Grades 6 to 12 — https://escholarship.org/uc/item/9qw34780; Harris, Graham & Mason (2006), Improving the Writing, Knowledge, and Motivation of Struggling Young Writers — https://doi.org/10.3102/00028312043002295"
+    "classificationSources": "Harris (2024), The Self-Regulated Strategy Development Instructional Model — https://doi.org/10.1007/s10648-024-09921-x; Graham et al. (2025), Effective Writing Instruction for Students in Grades 6 to 12 — https://escholarship.org/uc/item/9qw34780; Harris, Graham & Mason (2006), Improving the Writing, Knowledge, and Motivation of Struggling Young Writers — https://doi.org/10.3102/00028312043002295",
+    "effectSummary": "Graham et al. (2025): SRSD and writing outcomes in grades 6–12, effect size 0.84.",
+    "suppressInterval": true,
+    "valueStatusShort": "Published outcome estimates",
+    "studySetting": "education"
   },
   {
     "method": "Model texts for writing",
-    "d": null,
+    "d": 0.46,
     "tier": 3,
     "studies": null,
     "type": "Education research",
     "info": "Students analyse how exemplar texts work and apply their features to their own writing. The synthesis covers writing outcomes and several ways of using exemplars.",
     "source": "Graham et al. (2023) https://doi.org/10.1037/edu0000819",
     "perspective": "Language development",
-    "valueStatus": "Provisional tier judgement; no comparable d/g selected",
+    "valueStatus": "Published outcome estimates",
     "classificationNote": "The reviews cover analysing and emulating good models as writing instruction. The entry concerns those models and their writing outcomes.",
-    "classificationSources": "Graham et al. (2023), A Meta-Analysis of Writing Treatments for Students in Grades 6–12 — https://escholarship.org/uc/item/3hm2v7j8; Graham et al. (2025), Effective Writing Instruction for Students in Grades 6 to 12 — https://escholarship.org/uc/item/9qw34780; IES (2016), Teaching Secondary Students to Write Effectively — https://ies.ed.gov/ncee/wwc/PracticeGuide/22"
+    "classificationSources": "Graham et al. (2023), A Meta-Analysis of Writing Treatments for Students in Grades 6–12 — https://escholarship.org/uc/item/3hm2v7j8; Graham et al. (2025), Effective Writing Instruction for Students in Grades 6 to 12 — https://escholarship.org/uc/item/9qw34780; IES (2016), Teaching Secondary Students to Write Effectively — https://ies.ed.gov/ncee/wwc/PracticeGuide/22",
+    "effectSummary": "Graham et al. (2023): emulating model texts, writing outcomes in grades 6–12.",
+    "suppressInterval": true,
+    "valueStatusShort": "Published outcome estimates",
+    "studySetting": "education"
   },
   {
     "method": "Text structure instruction for writing",
-    "d": null,
+    "d": 0.39,
     "tier": 3,
     "studies": null,
     "type": "Education research",
     "info": "Teachers show how parts of a text serve different purposes and guide students in structuring their own texts. This entry concerns writing outcomes. The existing nonfiction text structure entry concerns reading tests.",
     "source": "Graham et al. (2023) https://doi.org/10.1037/edu0000819",
     "perspective": "Language development",
-    "valueStatus": "Provisional tier judgement; no comparable d/g selected",
+    "valueStatus": "Published outcome estimates",
     "classificationNote": "Text structure here is taught to help pupils organise their own texts. The relevant reviews concern writing outcomes.",
-    "classificationSources": "Graham et al. (2023), A Meta-Analysis of Writing Treatments for Students in Grades 6–12 — https://escholarship.org/uc/item/3hm2v7j8; Graham et al. (2025), Effective Writing Instruction for Students in Grades 6 to 12 — https://escholarship.org/uc/item/9qw34780"
+    "classificationSources": "Graham et al. (2023), A Meta-Analysis of Writing Treatments for Students in Grades 6–12 — https://escholarship.org/uc/item/3hm2v7j8; Graham et al. (2025), Effective Writing Instruction for Students in Grades 6 to 12 — https://escholarship.org/uc/item/9qw34780",
+    "effectSummary": "Graham et al. (2023): text structure instruction, writing outcomes in grades 6–12.",
+    "suppressInterval": true,
+    "valueStatusShort": "Published outcome estimates",
+    "studySetting": "education"
   },
   {
     "method": "Writing to learn",
@@ -1286,20 +1336,25 @@
     "studyCountDetail": "56 true or quasi-experiments in the meta-analysis",
     "note": "The meta-analysis reports a pooled effect size of 0.30. Tier 3 reflects the inclusion of true and quasi-experiments.",
     "classificationNote": "The practice uses writing to learn subject content. The meta-analysis measures content learning in science, social studies and mathematics. The instructional design targets a different outcome from writing proficiency.",
-    "classificationSources": "Graham, Kiuhara & MacKay (2020), The Effects of Writing on Learning in Science, Social Studies, and Mathematics — https://doi.org/10.3102/0034654320914744; Graham & Hebert (2011), Writing to Read: A Meta-Analysis — https://doi.org/10.17763/haer.81.4.t2k0m13756113566"
+    "classificationSources": "Graham, Kiuhara & MacKay (2020), The Effects of Writing on Learning in Science, Social Studies, and Mathematics — https://doi.org/10.3102/0034654320914744; Graham & Hebert (2011), Writing to Read: A Meta-Analysis — https://doi.org/10.17763/haer.81.4.t2k0m13756113566",
+    "studySetting": "education"
   },
   {
     "method": "Written corrective feedback",
-    "d": null,
+    "d": 0.589,
     "tier": 3,
     "studies": null,
     "type": "Education research",
     "info": "Written feedback identifies a language problem and gives the student an opportunity to correct or revise it. The cited synthesis concerns accuracy in second-language writing. Results vary by design and population.",
-    "source": "Kang & Han (2015) https://doi.org/10.1111/modl.12189",
+    "source": "Kang & Han (2015) https://doi.org/10.1111/modl.12189; Efficacy of Written Corrective Feedback in Writing Instruction: A Meta-Analysis (2020) — https://tesl-ej.org/wordpress/issues/volume24/ej95/ej95a3/",
     "perspective": "Language development; Assessment",
-    "valueStatus": "Provisional tier judgement; no comparable d/g selected",
+    "valueStatus": "Published pooled estimate with reported confidence interval",
     "classificationNote": "Written corrective feedback is an established research area in second-language writing. The second tag reflects its function of identifying errors and guiding correction in pupils’ writing.",
-    "classificationSources": "Kang & Han (2015), Written Corrective Feedback in L2 Written Accuracy — https://doi.org/10.1111/modl.12189; How Effective Is Feedback for L1, L2, and FL Learners’ Writing? A Meta-Analysis (2024) — https://doi.org/10.1016/j.learninstruc.2024.101961; Wisniewski, Zierer & Hattie (2020), The Power of Feedback Revisited — https://doi.org/10.3389/fpsyg.2019.03087"
+    "classificationSources": "Kang & Han (2015), Written Corrective Feedback in L2 Written Accuracy — https://doi.org/10.1111/modl.12189; How Effective Is Feedback for L1, L2, and FL Learners’ Writing? A Meta-Analysis (2024) — https://doi.org/10.1016/j.learninstruc.2024.101961; Wisniewski, Zierer & Hattie (2020), The Power of Feedback Revisited — https://doi.org/10.3389/fpsyg.2019.03087",
+    "effectSummary": "2020 meta-analysis: grammatical accuracy immediately after feedback g = 0.59 (95% CI 0.42–0.76, 35 studies). At delayed testing g = 0.57 (23 studies). The point shows the first outcome.",
+    "ciLow": 0.423,
+    "ciHigh": 0.755,
+    "suppressInterval": false
   },
   {
     "method": "Morphological instruction",
@@ -1310,9 +1365,14 @@
     "info": "Students learn explicitly how morphemes contribute to word meanings and forms. The meta-analysis concerns English literacy in school-age children. Transfer to upper-secondary technical subjects is a separate question.",
     "source": "Goodwin & Ahn (2013) https://doi.org/10.1080/10888438.2012.689791",
     "perspective": "Language development",
-    "valueStatus": "Provisional tier judgement; no comparable d/g selected",
+    "valueStatus": "Published outcome estimates",
     "classificationNote": "Morphological instruction explicitly teaches word structure and morpheme knowledge. Outcomes in the reviews include vocabulary and literacy.",
-    "classificationSources": "Goodwin & Ahn (2013), A Meta-Analysis of Morphological Interventions in English — https://doi.org/10.1080/10888438.2012.689791; Colenbrander et al. (2024), The Effects of Morphological Instruction on Literacy Outcomes — https://doi.org/10.1007/s10648-024-09953-3"
+    "classificationSources": "Goodwin & Ahn (2013), A Meta-Analysis of Morphological Interventions in English — https://doi.org/10.1080/10888438.2012.689791; Colenbrander et al. (2024), The Effects of Morphological Instruction on Literacy Outcomes — https://doi.org/10.1007/s10648-024-09953-3",
+    "effectRangeLow": 0.3,
+    "effectRangeHigh": 0.59,
+    "effectSummary": "Goodwin & Ahn (2013): spelling 0.30, vocabulary 0.34, morphological knowledge 0.44, phonological awareness 0.48 and decoding 0.59. The range spans these reported outcomes. Reading comprehension and fluency showed no statistically detectable effect.",
+    "valueStatusShort": "Published outcome estimates",
+    "studySetting": "education"
   },
   {
     "method": "Explicit second-language instruction",
@@ -1325,7 +1385,8 @@
     "perspective": "Language development",
     "valueStatus": "Provisional tier judgement; no comparable d/g selected",
     "classificationNote": "The syntheses compare language-teaching approaches and measure learning of target-language features. This directly grounds the second-language development theme.",
-    "classificationSources": "Norris & Ortega (2000), Effectiveness of L2 Instruction — https://doi.org/10.1111/0023-8333.00136; Spada & Tomita (2010), Interactions Between Type of Instruction and Type of Language Feature — https://doi.org/10.1111/j.1467-9922.2010.00562.x"
+    "classificationSources": "Norris & Ortega (2000), Effectiveness of L2 Instruction — https://doi.org/10.1111/0023-8333.00136; Spada & Tomita (2010), Interactions Between Type of Instruction and Type of Language Feature — https://doi.org/10.1111/j.1467-9922.2010.00562.x",
+    "effectSummary": "No verified standardised estimate selected for this specific practice. See the evidence and sources."
   },
   {
     "method": "Structured subject discussion",
@@ -1334,11 +1395,12 @@
     "studies": null,
     "type": "Model, concept or practice",
     "info": "Students prepare and discuss a topic using explicit disciplinary goals and discussion prompts. The cited source is guidance. This broad format has no isolated effect estimate here.",
-    "source": "Education Endowment Foundation (2019) https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/literacy-ks3-ks4",
+    "source": "Education Endowment Foundation (2019) https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/literacy-ks3-ks4; EEF, Dialogic Teaching trial — https://files.eric.ed.gov/fulltext/ED581114.pdf",
     "perspective": "Language development",
     "valueStatus": "Provisional tier judgement; no comparable d/g selected",
     "classificationNote": "This entry concerns structured talk to support disciplinary language and text comprehension. Dialogic teaching and text discussion are related established research fields. The specific local format is assessed separately.",
-    "classificationSources": "EEF, Improving Literacy in Secondary Schools — https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/literacy-ks3-ks4; Murphy et al. (2009), Effects of Classroom Discussion on Students’ Comprehension of Text — https://eric.ed.gov/?id=EJ861185; Alexander (2018), Developing Dialogic Teaching: Genesis, Process, Trial — https://doi.org/10.1080/02671522.2018.1481140"
+    "classificationSources": "EEF, Improving Literacy in Secondary Schools — https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/literacy-ks3-ks4; Murphy et al. (2009), Effects of Classroom Discussion on Students’ Comprehension of Text — https://eric.ed.gov/?id=EJ861185; Alexander (2018), Developing Dialogic Teaching: Genesis, Process, Trial — https://doi.org/10.1080/02671522.2018.1481140",
+    "effectSummary": "The EEF trial tests a defined Dialogic Teaching programme. Its estimate is not assigned to the broader structured subject discussion entry."
   },
   {
     "method": "Gibbons: language mediation in content teaching",
@@ -1350,7 +1412,10 @@
     "source": "Gibbons (2003) https://doi.org/10.2307/3588504",
     "perspective": "Language development; Sociocultural perspective",
     "evidenceScope": "Empirically studied association or process",
-    "note": "Gibbons analyses language use and teacher–pupil dialogue in a science classroom."
+    "note": "Gibbons analyses language use and teacher–pupil dialogue in a science classroom.",
+    "backgroundUse": "Understand learning and pupils’ experiences",
+    "relatedPractices": "Oral language interventions; Structured subject discussion",
+    "studySetting": "observation"
   },
   {
     "method": "Teaching and learning cycle",
@@ -1364,7 +1429,8 @@
     "valueStatus": "Provisional tier judgement; no comparable d/g selected",
     "note": "Tier 6 applies to the named design as a teaching practice. Its components may have separate research support.",
     "classificationNote": "The teaching and learning cycle is a genre-based approach to language and text. The review of genre theory and systemic functional linguistics supports the language classification even though evidence on the full package’s effect is limited.",
-    "classificationSources": "Systematic Narrative Synthesis of Genre Theory and Systemic Functional Linguistics (2024) — https://doi.org/10.1007/s44020-024-00060-y; Gibbons (2003), Mediating Language Learning — https://doi.org/10.2307/3588504"
+    "classificationSources": "Systematic Narrative Synthesis of Genre Theory and Systemic Functional Linguistics (2024) — https://doi.org/10.1007/s44020-024-00060-y; Gibbons (2003), Mediating Language Learning — https://doi.org/10.2307/3588504",
+    "effectSummary": "No verified standardised estimate selected for this named practice. Related programmes can examine different interventions."
   },
   {
     "method": "Systemic functional linguistics (SFL)",
@@ -1376,7 +1442,8 @@
     "source": "Halliday (1985), cited in the genre and SFL review (2024) https://doi.org/10.1007/s44020-024-00060-y",
     "perspective": "Language development",
     "evidenceScope": "Theoretical, analytical or methodological framework",
-    "note": "SFL analyses how linguistic form and function interact in different contexts."
+    "note": "SFL analyses how linguistic form and function interact in different contexts.",
+    "backgroundUse": "Plan and design instruction"
   },
   {
     "method": "Conversational and academic language proficiency (BICS and CALP)",
@@ -1388,7 +1455,8 @@
     "source": "Cummins, as cited in VAK Part 3",
     "perspective": "Language development",
     "evidenceScope": "Theoretical, analytical or methodological framework",
-    "note": "The distinction is used to analyse conversational and academic language demands."
+    "note": "The distinction is used to analyse conversational and academic language demands.",
+    "backgroundUse": "Plan and design instruction"
   },
   {
     "method": "Semantic waves",
@@ -1400,7 +1468,8 @@
     "source": "Legitimation Code Theory, VAK Part 3",
     "perspective": "Language development",
     "evidenceScope": "Theoretical, analytical or methodological framework",
-    "note": "The framework analyses movement between concrete contexts and abstract disciplinary language."
+    "note": "The framework analyses movement between concrete contexts and abstract disciplinary language.",
+    "backgroundUse": "Plan and design instruction"
   },
   {
     "method": "Short writing cycles",
@@ -1413,7 +1482,8 @@
     "perspective": "Language development",
     "valueStatus": "Provisional tier judgement; no comparable d/g selected",
     "classificationNote": "Short writing cycles are a local writing format. The language tag describes the activity. Research on writing to learn and teaching writing provides only related evidence for the local variant.",
-    "classificationSources": "Local notes on language and knowledge development in upper-secondary technical subjects, section 5.; Graham, Kiuhara & MacKay (2020), The Effects of Writing on Learning in Science, Social Studies, and Mathematics — https://doi.org/10.3102/0034654320914744; Graham et al. (2023), A Meta-Analysis of Writing Treatments for Students in Grades 6–12 — https://escholarship.org/uc/item/3hm2v7j8"
+    "classificationSources": "Local notes on language and knowledge development in upper-secondary technical subjects, section 5.; Graham, Kiuhara & MacKay (2020), The Effects of Writing on Learning in Science, Social Studies, and Mathematics — https://doi.org/10.3102/0034654320914744; Graham et al. (2023), A Meta-Analysis of Writing Treatments for Students in Grades 6–12 — https://escholarship.org/uc/item/3hm2v7j8",
+    "effectSummary": "No verified standardised estimate selected for this named practice. Related programmes can examine different interventions."
   },
   {
     "method": "Three-column vocabulary organiser",
@@ -1426,20 +1496,25 @@
     "perspective": "Language development",
     "valueStatus": "Provisional tier judgement; no comparable d/g selected",
     "classificationNote": "The three-column organiser is a local vocabulary and concept template. The tag follows its purpose. The vocabulary review concerns a broader family of methods.",
-    "classificationSources": "Local notes on language and knowledge development in upper-secondary technical subjects, section 5.; Wright & Cervetti (2017), Vocabulary Instruction and Text Comprehension — https://doi.org/10.1002/rrq.163"
+    "classificationSources": "Local notes on language and knowledge development in upper-secondary technical subjects, section 5.; Wright & Cervetti (2017), Vocabulary Instruction and Text Comprehension — https://doi.org/10.1002/rrq.163",
+    "effectSummary": "No verified standardised estimate selected for this named practice. Related programmes can examine different interventions."
   },
   {
     "method": "THIEVES nonfiction text preview",
     "d": null,
-    "tier": 6,
+    "tier": 3,
     "studies": null,
     "type": "Model, concept or practice",
     "info": "A mnemonic for previewing features such as headings, visuals and introductions before reading. The materials identify a strategy description and limited direct effect evidence.",
-    "source": "Manz (2002); ReadWriteThink https://www.readwritethink.org/classroom-resources/lesson-plans/using-thieves-preview-nonfiction",
+    "source": "Manz (2002); ReadWriteThink https://www.readwritethink.org/classroom-resources/lesson-plans/using-thieves-preview-nonfiction; THIEVES in junior high school — https://journal.uii.ac.id/JEE/article/view/33400/",
     "perspective": "Language development",
     "valueStatus": "Provisional tier judgement; no comparable d/g selected",
     "classificationNote": "The method description presents THIEVES as a mnemonic for previewing nonfiction. This places it among reading strategies and establishes no distinct cognitive research affiliation.",
-    "classificationSources": "ReadWriteThink, Using THIEVES to Preview Nonfiction Texts, strategy description citing Manz (2002) — https://www.readwritethink.org/classroom-resources/lesson-plans/using-thieves-preview-nonfiction; IES, Improving Adolescent Literacy — https://ies.ed.gov/ncee/wwc/PracticeGuide/8"
+    "classificationSources": "ReadWriteThink, Using THIEVES to Preview Nonfiction Texts, strategy description citing Manz (2002) — https://www.readwritethink.org/classroom-resources/lesson-plans/using-thieves-preview-nonfiction; IES, Improving Adolescent Literacy — https://ies.ed.gov/ncee/wwc/PracticeGuide/8",
+    "note": "A local quasi-experiment compared two intact classes using pre- and post-tests in second-language reading. Tier 3 reflects the design. Two classes offer limited ability to separate the method from class differences.",
+    "effectSummary": "No verified standardised estimate selected for this named practice. Related programmes can examine different interventions.",
+    "studyCountDetail": "One local study with two classes.",
+    "studySetting": "education"
   },
   {
     "method": "Four-square vocabulary organiser",
@@ -1452,7 +1527,8 @@
     "perspective": "Language development",
     "valueStatus": "Provisional tier judgement; no comparable d/g selected",
     "classificationNote": "The four-square organiser here is used for vocabulary and concepts. The local Frayer-like variant is tagged for its language purpose. General vocabulary research concerns a broader family of methods.",
-    "classificationSources": "Local notes on language and knowledge development in upper-secondary technical subjects, section 5.; Vanderbilt IRIS Center, Building Vocabulary and Conceptual Knowledge Using the Frayer Model — https://iris.peabody.vanderbilt.edu/module/sec-rdng/cresource/q2/p07/; Wright & Cervetti (2017), Vocabulary Instruction and Text Comprehension — https://doi.org/10.1002/rrq.163"
+    "classificationSources": "Local notes on language and knowledge development in upper-secondary technical subjects, section 5.; Vanderbilt IRIS Center, Building Vocabulary and Conceptual Knowledge Using the Frayer Model — https://iris.peabody.vanderbilt.edu/module/sec-rdng/cresource/q2/p07/; Wright & Cervetti (2017), Vocabulary Instruction and Text Comprehension — https://doi.org/10.1002/rrq.163",
+    "effectSummary": "No verified standardised estimate selected for this named practice. Related programmes can examine different interventions."
   },
   {
     "method": "Cognitive theory of multimedia learning",
@@ -1464,7 +1540,9 @@
     "source": "Mayer (2021), Multimedia Learning; Mayer (2021), Multimedia Learning — https://doi.org/10.1017/9781316941355",
     "perspective": "Cognitive perspective / Science of Learning",
     "evidenceScope": "Theory or model with an empirical research base",
-    "note": "Multimedia learning experiments test specific principles for presenting words and pictures."
+    "note": "Multimedia learning experiments test specific principles for presenting words and pictures.",
+    "backgroundUse": "Understand learning and pupils’ experiences",
+    "relatedPractices": "Signalling in multimedia instruction; Spatial contiguity in multimedia instruction; Segmenting multimedia instruction"
   },
   {
     "method": "Modal model of memory",
@@ -1476,7 +1554,10 @@
     "source": "Atkinson & Shiffrin (1968), Human Memory: A Proposed System and Its Control Processes; Atkinson & Shiffrin (1968), Human Memory: A Proposed System and Its Control Processes — https://doi.org/10.1016/S0079-7421(08)60422-3",
     "perspective": "Cognitive perspective / Science of Learning",
     "evidenceScope": "Theory or model with an empirical research base",
-    "note": "The memory model draws on experiments on how information is registered, stored and retrieved."
+    "note": "The memory model draws on experiments on how information is registered, stored and retrieved.",
+    "backgroundUse": "Understand learning and pupils’ experiences",
+    "relatedPractices": "Retrieval practice; Spaced practice",
+    "studySetting": "lab"
   },
   {
     "method": "Cognitive Load Theory",
@@ -1488,7 +1569,9 @@
     "source": "Sweller, van Merriënboer & Paas (2019) https://doi.org/10.1007/s10648-019-09465-5",
     "perspective": "Cognitive perspective / Science of Learning",
     "evidenceScope": "Theory or model with an empirical research base",
-    "note": "Experiments test specific predictions about working-memory limits and instructional design, including the effects of worked examples."
+    "note": "Experiments test specific predictions about working-memory limits and instructional design, including the effects of worked examples.",
+    "backgroundUse": "Understand learning and pupils’ experiences",
+    "relatedPractices": "Worked examples; Reducing extraneous cognitive load; Spatial contiguity in multimedia instruction"
   },
   {
     "method": "Direct Instruction (Engelmann model)",
@@ -1501,7 +1584,9 @@
     "perspective": "Instructional design",
     "valueStatus": "Provisional tier judgement; no comparable d/g selected",
     "classificationNote": "This entry concerns Engelmann’s specific programme tradition, with carefully sequenced tasks, teacher direction, pupil responses and corrections. Broad explicit instruction is treated separately.",
-    "classificationSources": "Stockard et al. (2018), The Effectiveness of Direct Instruction Curricula — https://doi.org/10.3102/0034654317751919; Rosenshine (2012), Principles of Instruction — https://eric.ed.gov/?id=EJ971753"
+    "classificationSources": "Stockard et al. (2018), The Effectiveness of Direct Instruction Curricula — https://doi.org/10.3102/0034654317751919; Rosenshine (2012), Principles of Instruction — https://eric.ed.gov/?id=EJ971753",
+    "effectSummary": "No verified standardised estimate selected for this specific practice. See the evidence and sources.",
+    "studySetting": "education"
   },
   {
     "method": "Combining explicit instruction and inquiry",
@@ -1515,7 +1600,8 @@
     "valueStatus": "Provisional tier judgement; no comparable d/g selected",
     "note": "Tier 6 applies to the named design as a teaching practice. Its components may have separate research support.",
     "classificationNote": "This entry concerns a design combining guided inquiry and explicit instruction. The literature addresses when to use the different elements and supports an instructional-design tag for the proposal.",
-    "classificationSources": "Local course notes, VAK Part 2, section 2.3.; de Jong et al. (2023), The Case for Combining Inquiry-Based and Direct Instruction — https://doi.org/10.1016/j.edurev.2023.100536"
+    "classificationSources": "Local course notes, VAK Part 2, section 2.3.; de Jong et al. (2023), The Case for Combining Inquiry-Based and Direct Instruction — https://doi.org/10.1016/j.edurev.2023.100536",
+    "effectSummary": "No verified standardised estimate selected for this named practice. Related programmes can examine different interventions."
   },
   {
     "method": "Multidimensional model of teaching competence",
@@ -1527,7 +1613,8 @@
     "source": "VAK Part 2, teaching competence",
     "perspective": "Professional and school development",
     "evidenceScope": "Theoretical, analytical or methodological framework",
-    "note": "The model describes dimensions of teaching competence."
+    "note": "The model describes dimensions of teaching competence.",
+    "backgroundUse": "Professional learning and development"
   },
   {
     "method": "Four theoretical perspectives on teaching",
@@ -1539,7 +1626,8 @@
     "source": "Håkansson & Sundberg (2020), cited in VAK Part 2",
     "perspective": "Didactics",
     "evidenceScope": "Theoretical, analytical or methodological framework",
-    "note": "The framework applies multiple learning theories to the same teaching situation."
+    "note": "The framework applies multiple learning theories to the same teaching situation.",
+    "backgroundUse": "Professional learning and development"
   },
   {
     "method": "Self-Determination Theory",
@@ -1550,7 +1638,8 @@
     "info": "A theory of motivation in which autonomy, competence and relatedness influence the quality of motivation. This entry concerns the explanatory framework as a whole.",
     "source": "Ryan & Deci (2000) https://doi.org/10.1037/0003-066X.55.1.68",
     "evidenceScope": "Theory or model with an empirical research base",
-    "note": "Motivation research examines autonomy, competence and relatedness in connection with motivation and wellbeing."
+    "note": "Motivation research examines autonomy, competence and relatedness in connection with motivation and wellbeing.",
+    "backgroundUse": "Understand learning and pupils’ experiences"
   },
   {
     "method": "Object of learning, critical aspects and patterns of variation",
@@ -1562,7 +1651,9 @@
     "source": "Marton (2015), Necessary Conditions of Learning; VAK Parts 1 and 3; Kullberg, Runesson Kempe & Marton (2017), What Is Made Possible to Learn When Using the Variation Theory of Learning? — https://doi.org/10.1007/s11858-017-0858-4",
     "perspective": "Didactics",
     "evidenceScope": "Theory or model with an empirical research base",
-    "note": "Subject-didactic studies examine what pupils need to discern and how instruction can make those features visible."
+    "note": "Subject-didactic studies examine what pupils need to discern and how instruction can make those features visible.",
+    "backgroundUse": "Plan and design instruction",
+    "relatedPractices": "Variation theory: contrast and invariance; Learning Study"
   },
   {
     "method": "Four metaphors of assessment",
@@ -1574,7 +1665,8 @@
     "source": "VAK Part 1, assessment theory and psychometrics",
     "perspective": "Assessment",
     "evidenceScope": "Theoretical, analytical or methodological framework",
-    "note": "The metaphors offer different interpretations of what assessment does and what evidence it requires."
+    "note": "The metaphors offer different interpretations of what assessment does and what evidence it requires.",
+    "backgroundUse": "Assess and evaluate"
   },
   {
     "method": "PLATO classroom observation protocol",
@@ -1586,7 +1678,9 @@
     "source": "Stanford CSET https://cset.stanford.edu/research/project/protocol-language-arts-teaching-observations-plato",
     "perspective": "Assessment",
     "evidenceScope": "Theoretical, analytical or methodological framework",
-    "note": "PLATO measures and describes observable aspects of teaching. PLATO-based feedback has a separate map entry."
+    "note": "PLATO measures and describes observable aspects of teaching. PLATO-based feedback has a separate map entry.",
+    "backgroundUse": "Assess and evaluate",
+    "relatedPractices": "PLATO-based observation and feedback"
   },
   {
     "method": "Research literacy and knowledge translation",
@@ -1598,7 +1692,8 @@
     "source": "Swedish Institute for Educational Research, as cited in VAK Parts 1 and 2",
     "perspective": "Research methodology",
     "evidenceScope": "Theoretical, analytical or methodological framework",
-    "note": "The framework describes how research findings can be understood, appraised and adapted to local practice."
+    "note": "The framework describes how research findings can be understood, appraised and adapted to local practice.",
+    "backgroundUse": "Professional learning and development"
   },
   {
     "method": "Intelligent problem-solving in research-informed practice",
@@ -1610,7 +1705,8 @@
     "source": "Biesta and Serder, as cited in VAK Part 2",
     "perspective": "Research methodology",
     "evidenceScope": "Theoretical, analytical or methodological framework",
-    "note": "The principle describes how research knowledge can be considered alongside experience and local conditions."
+    "note": "The principle describes how research knowledge can be considered alongside experience and local conditions.",
+    "backgroundUse": "Professional learning and development"
   },
   {
     "method": "Seven-step structured lesson design",
@@ -1624,7 +1720,8 @@
     "valueStatus": "Provisional tier judgement; no comparable d/g selected",
     "note": "Tier 6 applies to the named design as a teaching practice. Its components may have separate research support.",
     "classificationNote": "The course material describes a local seven-step planning sequence. The tag concerns lesson design. Rosenshine provides related synthesis for some components.",
-    "classificationSources": "Local course notes, VAK Part 1, section 7.1.; Rosenshine (2012), Principles of Instruction — https://eric.ed.gov/?id=EJ971753"
+    "classificationSources": "Local course notes, VAK Part 1, section 7.1.; Rosenshine (2012), Principles of Instruction — https://eric.ed.gov/?id=EJ971753",
+    "effectSummary": "No verified standardised estimate selected for this named practice. Related programmes can examine different interventions."
   },
   {
     "method": "Mechanisms of teacher professional development",
@@ -1636,7 +1733,8 @@
     "source": "Sims et al. (2023), cited in VAK Part 1",
     "perspective": "Professional and school development",
     "evidenceScope": "Theoretical, analytical or methodological framework",
-    "note": "The framework describes mechanisms of professional development. The specific programmes in the research have their own outcomes."
+    "note": "The framework describes mechanisms of professional development. The specific programmes in the research have their own outcomes.",
+    "backgroundUse": "Professional learning and development"
   },
   {
     "method": "Computational thinking",
@@ -1648,7 +1746,8 @@
     "source": "VAK Part 2, computational thinking",
     "perspective": "Didactics",
     "evidenceScope": "Theoretical, analytical or methodological framework",
-    "note": "The framework describes decomposition, pattern recognition, abstraction and algorithmic thinking, among other practices."
+    "note": "The framework describes decomposition, pattern recognition, abstraction and algorithmic thinking, among other practices.",
+    "backgroundUse": "Plan and design instruction"
   },
   {
     "method": "Phenomenography",
@@ -1660,7 +1759,8 @@
     "source": "Marton (1981), Phenomenography — Describing Conceptions of the World Around Us; Marton (1981), Phenomenography — https://doi.org/10.1007/BF00132516",
     "perspective": "Research methodology",
     "evidenceScope": "Theoretical, analytical or methodological framework",
-    "note": "Phenomenography is a research approach for describing qualitatively different ways of experiencing a phenomenon."
+    "note": "Phenomenography is a research approach for describing qualitatively different ways of experiencing a phenomenon.",
+    "backgroundUse": "Study teaching and interpret research"
   },
   {
     "method": "Lesson Study",
@@ -1672,7 +1772,8 @@
     "source": "Doig & Groves (2011), Japanese Lesson Study: Teacher Professional Development through Communities of Inquiry; Doig & Groves (2011), Japanese Lesson Study — https://eric.ed.gov/?id=EJ960950",
     "perspective": "Professional and school development; Research methodology",
     "evidenceScope": "Empirically studied association or process",
-    "note": "The cited article describes how teachers jointly plan, observe and analyse a research lesson."
+    "note": "The cited article describes how teachers jointly plan, observe and analyse a research lesson.",
+    "backgroundUse": "Professional learning and development"
   },
   {
     "method": "Clinical subject-didactic research and the science of particulars",
@@ -1684,7 +1785,8 @@
     "source": "Carlgren (2012), as cited in VAK Part 3",
     "perspective": "Didactics; Research methodology",
     "evidenceScope": "Theoretical, analytical or methodological framework",
-    "note": "The framework describes how subject-didactic questions can be investigated in particular settings."
+    "note": "The framework describes how subject-didactic questions can be investigated in particular settings.",
+    "backgroundUse": "Study teaching and interpret research"
   },
   {
     "method": "Thin data and thick data use",
@@ -1696,7 +1798,9 @@
     "source": "Mausethagen, Prøitz & Skedsmo (2018), as cited in VAK Part 3",
     "perspective": "Professional and school development",
     "evidenceScope": "Empirically studied association or process",
-    "note": "Studies of results meetings examine how teachers interpret test results alongside professional knowledge."
+    "note": "Studies of results meetings examine how teachers interpret test results alongside professional knowledge.",
+    "backgroundUse": "Professional learning and development",
+    "studySetting": "observation"
   },
   {
     "method": "Linguistic ethnography in classrooms",
@@ -1708,7 +1812,8 @@
     "source": "VAK Part 3, linguistic ethnography and practitioner research ethics",
     "perspective": "Research methodology",
     "evidenceScope": "Theoretical, analytical or methodological framework",
-    "note": "Linguistic ethnography studies language use in social and institutional contexts."
+    "note": "Linguistic ethnography studies language use in social and institutional contexts.",
+    "backgroundUse": "Study teaching and interpret research"
   },
   {
     "method": "Pragmatism and learning through experience",
@@ -1720,7 +1825,8 @@
     "source": "Dewey, cited in VAK Part 2",
     "perspective": "Pragmatism",
     "evidenceScope": "Theoretical, analytical or methodological framework",
-    "note": "The pragmatist tradition interprets learning through action, inquiry and reflection."
+    "note": "The pragmatist tradition interprets learning through action, inquiry and reflection.",
+    "backgroundUse": "Understand learning and pupils’ experiences"
   },
   {
     "method": "Knowledge types: facts, procedures and metacognition",
@@ -1732,7 +1838,8 @@
     "source": "Håkansson & Sundberg (2020), cited in VAK Part 2",
     "perspective": "Didactics",
     "evidenceScope": "Theoretical, analytical or methodological framework",
-    "note": "The typology describes forms of knowledge and can help analyse tasks."
+    "note": "The typology describes forms of knowledge and can help analyse tasks.",
+    "backgroundUse": "Understand learning and pupils’ experiences"
   },
   {
     "method": "Abstraction and decomposition spiral in programming",
@@ -1744,7 +1851,9 @@
     "source": "Eckert and colleagues, as cited in VAK Part 2",
     "perspective": "Didactics",
     "evidenceScope": "Theory or model with an empirical research base",
-    "note": "The course material describes a qualitative analysis of how pupils move between planning, abstraction and code."
+    "note": "The course material describes a qualitative analysis of how pupils move between planning, abstraction and code.",
+    "backgroundUse": "Understand learning and pupils’ experiences",
+    "studySetting": "observation"
   },
   {
     "method": "Explanatory and interpretive education research",
@@ -1756,7 +1865,8 @@
     "source": "VAK Parts 1 and 2, research literacy",
     "perspective": "Research methodology",
     "evidenceScope": "Theoretical, analytical or methodological framework",
-    "note": "The framework describes research questions and what kinds of evidence can answer them."
+    "note": "The framework describes research questions and what kinds of evidence can answer them.",
+    "backgroundUse": "Study teaching and interpret research"
   },
   {
     "method": "Prior-knowledge activation sheet",
@@ -1769,7 +1879,8 @@
     "perspective": "Language development",
     "valueStatus": "Provisional tier judgement; no comparable d/g selected",
     "classificationNote": "In the local application, the sheet introduces background before disciplinary reading. The language tag concerns that use. The cited research addresses prior-knowledge activation more broadly.",
-    "classificationSources": "Local notes on language and knowledge development in upper-secondary technical subjects, section 5.; Supporting Students’ Knowledge Activation Before, During, and After Reading — https://doi.org/10.1002/trtr.2322; IES, Improving Adolescent Literacy — https://ies.ed.gov/ncee/wwc/PracticeGuide/8"
+    "classificationSources": "Local notes on language and knowledge development in upper-secondary technical subjects, section 5.; Supporting Students’ Knowledge Activation Before, During, and After Reading — https://doi.org/10.1002/trtr.2322; IES, Improving Adolescent Literacy — https://ies.ed.gov/ncee/wwc/PracticeGuide/8",
+    "effectSummary": "No verified standardised estimate selected for this named practice. Related programmes can examine different interventions."
   },
   {
     "method": "Mind mapping",
@@ -1778,11 +1889,12 @@
     "studies": null,
     "type": "Model, concept or practice",
     "info": "Pupils organise associations and ideas around a central topic. The materials distinguish this format from concept maps, which often label relationships explicitly.",
-    "source": "Local language-development materials",
+    "source": "Local language-development materials; Farrand et al. (2002), Mind Map Study Technique — https://doi.org/10.1046/j.1365-2923.2002.01205.x",
     "valueStatus": "Provisional tier judgement; no comparable d/g selected",
     "perspective": "Instructional design",
     "classificationNote": "The mind map here is a tool for organising ideas. Studies of particular mind-map techniques and research on formal concept maps concern more narrowly defined formats. The tag describes the local instructional use.",
-    "classificationSources": "Local notes on language and knowledge development in upper-secondary technical subjects, section 5.; Farrand, Hussain & Hennessy (2002), The Efficacy of the Mind Map Study Technique — https://doi.org/10.1046/j.1365-2923.2002.01205.x; Novak & Gowin (1984), Concept Mapping for Meaningful Learning — https://www.cambridge.org/core/books/abs/learning-how-to-learn/concept-mapping-for-meaningful-learning/86A5FBE63CD28A3CA97D30053E746D9E"
+    "classificationSources": "Local notes on language and knowledge development in upper-secondary technical subjects, section 5.; Farrand, Hussain & Hennessy (2002), The Efficacy of the Mind Map Study Technique — https://doi.org/10.1046/j.1365-2923.2002.01205.x; Novak & Gowin (1984), Concept Mapping for Meaningful Learning — https://www.cambridge.org/core/books/abs/learning-how-to-learn/concept-mapping-for-meaningful-learning/86A5FBE63CD28A3CA97D30053E746D9E",
+    "effectSummary": "A study tested a specific mind-map technique with medical students. This entry concerns broader use of mind maps, with no common d/g selected."
   },
   {
     "method": "Progressive brainstorming",
@@ -1795,7 +1907,8 @@
     "perspective": "Instructional design",
     "valueStatus": "Provisional tier judgement; no comparable d/g selected",
     "classificationNote": "Progressive brainstorming here is a local classroom structure where pupils build on ideas in rounds. Classic group brainstorming research addresses broader group processes.",
-    "classificationSources": "Local notes on language and knowledge development in upper-secondary technical subjects, section 5.; Diehl & Stroebe (1987), Productivity Loss in Brainstorming Groups — https://doi.org/10.1037/0022-3514.53.3.497"
+    "classificationSources": "Local notes on language and knowledge development in upper-secondary technical subjects, section 5.; Diehl & Stroebe (1987), Productivity Loss in Brainstorming Groups — https://doi.org/10.1037/0022-3514.53.3.497",
+    "effectSummary": "No verified standardised estimate selected for this named practice. Related programmes can examine different interventions."
   },
   {
     "method": "Guided source familiarisation",
@@ -1808,7 +1921,8 @@
     "perspective": "Language development",
     "valueStatus": "Provisional tier judgement; no comparable d/g selected",
     "classificationNote": "The entry concerns guided reading and appraisal of text sources. Secondary literacy guidance supports the broader theme. The local activity is assessed on its own.",
-    "classificationSources": "Local notes on language and knowledge development in upper-secondary technical subjects, section 5.; EEF, Improving Literacy in Secondary Schools — https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/literacy-ks3-ks4"
+    "classificationSources": "Local notes on language and knowledge development in upper-secondary technical subjects, section 5.; EEF, Improving Literacy in Secondary Schools — https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/literacy-ks3-ks4",
+    "effectSummary": "No verified standardised estimate selected for this named practice. Related programmes can examine different interventions."
   },
   {
     "method": "Previewing a title and opening sentence",
@@ -1821,7 +1935,8 @@
     "perspective": "Language development",
     "valueStatus": "Provisional tier judgement; no comparable d/g selected",
     "classificationNote": "Pupils predict content from the title and opening and check the prediction as they read. This is a form of reading preparation. The sources describe related reading strategies.",
-    "classificationSources": "Local notes on language and knowledge development in upper-secondary technical subjects, section 5.; ReadWriteThink, Using THIEVES to Preview Nonfiction Texts, strategy description citing Manz (2002) — https://www.readwritethink.org/classroom-resources/lesson-plans/using-thieves-preview-nonfiction; IES, Improving Adolescent Literacy — https://ies.ed.gov/ncee/wwc/PracticeGuide/8"
+    "classificationSources": "Local notes on language and knowledge development in upper-secondary technical subjects, section 5.; ReadWriteThink, Using THIEVES to Preview Nonfiction Texts, strategy description citing Manz (2002) — https://www.readwritethink.org/classroom-resources/lesson-plans/using-thieves-preview-nonfiction; IES, Improving Adolescent Literacy — https://ies.ed.gov/ncee/wwc/PracticeGuide/8",
+    "effectSummary": "No verified standardised estimate selected for this named practice. Related programmes can examine different interventions."
   },
   {
     "method": "Word building",
@@ -1834,7 +1949,8 @@
     "perspective": "Language development",
     "valueStatus": "Provisional tier judgement; no comparable d/g selected",
     "classificationNote": "The local exercise builds words from morphemes. The language tag follows the content. The reviews concern morphological instruction more broadly.",
-    "classificationSources": "Local notes on language and knowledge development in upper-secondary technical subjects, section 5.; Goodwin & Ahn (2013), A Meta-Analysis of Morphological Interventions in English — https://doi.org/10.1080/10888438.2012.689791; Colenbrander et al. (2024), The Effects of Morphological Instruction on Literacy Outcomes — https://doi.org/10.1007/s10648-024-09953-3"
+    "classificationSources": "Local notes on language and knowledge development in upper-secondary technical subjects, section 5.; Goodwin & Ahn (2013), A Meta-Analysis of Morphological Interventions in English — https://doi.org/10.1080/10888438.2012.689791; Colenbrander et al. (2024), The Effects of Morphological Instruction on Literacy Outcomes — https://doi.org/10.1007/s10648-024-09953-3",
+    "effectSummary": "No verified standardised estimate selected for this named practice. Related programmes can examine different interventions."
   },
   {
     "method": "Multicomponent model of working memory",
@@ -1843,10 +1959,13 @@
     "studies": null,
     "type": "Model, concept or practice",
     "info": "Baddeley and Hitch’s model describes how a central executive coordinates temporary processing and storage across subsystems. It was developed from cognitive psychology experiments, including studies in which participants performed two tasks at the same time.",
-    "source": "Baddeley & Hitch (1974), Working Memory — https://doi.org/10.1016/S0079-7421(08)60452-1; Baddeley (2012), Working Memory: Theories, Models, and Controversies — https://doi.org/10.1146/annurev-psych-120710-100422",
+    "source": "Baddeley & Hitch (1974), Working Memory — https://doi.org/10.1016/S0079-7421(08)60452-1; Baddeley (2012), Working Memory: Theories, Models, and Controversies — https://doi.org/10.1146/annurev-psych-120710-100422; Chen & Bailey (2021), Dual-Task Studies of Working Memory and Arithmetic Performance — https://doi.org/10.1037/xlm0000822",
     "perspective": "Cognitive perspective / Science of Learning",
-    "note": "Cognitive psychology experiments, including dual-task studies, examine temporary storage and processing in working memory.",
-    "evidenceScope": "Theory or model with an empirical research base"
+    "note": "Cognitive psychology experiments, including dual-task studies, examine temporary storage and processing in working memory. Chen and Bailey synthesised 21 dual-task studies. Increased working-memory load was associated with 7–19% slower arithmetic performance. This is a result for a specific experimental task.",
+    "evidenceScope": "Theory or model with an empirical research base",
+    "backgroundUse": "Understand learning and pupils’ experiences",
+    "relatedPractices": "Reducing extraneous cognitive load; Spatial contiguity in multimedia instruction",
+    "studySetting": "lab"
   },
   {
     "method": "Four-Component Instructional Design (4C/ID)",
@@ -1858,7 +1977,8 @@
     "source": "Van Merriënboer, Clark & de Croock (2002), Blueprints for Complex Learning; Van Merriënboer, Clark & de Croock (2002), Blueprints for Complex Learning — https://doi.org/10.1007/BF02504993",
     "perspective": "Didactics",
     "evidenceScope": "Theoretical, analytical or methodological framework",
-    "note": "4C/ID is an instructional design framework. Studies can test specific applications and tasks."
+    "note": "4C/ID is an instructional design framework. Studies can test specific applications and tasks.",
+    "backgroundUse": "Plan and design instruction"
   },
   {
     "method": "Inquiry cycle",
@@ -1870,7 +1990,9 @@
     "source": "Pedaste et al. (2015) https://doi.org/10.1016/j.edurev.2015.02.003",
     "perspective": "Didactics",
     "evidenceScope": "Theoretical, analytical or methodological framework",
-    "note": "The review synthesises how the literature describes inquiry phases. Guided inquiry has a separate effect entry."
+    "note": "The review synthesises how the literature describes inquiry phases. Guided inquiry has a separate effect entry.",
+    "backgroundUse": "Plan and design instruction",
+    "relatedPractices": "Guided inquiry"
   },
   {
     "method": "Expertise reversal effect",
@@ -1882,6 +2004,621 @@
     "source": "Sweller, van Merriënboer & Paas (2019) https://doi.org/10.1007/s10648-019-09465-5",
     "perspective": "Cognitive perspective / Science of Learning",
     "evidenceScope": "Theory or model with an empirical research base",
-    "note": "Cognitive load experiments investigate how the effect of instructional support can vary with prior knowledge."
+    "note": "Cognitive load experiments investigate how the effect of instructional support can vary with prior knowledge.",
+    "backgroundUse": "Understand learning and pupils’ experiences"
+  },
+  {
+    "method": "Abductive frame creation",
+    "d": null,
+    "tier": null,
+    "studies": null,
+    "source": "Dorst (2011) — https://doi.org/10.1016/j.destud.2011.07.006",
+    "perspective": "Human-centred design",
+    "type": "Theory, model or research framework",
+    "classificationSources": "Dorst (2011) — https://doi.org/10.1016/j.destud.2011.07.006",
+    "evidenceScope": "Theoretical, analytical or methodological framework",
+    "note": "Designers reframe the problem and possible solutions together.",
+    "classificationNote": "The sources describe the research field or framework. The classification follows its role and use in the literature.",
+    "backgroundUse": "Plan and design instruction",
+    "classroomRelevance": "When pupils struggle to start an online task, a teacher can reframe the problem around their first step. Dorst’s research concerns design work.",
+    "studySetting": "framework"
+  },
+  {
+    "method": "Double Diamond and AI-assisted design",
+    "d": null,
+    "tier": null,
+    "studies": null,
+    "source": "Design Council — https://www.designcouncil.org.uk/our-resources/the-double-diamond/; Interaction Design with Generative AI — https://arxiv.org/abs/2411.02662",
+    "perspective": "Human-centred design",
+    "type": "Theory, model or research framework",
+    "classificationSources": "Design Council — https://www.designcouncil.org.uk/our-resources/the-double-diamond/; Interaction Design with Generative AI — https://arxiv.org/abs/2411.02662",
+    "evidenceScope": "Theoretical, analytical or methodological framework",
+    "note": "Four phases alternate between exploring and narrowing problems and solutions. The AI study examines design work.",
+    "classificationNote": "The sources describe the research field or framework. The classification follows its role and use in the literature.",
+    "backgroundUse": "Plan and design instruction",
+    "classroomRelevance": "Use the phases to investigate a need, narrow it down and test a learning resource prototype. The AI evidence concerns the design process."
+  },
+  {
+    "method": "Human-centred design principles for generative AI",
+    "d": null,
+    "tier": null,
+    "studies": null,
+    "source": "Weisz et al. (2024), CHI — https://programs.sigchi.org/chi/2024/program/content/147832",
+    "perspective": "Human-centred design",
+    "type": "Theory, model or research framework",
+    "classificationSources": "Weisz et al. (2024), CHI — https://programs.sigchi.org/chi/2024/program/content/147832",
+    "evidenceScope": "Theoretical, analytical or methodological framework",
+    "note": "The principles guide interactive AI design, including error handling and user control.",
+    "classificationNote": "The sources describe the research field or framework. The classification follows its role and use in the literature.",
+    "backgroundUse": "Plan and design instruction",
+    "classroomRelevance": "Use the principles when designing AI tools for pupils, for example to give them control over suggestions. The source concerns interaction design."
+  },
+  {
+    "method": "Human-centred design under ISO 13407 and ISO 9241-210",
+    "d": null,
+    "tier": null,
+    "studies": null,
+    "source": "ISO 9241-210:2019 — https://www.iso.org/standard/77520.html",
+    "perspective": "Human-centred design",
+    "type": "Theory, model or research framework",
+    "classificationSources": "ISO 9241-210:2019 — https://www.iso.org/standard/77520.html",
+    "evidenceScope": "Theoretical, analytical or methodological framework",
+    "note": "The successor standard describes context of use, requirements, design solutions and iterative evaluation.",
+    "classificationNote": "The sources describe the research field or framework. The classification follows its role and use in the literature.",
+    "backgroundUse": "Plan and design instruction",
+    "classroomRelevance": "Test a digital learning resource with pupils and revise it based on observed problems. The ISO source is a design process standard.",
+    "studySetting": "framework"
+  },
+  {
+    "method": "Universal Design for Learning (UDL)",
+    "d": null,
+    "tier": null,
+    "studies": null,
+    "source": "CAST — https://udlguidelines.cast.org/; Systematic review (2023) — https://doi.org/10.1080/2331186X.2023.2218191; Critical evidence review — https://doi.org/10.1177/14782103241255428",
+    "perspective": "Instructional support and adaptation",
+    "type": "Theory, model or research framework",
+    "classificationSources": "CAST — https://udlguidelines.cast.org/; Systematic review (2023) — https://doi.org/10.1080/2331186X.2023.2218191; Critical evidence review — https://doi.org/10.1177/14782103241255428",
+    "evidenceScope": "Theoretical, analytical or methodological framework",
+    "note": "The framework offers varied ways to engage, access content and demonstrate learning. Studies of specific implementations vary in design and delivery.",
+    "classificationNote": "The sources describe the research field or framework. The classification follows its role and use in the literature.",
+    "backgroundUse": "Plan and design instruction"
+  },
+  {
+    "method": "Universal Design for Instruction (UDI)",
+    "d": null,
+    "tier": null,
+    "studies": null,
+    "source": "McGuire, Scott & Shaw (2006) — https://doi.org/10.1177/07419325060270030501",
+    "perspective": "Instructional support and adaptation",
+    "type": "Theory, model or research framework",
+    "classificationSources": "McGuire, Scott & Shaw (2006) — https://doi.org/10.1177/07419325060270030501",
+    "evidenceScope": "Theoretical, analytical or methodological framework",
+    "note": "Principles for proactively accessible instruction, with a distinct tradition alongside CAST’s UDL.",
+    "classificationNote": "The sources describe the research field or framework. The classification follows its role and use in the literature.",
+    "backgroundUse": "Plan and design instruction"
+  },
+  {
+    "method": "ADDIE instructional design",
+    "d": null,
+    "tier": null,
+    "studies": null,
+    "source": "Branch (2009) — https://doi.org/10.1007/978-0-387-09506-6",
+    "perspective": "Instructional design",
+    "type": "Theory, model or research framework",
+    "classificationSources": "Branch (2009) — https://doi.org/10.1007/978-0-387-09506-6",
+    "evidenceScope": "Theoretical, analytical or methodological framework",
+    "note": "Analysis, design, development, implementation and evaluation structure the development of instruction.",
+    "classificationNote": "The sources describe the research field or framework. The classification follows its role and use in the literature.",
+    "backgroundUse": "Plan and design instruction",
+    "classroomRelevance": "Identify learning needs, design and test materials, and evaluate implementation. Branch describes an instructional design process.",
+    "studySetting": "framework"
+  },
+  {
+    "method": "Merrill’s First Principles of Instruction",
+    "d": null,
+    "tier": null,
+    "studies": null,
+    "source": "Merrill (2002) — https://doi.org/10.1007/BF02505024",
+    "perspective": "Instructional design",
+    "type": "Theory, model or research framework",
+    "classificationSources": "Merrill (2002) — https://doi.org/10.1007/BF02505024",
+    "evidenceScope": "Theoretical, analytical or methodological framework",
+    "note": "A task-centred synthesis of activation, demonstration, application and integration. Individual designs can test specific principles.",
+    "classificationNote": "The sources describe the research field or framework. The classification follows its role and use in the literature.",
+    "backgroundUse": "Plan and design instruction"
+  },
+  {
+    "method": "Constructive alignment",
+    "d": null,
+    "tier": null,
+    "studies": null,
+    "source": "Biggs (1996) — https://doi.org/10.1007/BF00138871",
+    "perspective": "Constructivism; Assessment",
+    "type": "Theory, model or research framework",
+    "classificationSources": "Biggs (1996) — https://doi.org/10.1007/BF00138871",
+    "evidenceScope": "Theoretical, analytical or methodological framework",
+    "note": "Biggs aligns intended outcomes, learning activities and assessment with the understanding students are expected to construct and demonstrate.",
+    "classificationNote": "The sources describe the research field or framework. The classification follows its role and use in the literature.",
+    "backgroundUse": "Plan and design instruction",
+    "studySetting": "framework"
+  },
+  {
+    "method": "SOLO taxonomy",
+    "d": null,
+    "tier": null,
+    "studies": null,
+    "source": "Biggs & Collis (1982) — https://doi.org/10.1016/c2013-0-10375-3",
+    "perspective": "Assessment",
+    "type": "Theory, model or research framework",
+    "classificationSources": "Biggs & Collis (1982) — https://doi.org/10.1016/c2013-0-10375-3",
+    "evidenceScope": "Theoretical, analytical or methodological framework",
+    "note": "The taxonomy describes observed response structure, from isolated aspects to integrated and generalisable relationships.",
+    "classificationNote": "The sources describe the research field or framework. The classification follows its role and use in the literature.",
+    "backgroundUse": "Assess and evaluate",
+    "studySetting": "framework"
+  },
+  {
+    "method": "Learning by Design and the eight knowledge processes",
+    "d": null,
+    "tier": null,
+    "studies": null,
+    "source": "Kalantzis & Cope (2010) — https://doi.org/10.2304/elea.2010.7.3.200",
+    "perspective": "Instructional design; Language development",
+    "type": "Theory, model or research framework",
+    "classificationSources": "Kalantzis & Cope (2010) — https://doi.org/10.2304/elea.2010.7.3.200",
+    "evidenceScope": "Theoretical, analytical or methodological framework",
+    "note": "A multiliteracies framework for designing experiences, conceptualisation, analysis and application.",
+    "classificationNote": "The sources describe the research field or framework. The classification follows its role and use in the literature.",
+    "backgroundUse": "Plan and design instruction"
+  },
+  {
+    "method": "Situated learning and authentic learning environments",
+    "d": null,
+    "tier": null,
+    "studies": null,
+    "source": "Herrington & Oliver (2000) — https://doi.org/10.1007/BF02319856; Brown, Collins & Duguid (1989) — https://doi.org/10.3102/0013189X018001032",
+    "perspective": "Instructional design",
+    "type": "Theory, model or research framework",
+    "classificationSources": "Herrington & Oliver (2000) — https://doi.org/10.1007/BF02319856; Brown, Collins & Duguid (1989) — https://doi.org/10.3102/0013189X018001032",
+    "evidenceScope": "Theoretical, analytical or methodological framework",
+    "note": "The framework draws on situated cognition and describes authentic tasks, expert support, reflection and assessment in context.",
+    "classificationNote": "The sources describe the research field or framework. The classification follows its role and use in the literature.",
+    "backgroundUse": "Plan and design instruction"
+  },
+  {
+    "method": "Kirkpatrick’s four levels of training evaluation",
+    "d": null,
+    "tier": null,
+    "studies": null,
+    "source": "Bates (2004) — https://www.sciencedirect.com/science/article/pii/S0149718904000369",
+    "perspective": "Evaluation",
+    "type": "Theory, model or research framework",
+    "classificationSources": "Bates (2004) — https://www.sciencedirect.com/science/article/pii/S0149718904000369",
+    "evidenceScope": "Theoretical, analytical or methodological framework",
+    "note": "Reactions, learning, behaviour and results are distinct evaluation outcomes. The levels establish no causal chain.",
+    "classificationNote": "The sources describe the research field or framework. The classification follows its role and use in the literature.",
+    "backgroundUse": "Assess and evaluate"
+  },
+  {
+    "method": "Formative evaluation of instructional materials",
+    "d": null,
+    "tier": null,
+    "studies": null,
+    "source": "Weston, McAlpine & Bordonaro (1995) — https://eric.ed.gov/?id=EJ512144",
+    "perspective": "Evaluation; Instructional design",
+    "type": "Theory, model or research framework",
+    "classificationSources": "Weston, McAlpine & Bordonaro (1995) — https://eric.ed.gov/?id=EJ512144",
+    "evidenceScope": "Theoretical, analytical or methodological framework",
+    "note": "Relevant users and experts review prototypes and feedback informs revision.",
+    "classificationNote": "The sources describe the research field or framework. The classification follows its role and use in the literature.",
+    "backgroundUse": "Assess and evaluate"
+  },
+  {
+    "method": "Dirksen’s learning gap analysis",
+    "d": null,
+    "tier": null,
+    "studies": null,
+    "source": "Dirksen (2016), Design for How People Learn — https://www.oreilly.com/library/view/design-for-how/9780134211510/",
+    "perspective": "Instructional design",
+    "type": "Theory, model or research framework",
+    "classificationSources": "Dirksen (2016), Design for How People Learn — https://www.oreilly.com/library/view/design-for-how/9780134211510/",
+    "evidenceScope": "Theoretical, analytical or methodological framework",
+    "note": "A practical design heuristic distinguishing barriers involving knowledge, skills, motivation, habits and environment.",
+    "classificationNote": "The sources describe the research field or framework. The classification follows its role and use in the literature.",
+    "backgroundUse": "Plan and design instruction"
+  },
+  {
+    "method": "Theoretical frameworks in qualitative research",
+    "d": null,
+    "tier": null,
+    "studies": null,
+    "source": "Collins & Stockton (2018) — https://doi.org/10.1177/1609406918797475",
+    "perspective": "Research methodology",
+    "type": "Theory, model or research framework",
+    "classificationSources": "Collins & Stockton (2018) — https://doi.org/10.1177/1609406918797475",
+    "evidenceScope": "Theoretical, analytical or methodological framework",
+    "note": "The framework describes how theory guides qualitative research questions, analysis and interpretation.",
+    "classificationNote": "The sources describe the research field or framework. The classification follows its role and use in the literature.",
+    "backgroundUse": "Study teaching and interpret research",
+    "studySetting": "framework"
+  },
+  {
+    "method": "Ertmer and Newby’s learning theory continuum",
+    "d": null,
+    "tier": null,
+    "studies": null,
+    "source": "Ertmer & Newby (1993/2013) — https://doi.org/10.1111/j.1937-8327.1993.tb00605.x",
+    "perspective": "Instructional design",
+    "type": "Theory, model or research framework",
+    "classificationSources": "Ertmer & Newby (1993/2013) — https://doi.org/10.1111/j.1937-8327.1993.tb00605.x",
+    "evidenceScope": "Theoretical, analytical or methodological framework",
+    "note": "A comparative design heuristic for selecting approaches by task and prior knowledge. The course materials’ progression curve is a synthesis.",
+    "classificationNote": "The sources describe the research field or framework. The classification follows its role and use in the literature.",
+    "backgroundUse": "Plan and design instruction",
+    "studySetting": "framework"
+  },
+  {
+    "method": "Great Teaching Toolkit",
+    "d": null,
+    "tier": null,
+    "studies": null,
+    "source": "Coe et al. (2020) — https://www.cambridgeinternational.org/support-and-training-for-schools/leading-learning-and-teaching-with-cambridge/reflective-practice-and-school-evaluation/great-teaching-toolkit/",
+    "perspective": "Professional and school development",
+    "type": "Theory, model or research framework",
+    "classificationSources": "Coe et al. (2020) — https://www.cambridgeinternational.org/support-and-training-for-schools/leading-learning-and-teaching-with-cambridge/reflective-practice-and-school-evaluation/great-teaching-toolkit/",
+    "evidenceScope": "Theoretical, analytical or methodological framework",
+    "note": "The evidence review organises teaching quality into four dimensions and informs professional development.",
+    "classificationNote": "The sources describe the research field or framework. The classification follows its role and use in the literature.",
+    "backgroundUse": "Professional learning and development",
+    "classroomRelevance": "Use the dimensions to guide peer observation and discussion about teaching. Coe et al. review research behind the dimensions.",
+    "studySetting": "framework"
+  },
+  {
+    "method": "Pavlovian conditioning",
+    "d": null,
+    "tier": null,
+    "studies": null,
+    "source": "Pavlovian Learning and Conditioned Reinforcement — https://pmc.ncbi.nlm.nih.gov/articles/PMC10364091/",
+    "perspective": "Behaviourism",
+    "type": "Theory, model or research framework",
+    "classificationSources": "Pavlovian Learning and Conditioned Reinforcement — https://pmc.ncbi.nlm.nih.gov/articles/PMC10364091/",
+    "evidenceScope": "Theory or model with an empirical research base",
+    "note": "Experiments examine how a cue can elicit a learned response after association with another event.",
+    "classificationNote": "The sources describe the research field or framework. The classification follows its role and use in the literature.",
+    "backgroundUse": "Understand learning and pupils’ experiences",
+    "studySetting": "lab"
+  },
+  {
+    "method": "Operant conditioning, ABC and reinforcement schedules",
+    "d": null,
+    "tier": null,
+    "studies": null,
+    "source": "Ferster & Skinner (1957) — https://www.bfskinner.org/wp-content/uploads/2015/05/Schedules_of_Reinforcement_PDF.pdf",
+    "perspective": "Behaviourism",
+    "type": "Theory, model or research framework",
+    "classificationSources": "Ferster & Skinner (1957) — https://www.bfskinner.org/wp-content/uploads/2015/05/Schedules_of_Reinforcement_PDF.pdf",
+    "evidenceScope": "Theory or model with an empirical research base",
+    "note": "Experiments examine how consequences change behaviour. ABC describes antecedent, behaviour and consequence. Schedules specify when reinforcement is delivered.",
+    "classificationNote": "The sources describe the research field or framework. The classification follows its role and use in the literature.",
+    "backgroundUse": "Understand learning and pupils’ experiences",
+    "relatedPractices": "Token economy reinforcement; School-wide positive behavioural interventions and supports (PBIS); Programmed instruction and teaching machines",
+    "studySetting": "lab"
+  },
+  {
+    "method": "Applied behaviour analysis (ABA)",
+    "d": null,
+    "tier": null,
+    "studies": null,
+    "source": "Baer, Wolf & Risley (1968) — https://doi.org/10.1901/jaba.1968.1-91",
+    "perspective": "Behaviourism",
+    "type": "Theory, model or research framework",
+    "classificationSources": "Baer, Wolf & Risley (1968) — https://doi.org/10.1901/jaba.1968.1-91",
+    "evidenceScope": "Theoretical, analytical or methodological framework",
+    "note": "A research tradition that measures socially significant behaviour and tests defined changes. The map’s token economy and PBIS entries have their own evidence.",
+    "classificationNote": "The sources describe the research field or framework. The classification follows its role and use in the literature.",
+    "backgroundUse": "Study teaching and interpret research",
+    "relatedPractices": "Token economy reinforcement; School-wide positive behavioural interventions and supports (PBIS)"
+  },
+  {
+    "method": "Programmed instruction and teaching machines",
+    "d": null,
+    "tier": 3,
+    "studies": null,
+    "source": "Skinner (1958) — https://doi.org/10.1126/science.128.3330.969; Programmed Instruction in Secondary Education — https://doi.org/10.1080/00220671.1982.10885369",
+    "perspective": "Behaviourism; Instructional design",
+    "info": "Pupils work through short sequences with active responses and immediate feedback. Tier 3 reflects varied evaluations of programmed instruction in secondary education. No effect estimate is assigned to an individual machine.",
+    "type": "Teaching intervention",
+    "classificationSources": "Skinner (1958) — https://doi.org/10.1126/science.128.3330.969; Programmed Instruction in Secondary Education — https://doi.org/10.1080/00220671.1982.10885369",
+    "classificationNote": "Pupils work through short sequences with active responses and immediate feedback. Tier 3 reflects varied evaluations of programmed instruction in secondary education. No effect estimate is assigned to an individual machine.",
+    "valueStatus": "Editorial tier judgement. No comparable d/g selected.",
+    "effectSummary": "No verified standardised estimate selected for this specific practice. See the evidence and sources.",
+    "studyCountDetail": "Kulik et al. (1982) included 48 independent secondary-school evaluations.",
+    "studySetting": "education"
+  },
+  {
+    "method": "Cognitive schemas and ACT theory",
+    "d": null,
+    "tier": null,
+    "studies": null,
+    "source": "Anderson (1982), Acquisition of Cognitive Skill — https://doi.org/10.1037/0033-295X.89.4.369",
+    "perspective": "Cognitive perspective / Science of Learning",
+    "type": "Theory, model or research framework",
+    "classificationSources": "Anderson (1982), Acquisition of Cognitive Skill — https://doi.org/10.1037/0033-295X.89.4.369",
+    "evidenceScope": "Theory or model with an empirical research base",
+    "note": "Schemas describe organised knowledge. Anderson’s ACT theory models the development of declarative knowledge and procedures during skill acquisition.",
+    "classificationNote": "The sources describe the research field or framework. The classification follows its role and use in the literature.",
+    "backgroundUse": "Understand learning and pupils’ experiences"
+  },
+  {
+    "method": "Learning Sciences",
+    "d": null,
+    "tier": null,
+    "studies": null,
+    "source": "Sawyer (ed.), The Cambridge Handbook of the Learning Sciences — https://doi.org/10.1017/9781108888295",
+    "perspective": "Research methodology",
+    "type": "Theory, model or research framework",
+    "classificationSources": "Sawyer (ed.), The Cambridge Handbook of the Learning Sciences — https://doi.org/10.1017/9781108888295",
+    "evidenceScope": "Theoretical, analytical or methodological framework",
+    "note": "An interdisciplinary field that studies learning across settings through multiple theories and methods.",
+    "classificationNote": "The sources describe the research field or framework. The classification follows its role and use in the literature.",
+    "backgroundUse": "Study teaching and interpret research"
+  },
+  {
+    "method": "Piaget’s genetic epistemology and constructivism",
+    "d": null,
+    "tier": null,
+    "studies": null,
+    "source": "Piaget, Genetic Epistemology — https://doi.org/10.7312/piag91272",
+    "perspective": "Constructivism",
+    "type": "Theory, model or research framework",
+    "classificationSources": "Piaget, Genetic Epistemology — https://doi.org/10.7312/piag91272",
+    "evidenceScope": "Theoretical, analytical or methodological framework",
+    "note": "The theory describes knowledge development through processes including assimilation and accommodation. Specific instructional designs require separate effect assessments.",
+    "classificationNote": "The sources describe the research field or framework. The classification follows its role and use in the literature.",
+    "backgroundUse": "Understand learning and pupils’ experiences"
+  },
+  {
+    "method": "Vygotsky’s sociocultural theory",
+    "d": null,
+    "tier": null,
+    "studies": null,
+    "source": "John-Steiner & Mahn (1996) — https://doi.org/10.1207/s15326985ep3103-4_4",
+    "perspective": "Sociocultural perspective",
+    "type": "Theory, model or research framework",
+    "classificationSources": "John-Steiner & Mahn (1996) — https://doi.org/10.1207/s15326985ep3103-4_4",
+    "evidenceScope": "Theoretical, analytical or methodological framework",
+    "note": "Language, cultural tools and social interaction mediate learning and development. The zone of proximal development and teacher scaffolding have separate entries.",
+    "classificationNote": "The sources describe the research field or framework. The classification follows its role and use in the literature.",
+    "backgroundUse": "Understand learning and pupils’ experiences"
+  },
+  {
+    "method": "Spiral curriculum",
+    "d": null,
+    "tier": null,
+    "studies": null,
+    "source": "Bruner (1960), The Process of Education — https://www.hup.harvard.edu/books/9780674710016",
+    "perspective": "Instructional design",
+    "type": "Theory, model or research framework",
+    "classificationSources": "Bruner (1960), The Process of Education — https://www.hup.harvard.edu/books/9780674710016",
+    "evidenceScope": "Theoretical, analytical or methodological framework",
+    "note": "A principle of revisiting central ideas with increasing complexity and depth.",
+    "classificationNote": "The sources describe the research field or framework. The classification follows its role and use in the literature.",
+    "backgroundUse": "Plan and design instruction"
+  },
+  {
+    "method": "Cognitive apprenticeship",
+    "d": null,
+    "tier": null,
+    "studies": null,
+    "source": "Collins, Brown & Holum (1991) — https://eric.ed.gov/?id=EJ440511",
+    "perspective": "Instructional design",
+    "type": "Theory, model or research framework",
+    "classificationSources": "Collins, Brown & Holum (1991) — https://eric.ed.gov/?id=EJ440511",
+    "evidenceScope": "Theoretical, analytical or methodological framework",
+    "note": "A design framework for making expert thinking visible through modelling, coaching, scaffolding, articulation, reflection and exploration.",
+    "classificationNote": "The sources describe the research field or framework. The classification follows its role and use in the literature.",
+    "backgroundUse": "Plan and design instruction",
+    "relatedPractices": "Cognitive modelling and thinking aloud; Teacher scaffolding with gradual fading; Reciprocal teaching",
+    "studySetting": "framework"
+  },
+  {
+    "method": "Reciprocal teaching",
+    "d": null,
+    "tier": 3,
+    "studies": null,
+    "source": "Palincsar & Brown (1984) — https://doi.org/10.1207/s1532690xci0102_1; Rosenshine & Meister (1994) — https://doi.org/10.3102/00346543064004479; Palincsar, Zone of Proximal Development — https://eric.ed.gov/?id=ED246385; National Reading Panel, chapter 4, part II — https://www.nichd.nih.gov/sites/default/files/publications/pubs/nrp/Documents/ch4-II.pdf",
+    "perspective": "Language development; Sociocultural perspective",
+    "info": "Pupils take turns leading text discussions using prediction, questioning, clarification and summation. Tier 3 reflects varied designs and reading outcomes in the review.",
+    "type": "Teaching intervention",
+    "classificationSources": "Palincsar & Brown (1984) — https://doi.org/10.1207/s1532690xci0102_1; Rosenshine & Meister (1994) — https://doi.org/10.3102/00346543064004479; Palincsar, Zone of Proximal Development — https://eric.ed.gov/?id=ED246385",
+    "classificationNote": "Pupils take turns leading text discussions using prediction, questioning, clarification and summation. Tier 3 reflects varied designs and reading outcomes in the review.",
+    "valueStatus": "Published outcome estimates",
+    "effectRangeLow": 0.34,
+    "effectRangeHigh": 0.88,
+    "effectSummary": "National Reading Panel: median effects of 0.34 on standardised tests and 0.88 on researcher-developed tests in the reciprocal teaching subset.",
+    "valueStatusShort": "Published outcome estimates",
+    "studySetting": "education"
+  },
+  {
+    "method": "Seven affordances of CSCL",
+    "d": null,
+    "tier": null,
+    "studies": null,
+    "source": "Jeong & Hmelo-Silver (2016) — https://doi.org/10.1080/00461520.2016.1158654",
+    "perspective": "Digital learning; Collaborative learning",
+    "type": "Theory, model or research framework",
+    "classificationSources": "Jeong & Hmelo-Silver (2016) — https://doi.org/10.1080/00461520.2016.1158654",
+    "evidenceScope": "Theoretical, analytical or methodological framework",
+    "note": "The framework describes opportunities digital tools can offer for collaborative learning. The map’s CSCL intervention entry addresses tested practices.",
+    "classificationNote": "The sources describe the research field or framework. The classification follows its role and use in the literature.",
+    "backgroundUse": "Plan and design instruction",
+    "relatedPractices": "Computer-supported collaborative learning",
+    "studySetting": "framework"
+  },
+  {
+    "method": "Socially shared regulation of learning (SSRL)",
+    "d": null,
+    "tier": null,
+    "studies": null,
+    "source": "Järvelä et al. (2016) — https://www.sciencedirect.com/science/article/pii/S0959475215300384",
+    "perspective": "Collaborative learning",
+    "type": "Theory, model or research framework",
+    "classificationSources": "Järvelä et al. (2016) — https://www.sciencedirect.com/science/article/pii/S0959475215300384",
+    "evidenceScope": "Theory or model with an empirical research base",
+    "note": "Studies examine how groups jointly regulate goals, strategies and progress. It is a learning process that can be observed across tasks.",
+    "classificationNote": "The sources describe the research field or framework. The classification follows its role and use in the literature.",
+    "backgroundUse": "Understand learning and pupils’ experiences",
+    "studySetting": "observation"
+  },
+  {
+    "method": "Jigsaw cooperative learning",
+    "d": null,
+    "tier": 3,
+    "studies": null,
+    "source": "Systematic review and meta-analyses (2023) — https://pubmed.ncbi.nlm.nih.gov/37599768/; Systematic review (2024) — https://doi.org/10.3102/00346543241230064",
+    "perspective": "Collaborative learning",
+    "info": "Pupils specialise in expert groups before returning to teach their home group. Tier 3 reflects heterogeneous comparisons and methodological limitations.",
+    "type": "Teaching intervention",
+    "classificationSources": "Systematic review and meta-analyses (2023) — https://pubmed.ncbi.nlm.nih.gov/37599768/; Systematic review (2024) — https://doi.org/10.3102/00346543241230064",
+    "classificationNote": "Pupils specialise in expert groups before returning to teach their home group. Tier 3 reflects heterogeneous comparisons and methodological limitations.",
+    "valueStatus": "Published outcome estimates",
+    "effectRangeLow": 0.28,
+    "effectRangeHigh": 0.77,
+    "effectSummary": "2023 synthesis: academic self-esteem g = 0.28 (uncertain) and attainment g = 0.77 (substantial between-study variation).",
+    "valueStatusShort": "Published outcome estimates",
+    "studySetting": "education"
+  },
+  {
+    "method": "Papert’s constructionism",
+    "d": null,
+    "tier": null,
+    "studies": null,
+    "source": "Constructionism, Cambridge Handbook — https://www.cambridge.org/core/books/abs/cambridge-handbook-of-the-learning-sciences/constructionism/F2B7A74BE6D50C91EA0E4F3AF766065C",
+    "perspective": "Constructivism",
+    "type": "Theory, model or research framework",
+    "classificationSources": "Constructionism, Cambridge Handbook — https://www.cambridge.org/core/books/abs/cambridge-handbook-of-the-learning-sciences/constructionism/F2B7A74BE6D50C91EA0E4F3AF766065C",
+    "evidenceScope": "Theoretical, analytical or methodological framework",
+    "note": "A theory of learning by making meaningful artefacts that can be shared and examined by others.",
+    "classificationNote": "The sources describe the research field or framework. The classification follows its role and use in the literature.",
+    "backgroundUse": "Plan and design instruction"
+  },
+  {
+    "method": "Social constructionism",
+    "d": null,
+    "tier": null,
+    "studies": null,
+    "source": "Gergen (1985) — https://doi.org/10.1037/0003-066X.40.3.266",
+    "perspective": "Research methodology",
+    "type": "Theory, model or research framework",
+    "classificationSources": "Gergen (1985) — https://doi.org/10.1037/0003-066X.40.3.266",
+    "evidenceScope": "Theoretical, analytical or methodological framework",
+    "note": "An epistemological tradition that examines how categories and understandings are shaped in social practice.",
+    "classificationNote": "The sources describe the research field or framework. The classification follows its role and use in the literature.",
+    "backgroundUse": "Study teaching and interpret research"
+  },
+  {
+    "method": "Bandura’s social cognitive theory",
+    "d": null,
+    "tier": null,
+    "studies": null,
+    "source": "Bandura (2001) — https://doi.org/10.1146/annurev.psych.52.1.1; Bandura (1965) — https://doi.org/10.1037/h0022070",
+    "perspective": "Social cognitive perspectives",
+    "type": "Theory, model or research framework",
+    "classificationSources": "Bandura (2001) — https://doi.org/10.1146/annurev.psych.52.1.1; Bandura (1965) — https://doi.org/10.1037/h0022070",
+    "evidenceScope": "Theory or model with an empirical research base",
+    "note": "The framework links observational learning, expectations, agency and self-efficacy. Experiments can test particular mechanisms, such as the distinction between acquisition and displayed behaviour.",
+    "classificationNote": "The sources describe the research field or framework. The classification follows its role and use in the literature.",
+    "backgroundUse": "Understand learning and pupils’ experiences",
+    "relatedPractices": "Cognitive modelling and thinking aloud; Observational learning through peer modelling; Metacognition and self-regulated learning"
+  },
+  {
+    "method": "Biologically primary and secondary knowledge",
+    "d": null,
+    "tier": null,
+    "studies": null,
+    "source": "Geary (2008) — https://doi.org/10.1080/00461520802392133; Sweller, van Merriënboer & Paas (2019) — https://doi.org/10.1007/s10648-019-09465-5",
+    "perspective": "Cognitive perspective / Science of Learning",
+    "type": "Theory, model or research framework",
+    "classificationSources": "Geary (2008) — https://doi.org/10.1080/00461520802392133; Sweller, van Merriënboer & Paas (2019) — https://doi.org/10.1007/s10648-019-09465-5",
+    "evidenceScope": "Theoretical, analytical or methodological framework",
+    "note": "An evolutionary account distinguishing capacities humans are predisposed to acquire from culturally developed knowledge. The distinction yields no general effect estimate for explicit instruction.",
+    "classificationNote": "The sources describe the research field or framework. The classification follows its role and use in the literature.",
+    "backgroundUse": "Understand learning and pupils’ experiences"
+  },
+  {
+    "method": "Signalling in multimedia instruction",
+    "d": null,
+    "tier": 3,
+    "studies": null,
+    "source": "Schneider et al. (2018) — https://doi.org/10.1016/j.edurev.2017.11.001; Mayer & Fiorella, Reducing Extraneous Processing — https://doi.org/10.1017/9781108894333.019",
+    "perspective": "Cognitive perspective / Science of Learning",
+    "info": "Visual or verbal cues highlight important information. Tier 3 reflects a broad synthesis of different cues, materials and learning measures.",
+    "type": "Teaching intervention",
+    "classificationSources": "Schneider et al. (2018) — https://doi.org/10.1016/j.edurev.2017.11.001; Mayer & Fiorella, Reducing Extraneous Processing — https://doi.org/10.1017/9781108894333.019",
+    "classificationNote": "Visual or verbal cues highlight important information. Tier 3 reflects a broad synthesis of different cues, materials and learning measures.",
+    "valueStatus": "Published outcome estimates",
+    "effectRangeLow": 0.33,
+    "effectRangeHigh": 0.53,
+    "effectSummary": "Schneider et al. (2018): transfer g = 0.33 and retention g = 0.53.",
+    "valueStatusShort": "Published outcome estimates"
+  },
+  {
+    "method": "Spatial contiguity in multimedia instruction",
+    "d": null,
+    "tier": 3,
+    "studies": null,
+    "source": "Schroeder & Cenkci (2018) — https://eric.ed.gov/?id=EJ1186641; Multimedia design meta-analysis (2025) — https://doi.org/10.1016/j.edurev.2025.100730",
+    "perspective": "Cognitive perspective / Science of Learning",
+    "info": "Related text and images are positioned close together. Differences in review samples and results warrant Tier 3 and no pooled d/g here.",
+    "type": "Teaching intervention",
+    "classificationSources": "Schroeder & Cenkci (2018) — https://eric.ed.gov/?id=EJ1186641; Multimedia design meta-analysis (2025) — https://doi.org/10.1016/j.edurev.2025.100730",
+    "classificationNote": "Related text and images are positioned close together. Differences in review samples and results warrant Tier 3 and no pooled d/g here.",
+    "valueStatus": "Published outcome estimates",
+    "effectRangeLow": 0.13,
+    "effectRangeHigh": 0.63,
+    "effectSummary": "Spatial contiguity: g = 0.13 in the Mayer-specific synthesis (2025) and g = 0.63 in Schroeder and Cenkci (2018). The reviews used different samples.",
+    "valueStatusShort": "Published outcome estimates"
+  },
+  {
+    "method": "Segmenting multimedia instruction",
+    "d": 0.19,
+    "tier": 3,
+    "studies": null,
+    "source": "Rey et al. (2019) — https://doi.org/10.1007/s10648-018-9456-4; Multimedia design meta-analysis (2025) — https://doi.org/10.1016/j.edurev.2025.100730",
+    "perspective": "Cognitive perspective / Science of Learning",
+    "info": "Material is presented in manageable segments. Syntheses differ by study selection and implementation. Tier 3 reflects this mixed evidence.",
+    "type": "Teaching intervention",
+    "classificationSources": "Rey et al. (2019) — https://doi.org/10.1007/s10648-018-9456-4; Multimedia design meta-analysis (2025) — https://doi.org/10.1016/j.edurev.2025.100730",
+    "classificationNote": "Material is presented in manageable segments. Syntheses differ by study selection and implementation. Tier 3 reflects this mixed evidence.",
+    "valueStatus": "Published outcome estimates",
+    "effectSummary": "The Mayer-specific synthesis (2025) estimated g = 0.19, statistically uncertain. An earlier, broader synthesis reported more favourable results.",
+    "suppressInterval": true,
+    "valueStatusShort": "Published outcome estimates"
+  },
+  {
+    "method": "Rosenshine’s ten principles of instruction",
+    "d": null,
+    "tier": null,
+    "studies": null,
+    "type": "Research framework",
+    "source": "Rosenshine (2012) — https://eric.ed.gov/?id=EJ971753",
+    "note": "A research synthesis for planning modelling, small steps and checks for understanding. Broad explicit instruction has a map entry.",
+    "perspective": "Instructional design",
+    "evidenceScope": "Theoretical, analytical or methodological framework",
+    "backgroundUse": "Plan and design instruction",
+    "relatedPractices": "Explicit instruction; Worked examples",
+    "studySetting": "framework"
+  },
+  {
+    "method": "Von Glasersfeld’s radical constructivism",
+    "d": null,
+    "tier": null,
+    "studies": null,
+    "type": "Research framework",
+    "source": "von Glasersfeld (1991) — https://doi.org/10.1007/0-306-47201-5",
+    "note": "An epistemological framework for how learners construct and revise understanding, used in mathematics education to interpret pupil reasoning.",
+    "perspective": "Constructivism",
+    "evidenceScope": "Theoretical, analytical or methodological framework",
+    "backgroundUse": "Understand learning and pupils’ experiences"
   }
 ]
