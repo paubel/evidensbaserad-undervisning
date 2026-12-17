@@ -286,3 +286,23 @@ dialog::backdrop { background: #112d3bc4; }
   .claim-row summary { grid-template-columns: minmax(0, 1fr) auto; }
   .claim-track { display: block; }
 }
+
+@media (min-width: 1000px) {
+  #searchControls { grid-template-columns: minmax(0, 1.55fr) .85fr 1.2fr 1.2fr 1fr; }
+}
+@media (min-width: 701px) and (max-width: 999px) {
+  #searchControls { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  #searchControls label:first-child { grid-column: 1 / -1; }
+}
+#searchControls label { min-width: 0; align-content: space-between; }
+#searchControls select { min-width: 0; max-width: 100%; }
+.filter-help { font-size: .9rem; color: var(--muted); margin-block: .4rem; }
+.filter-help summary { cursor: pointer; }
+.evidence-badge { display: inline-block; width: fit-content; padding: .12rem .45rem; border-radius: .35rem; font-size: .8rem; font-weight: 600; }
+.evidence-badge.direct { background: #d7f2e6; color: #15563c; }
+.evidence-badge.partial { background: #ffefc0; color: #674606; }
+.evidence-badge.indirect { background: #e3edfa; color: #25496c; }
+.point[data-estimate="single"] { fill: white; stroke-width: 2; }
+.point[data-estimate="approx"] { stroke-dasharray: 3 2; stroke-width: 1.8; }
+.point.uncertain { font: bold 20px system-ui; fill: #395168; }
+.point.uncertain:hover, .point.uncertain:focus-visible { stroke-width: 1; }

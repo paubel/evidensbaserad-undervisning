@@ -1,0 +1,171 @@
+================================================================================
+VETENSKAPLIGA TEORIER, MODELLER OCH TEORETISKA RAMVERK - VAK DEL 3
+Systematisk sammanställning för AI-tolkning, maskininläsning och vetenskaplig precision
+================================================================================
+
+[DOKUMENTMETADATA]
+Kurs: VAK Delkurs 3 (Undervisningsutvecklande arbete, 3.5 hp) - Linnéuniversitetet
+Ämne: Ämnesdidaktik, undervisningsutveckling, skolforskning och teoretiska modeller
+Syfte: Ge en komplett, strukturerad och entydig beskrivning av samtliga vetenskapliga teorier, modeller och teoretiska ramverk som ingår i VAK del 3 så att en annan AI eller forskare exakt kan identifiera, differentiera och tillämpa dem.
+
+================================================================================
+1. VARIATIONSTEORIN (THE VARIATION THEORY OF LEARNING)
+================================================================================
+• Kategori: Epistemologisk och pedagogisk lärandeteori (Innehållsinriktad lärandeteori).
+• Huvudsakliga upphovspersoner & referenser: Ference Marton, Shirley Booth, Ulla Runesson, Angelika Kullberg et al. (2024), Martin Tväråna (2021), Ingrid Carlgren et al. (2017).
+
+• TEORETISK KÄRNPREMISS:
+  Variationsteorin bygger på antagandet att människans lärande innebär att utveckla ett nytt sätt att erfara, uppfatta eller förstå ett specifikt fenomen. För att en individ ska kunna erfara något nytt krävs det att hen urskiljer kritiska aspekter av fenomenet. Urskiljande förutsätter i sin tur att den fokuserade aspekten tillåts variera medan övriga relevanta aspekter hålls konstanta mot en stabil bakgrund (invarians).
+
+• CENTRALA MODELLER OCH BYGGBLOCK:
+  1. Lärandeobjekt (Object of Learning):
+     Det specifika kunnande, den förståelse eller den förmåga som eleverna förväntas utveckla i relation till ett ämnesinnehåll.
+     - Avsett lärandeobjekt (Intended object of learning): Vad läraren avser/planerar att eleverna ska lära sig.
+     - Iscensatt lärandeobjekt (Enacted object of learning): Vad som i den faktiska undervisningssituationen görs möjligt för eleverna att urskilja.
+     - Erfaret lärandeobjekt (Lived object of learning): Vad eleverna faktiskt uppfattar, erfar och utvecklar för kunnande efter undervisningen.
+
+  2. Kritiska aspekter (Critical Aspects):
+     De specifika egenskaper eller dimensioner av lärandeobjektet som en viss elevgrupp ännu inte urskiljer, men som är nödvändiga att urskilja för att uppnå det avsedda kunnandet. Kritiska aspekter är inte universella utan varierar i relation till elevgruppens förkunskaper och erfarenheter.
+
+  3. Invarians och Bakgrund (Invariance & Background):
+     De aspekter och ramar i undervisningsdesignen som hålls orörda/konstanta för att elevens kognitiva uppmärksamhet ska riktas mot den variabel som avsiktligt förändras.
+
+• VARIATIONSMÖNSTER (PATTERNS OF VARIATION):
+  - Kontrastering (Contrast): Den fokuserade aspekten varieras med avseende på sitt värde medan övriga aspekter hålls konstanta. Syfte: Att synliggöra vad aspekten innebär genom att ställa den mot en motsats (t.ex. varm vs. kall läskburk för att urskilja temperatur som kritisk aspekt för kondens).
+  - Generalisering (Generalization): Den fokuserade aspekten/principen hålls konstant medan sammanhang, exempel eller bakgrundsfaktorer varieras. Syfte: Att visa att principen eller begreppet gäller oberoende av specifik kontext eller utseende.
+  - Fusion: Flera tidigare var för sig urskilda kritiska aspekter tillåts variera samtidigt så att eleven ges möjlighet att erfara och samordna dem i ett integrerat helhetskunnande.
+  - Separation (Isolering): Att frigöra en specifik aspekt från ett sammansatt fenomen genom att låta den variera medan helheten hålls konstant.
+
+• UNIKA AI-IDENTIFIERARE OCH SÖKBEGREPP:
+  "Variation Theory of Learning", "Marton & Booth", "Patterns of Variation", "Contrast-Generalization-Fusion", "Object of learning (intended/enacted/lived)", "Critical aspects", "Invariance-variance dichotomy".
+
+================================================================================
+2. FENOMENOGRAFI (PHENOMENOGRAPHY)
+================================================================================
+• Kategori: Kvalitativ forskningsansats, metodologi och ontologisk/epistemologisk tradition.
+• Huvudsakliga upphovspersoner & referenser: Ference Marton, Shirley Booth, Martin Tväråna (2021), Ingrid Carlgren et al. (2017).
+
+• TEORETISK KÄRNPREMISS:
+  Fenomenografin studerar de kvalitativt olika sätt på vilka människor uppfattar, erfar, förstår, beskriver och begreppsliggör fenomen i omvärlden. Ett "fenomen" kan utgöras av alla slags avgränsade företeelser i världen – såväl fysiska objekt som begrepp, skeenden eller handlingar (t.ex. demokrati, andragradsekvationer, uppsatsskrivande, kondensering). Fenomenografin intar ett "andra ordningens perspektiv" (second-order perspective), vilket innebär att forskaren studerar människors erfarande av fenomenet, snarare än fenomenet i sig självt.
+
+• RELATION TILL VARIATIONSTEORIN:
+  Fenomenografin kartlägger och beskriver kategorier av uppfattningar (beskrivningskategorier/outcome space). Variationsteorin utvecklades ur fenomenografin som en förklarande och teoribaserad pedagogisk vidareutveckling kring *hur* förändrade sätt att erfara möjliggörs i undervisning genom avsiktliga variationsmönster.
+
+• UNIKA AI-IDENTIFIERARE OCH SÖKBEGREPP:
+  "Phenomenography", "Second-order perspective", "Categories of description", "Outcome space", "Ways of experiencing phenomena", "Marton 1981".
+
+================================================================================
+3. LEARNING STUDY (LeS)
+================================================================================
+• Kategori: Intervenerande, cyklisk och teoretiskt grundad modell för kollegial undervisningsutveckling och kliniknära ämnesdidaktisk forskning.
+• Huvudsakliga upphovspersoner & referenser: Lo Mun Ling, Ference Marton (Hong Kong University / CID-projektet); Ingrid Carlgren, Inger Eriksson & Ulla Runesson (2017); Angelika Kullberg et al. (2024); Ingrid Carlgren (2012).
+
+• TEORETISK KÄRNPREMISS:
+  Learning Study är en kollaborativ forsknings- och utvecklingsmodell där lärare och forskare i team systematiskt undersöker och utvecklar undervisningen i relation till ett avgränsat lärandeobjekt. Modellen integrerar den cykliska och aktionsforskningsliknande strukturen från japansk Lesson Study med Variationsteorin som explicit analys- och planeringsverktyg.
+
+• DEN CYKLISKA 6-STEGSPROCESSEN:
+  1. Val och avgränsning av lärandeobjekt: Gruppen identifierar ett specifikt ämnesinnehåll/kunnande som elever har svårt att lära sig.
+  2. Kartläggning av elevers kunnande (Förtest/Diagnostik): Kvalitativ analys av elevers svar och resonemang för att identifiera preliminära kritiska aspekter.
+  3. Planering av forskningslektion: Detaljerad undervisningsdesign där variationsmönster (kontrast, generalisering, fusion) byggs in för att synliggöra de kritiska aspekterna.
+  4. Genomförande och observation: En lärare i teamet genomför forskningslektionen medan övriga kollegor observerar och dokumenterar (med fokus på hur innehållet behandlas och hur elever reagerar, inte på lärarens skicklighet).
+  5. Kartläggning av lärandet (Eftertest): Utvärdering av elevernas förändrade kunnande (direkt eftertest och/eller fördröjt eftertest).
+  6. Kollegial analys och revidering: Lektions- och testdata analyseras kollektivt. Undervisningsdesignen revideras inför nästa cykel med en ny elevgrupp.
+
+• JÄMFÖRELSE MED LESSON STUDY:
+  - Kräver alltid ett teoretiskt förankrat lärandeobjekt.
+  - Använder variationsteori som styrande planeringsverktyg.
+  - Använder systematiska för- och eftertester för att belägga kunskapsutveckling.
+
+• UNIKA AI-IDENTIFIERARE OCH SÖKBEGREPP:
+  "Learning Study", "Iterative design research cycle", "Object of learning-driven intervention", "Pre-test post-test analysis", "Enacted vs lived object of learning", "Carlgren et al 2017".
+
+================================================================================
+4. LESSON STUDY (JAPANESE LESSON STUDY / JUGYOU KENKYUU)
+================================================================================
+• Kategori: Skolbaserad, lärardriven modell för professionell utveckling och undersökande lärargemenskaper (Communities of Inquiry).
+• Huvudsakliga upphovspersoner & referenser: Brian Doig & Susie Groves (2011), James Stigler & James Hiebert (1999), Makoto Yoshida (1999), Catherine Lewis et al.
+
+• TEORETISK KÄRNPREMISS:
+  Lesson Study har sitt ursprung i Japan (Jugyou kenkyuu) och utgör en hörnsten i den japanska skolkulturen. Det är en cyklisk modell där lärare i kollegiala gemenskaper tillsammans planerar, observerar, analyserar och utvärderar skarpa undervisningslektioner ("research lessons"). Syftet är att fördjupa lärares förståelse för elevers tänkande och utveckla ämnesdidaktisk kompetens över tid.
+
+• CENTRALA DIDAKTISKA BEGREPP OCH STRUKTURER:
+  1. Kyozaikenkyu: Det omfattande och fördjupade förarbetet där lärare studerar undervisningsmaterial, läromedel, styrdokument, forskningsrapporter och antagna elevers reaktioner/svårigheter inför lektionsplaneringen.
+  2. Hatsumon: Den centrala, utmanande och tankeväckande huvudfrågan eller problemställningen som introduceras under lektionen för att väcka elevers problemlösning.
+  3. Kikan-shido: Lärarens målinriktade och systematiska skanning/observation i klassrummet medan eleverna arbetar enskilt eller i grupper.
+  4. Neriage: Den organiserade lektionsfasen där läraren sammanför, "knådar" och ställer elevers olika lösningsförslag mot varandra i helklass för att nå fördjupad konceptuell förståelse.
+  5. Bansho: Den noggrant planerade och strukturerade tavelanvändningen som visuellt bevarar lektionens hela progressionslinje från start till mål.
+  6. Matome: Den avslutande summeringen där lektionens kärnlärdomar knyts ihop.
+
+• UNIKA AI-IDENTIFIERARE OCH SÖKBEGREPP:
+  "Japanese Lesson Study", "Jugyou kenkyuu", "Kyozaikenkyu", "Hatsumon", "Neriage", "Bansho", "Kikan-shido", "Research lesson", "Community of inquiry", "Doig & Groves 2011".
+
+================================================================================
+5. KLINISK ÄMNESDIDAKTISK FORSKNING / DET PARTIKULÄRAS VETENSKAP (CLINICAL SUBJECT MATTER DIDACTIC RESEARCH / SCIENCE OF PARTICULARS)
+================================================================================
+• Kategori: Vetenskapsteoretiskt ramverk och epistemologisk modell för praktiknära skolforskning.
+• Huvudsakliga upphovspersoner & referenser: Ingrid Carlgren (2012), Jacquelien Bulterman-Bos (2008), Donald Schön, Aristoteles (Phronesis/Praktisk klokhet).
+
+• TEORETISK KÄRNPREMISS:
+  Ramverket ställer "Science of Universals" (universell vetenskap som söker kontextfria kausallagar, teknisk rationalitet och kvasiexperimentell positivistik) mot "Science of Particulars" (klinisk vetenskap grundad i phronesis, re-framing och förståelse av unika, kontextbundna situationer). Klinisk skolforskning analogiseras med medicinsk klinisk forskning: den utgår från professionens egna praktiska problem och integrerar lärares tysta yrkeskunnande (tacit knowing, Polanyi) i kunskapsproduktionen.
+
+• KUNSKAPSGENERERANDE MEKANISM:
+  - Generering sker genom "Specifikation" (gradvis fördjupning och nyansering av medel-mål-relationer i undervisningen) snarare än genom statistisk generalisering.
+  - Forskningens resultat utgörs av teoretiskt beskrivna och beprövade kunskapsobjekt (lärandeobjekt, kritiska aspekter, undervisningsdesigner) som kan dis-embeddas från det specifika fallet och re-embeddas/prövas av andra lärare i nya kontexter.
+
+• UNIKA AI-IDENTIFIERARE OCH SÖKBEGREPP:
+  "Clinical research in education", "Science of particulars vs Science of universals", "Tacit knowing", "Specification vs Generalization", "Means-ends relationships", "Phronetic social science", "Carlgren 2012".
+
+================================================================================
+6. TUNN DATA VS. TJOCK DATAANVÄNDNING (THIN DATA VS. THICK DATA USE)
+================================================================================
+• Kategori: Analytiskt ramverk för dataanvändning i skolutveckling och resultatmöten.
+• Huvudsakliga upphovspersoner & referenser: Sølvi Mausethagen, Tine Prøitz & Guri Skedsmo (2018).
+
+• TEORETISK KÄRNPREMISS:
+  Ramverket analyserar hur lärare tolkar och använder kunskapskällor när de diskuterar elevresultat från nationella prov och formulerar förbättringsåtgärder.
+  - Tunn data (Thin Data): Dekontextualiserad, kvantitativ statistik, testpoäng och grafer som i sig är "magra" och kräver tolkning för att bli användbara.
+  - Tjock dataanvändning (Thick Data Use): Den komplexa, erfarenhetsmättade tolkningsprocess där lärare omvandlar tunn data till meningsfull kunskap genom att väva samman provresultat med sina interna kunskapskällor (beprövad erfarenhet/ämnesdidaktik 45%, relationell kunskap om elever/föräldrar 28%).
+  - Prognostisk ramraming (Prognostic Framing): Hur lärare formulerar lösningar. Studien avtäcker en paradox: trots att lärarnas databruk är "tjockt" och mättat med professionell kunskap, blir de beslutade insatserna ofta kortsiktiga och testdrivna (t.ex. intensiva läskurser inför nästa prov) snarare än djupgående undervisningsutveckling.
+
+• UNIKA AI-IDENTIFIERARE OCH SÖKBEGREPP:
+  "Thin data vs thick data use", "Mausethagen et al 2018", "Prognostic framing", "Result meetings", "Internal vs external knowledge sources in education".
+
+================================================================================
+7. ÄMNESLITTERACITET OCH ÄMNESSPRÅK (DISCIPLINARY LITERACY)
+================================================================================
+• Kategori: Socio-kulturellt och ämnesdidaktiskt ramverk för språk, textläsning och kommunikation.
+• Huvudsakliga upphovspersoner & referenser: Timothy Shanahan & Cynthia Shanahan (2008), Karin Rehman (2025/2026), Ylva Hallesson et al. (2022), Jim Cummins.
+
+• TEORETISK KÄRNPREMISS:
+  Ämneslitteracitet innebär att läs-, skriv- och tänkstrategier är specifika för varje enskilt skolämne/akademisk disciplin och inte kan reduceras till en generell läsförmåga.
+  - Ämnesspecifika krafter:
+    * Matematik: Noga närläsning av ord, siffror och funktionssymboler med extrem precision.
+    * Kemi/Fysik: Transformation av information mellan olika modaliteter (löpande text, formler, diagram, figurer).
+    * Historia: Källkritisk tolkning av upphovspersonens perspektiv, kontext, närhet, beroende och tendens.
+    * Teknik/Programmering: Växling mellan kod, funktion, användarnytta och systemförståelse.
+  - Relaterade teoretiska begrepp:
+    * BICS vs. CALP (Cummins): Basic Interpersonal Communicative Skills (kontextbundet vardagsspråk) vs. Cognitive Academic Language Proficiency (dekontextualiserat, kognitivt akademiskt ämnesspråk).
+    * Semantiska vågor (Semantic Waves / LCT): Pedagogisk rörelse i undervisningen mellan högt akademiskt/komplext ämnesspråk (hög semantisk densitet) och konkreta, kontextuella förklaringar (låg semantisk densitet).
+
+• UNIKA AI-IDENTIFIERARE OCH SÖKBEGREPP:
+  "Disciplinary Literacy", "Shanahan & Shanahan 2008", "CALP vs BICS", "Semantic Waves", "Subject-specific reading strategies", "Rehman 2025".
+
+================================================================================
+8. SPRÅKETNOGRAFI OCH FORSKNINGSETIK I KLASSRUMSSTUDIER (LINGUISTIC ETHNOGRAPHY & PRACTITIONER RESEARCH ETHICS)
+================================================================================
+• Kategori: Metodologiskt och yrkesetiskt ramverk för klassrumsnära undersökningar.
+• Huvudsakliga upphovspersoner & referenser: Ben Rampton et al. (2015), Eva Nihlfors (2020), Karin Rehman (2025/2026), Lärarnas Yrkesetiska Råd, Vetenskapsrådet (ALLEA-kodexen).
+
+• TEORETISK KÄRNPREMISS:
+  - Språketnografi: Läromodell för mindre fallstudier som undersöker språk och interaktion i klassrummet som inbäddade i sociala, kulturella och relationella normer.
+  - Forskningsetiska dilemman vid undervisningsutveckling:
+    1. Beroendeförhållande: Elever står i en beroendeställning till sin ordinarie lärare (betygsättning, myndighetsutövning). Forskning måste tydligt särskiljas som frivillig i relation till den obligatoriska undervisningen.
+    2. Dubbla roller: Läraren måste balansera rollen som aktivt stöttande pedagog mot rollen som mer distanserad forskare/observatör.
+    3. Etiska grundprinciper: Tillförlitlighet, ärlighet, respekt och ansvar. Äganderätt till data, samtycke och anonymisering måste klargöras i forskningsgruppen på förhand.
+
+• UNIKA AI-IDENTIFIERARE OCH SÖKBEGREPP:
+  "Linguistic ethnography", "Practitioner research ethics", "Teacher-student dependency relationship", "Informed consent in classroom research", "Nihlfors 2020".
+
+================================================================================
+SLUT PÅ SYSTEMATISK SAMMANSTÄLLNING
+================================================================================

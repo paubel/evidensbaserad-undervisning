@@ -14,6 +14,33 @@ const modalBody = get("modalBody");
 const search = get("methodSearch");
 const tierFilter = get("tierFilter");
 const settingFilter = get("settingFilter");
+const outcomeFilter = get("outcomeFilter");
+const outcomes = {
+  achievement: t("Kunskapsresultat", "Achievement"),
+  retention: t("Långtidsminne", "Long-term retention"),
+  transfer: t("Förståelse och transfer", "Understanding and transfer"),
+  motivation: t("Motivation och engagemang", "Motivation and engagement"),
+  behaviour: t("Beteende och studiero", "Behaviour and classroom climate"),
+  participation: t("Deltagande", "Participation"),
+  language: t("Språkutveckling", "Language development"),
+};
+for (const [key, label] of Object.entries(outcomes)) outcomeFilter.append(new Option(label, key));
+const outcomeKeys = entry => entry.outcomeTags.split(";");
+const evidenceLabels = {
+  direct: t("Direkt forskningsstöd", "Direct evidence"),
+  partial: t("Delvis direkt forskningsstöd", "Partially direct evidence"),
+  indirect: t("Indirekt underlag", "Indirect evidence"),
+};
+const estimateLabels = {
+  single: t("Enskild studie", "Single study"),
+  meta: t("Metaanalys", "Meta-analysis"),
+  approx: t("Övrig uppskattning", "Other estimate"),
+  range: t("Spännvidd mellan resultat", "Range across estimates"),
+  missing: t("Inget jämförbart värde valt", "No comparable estimate selected"),
+};
+function evidenceBadge(entry) {
+  return element("span", evidenceLabels[entry.directness], "evidence-badge " + entry.directness);
+}
 const settingLabels = {
   education: t("Prövning i undervisningsmiljö", "Tests in educational settings"),
   lab: t("Laboratorieexperiment", "Laboratory experiments"),
@@ -118,13 +145,14 @@ function showInfoModal(entry, trigger) {
     target.focus({ preventScroll: true });
   });
   addFact(t("Evidensstyrka för kausal tolkning", "Strength of evidence for causal interpretation"), tier);
+  addFact(t("Underlagets koppling till metoden", "Evidence for this method"), evidenceBadge(entry));
+  addFact(t("Typ av skattning", "Estimate type"), estimateLabels[entry.estimateType]);
+  addFact(t("Utfall i filtret", "Outcome categories"), outcomeKeys(entry).map(key => outcomes[key]).join(", "));
   addFact(t("Effektstorlek", "Effect size"), entry.effectSummary || (Number.isFinite(entry.d) ? effect(entry) : t("Jämförbart d/g saknas", "No comparable d/g selected")));
-  if (Number.isFinite(entry.d) && !entry.suppressInterval) {
-    const reported = Number.isFinite(entry.ciLow) && Number.isFinite(entry.ciHigh);
-    const value = reported
-      ? `${number(entry.ciLow)}${t(" till ", " to ")}${number(entry.ciHigh)}`
-      : t("Illustrativt intervall i kartan", "Illustrative interval in the map");
-    addFact(reported ? t("Rapporterat 95 % konfidensintervall", "Reported 95% confidence interval") : t("Osäkerhet", "Uncertainty"), value);
+  if (hasInterval(entry)) {
+    const digits = [entry.ciLow, entry.ciHigh].some(v => Number(v.toFixed(2)) !== v) ? 3 : 2;
+    addFact(t("Rapporterat 95 % konfidensintervall", "Reported 95% confidence interval"),
+      number(entry.ciLow, digits) + t(" till ", " to ") + number(entry.ciHigh, digits));
   }
   addFact(t("Forskningsmiljö och underlag", "Research setting and evidence"), settingLabels[entry.studySetting] || t("Ej särskilt klassificerad här", "Not separately classified here"));
   addFact(t("Utfall", "Outcome"), entry.outcome);
@@ -156,7 +184,7 @@ function showInfoModal(entry, trigger) {
   addFact(t("Status för värdet", "Effect value status"), [entry.valueStatus, entry.valueStatusDetail].filter(Boolean).join(" · "));
   addFact(t("Koppling till handbok", "Handbook reference"), entry.pdfPages && `${t("Sidor", "Pages")} ${entry.pdfPages}. ${entry.pdfContext || ""}`);
   if (entry.info) modalBody.append(element("p", entry.info));
-  modalBody.append(sourceContent(entry.source || ""), facts);
+  modalBody.append(facts, sourceContent(entry.source || ""));
   if (!dialog.open) dialog.showModal();
   else {
     modalTitle.tabIndex = -1;
@@ -219,12 +247,13 @@ function renderResults() {
   const terms = normalise(search.value.trim()).split(/\s+/);
   const matches = expanded ? chartData : searchIndex.filter(item =>
     terms.every(term => item.text.includes(term)) &&
+    (!outcomeFilter.value || outcomeKeys(item.entry).includes(outcomeFilter.value)) &&
     (!settingFilter.value || item.entry.studySetting === settingFilter.value) &&
     (!tierFilter.value || String(item.entry.tier) === tierFilter.value) &&
     (!perspectiveFilter.value || item.perspectives.includes(perspectiveFilter.value))
   ).map(item => item.entry);
   resultCount.textContent = `${matches.length} ${t("träffar", "matches")}`;
-  clearFilters.disabled = expanded || (!search.value && !tierFilter.value && !perspectiveFilter.value && !settingFilter.value);
+  clearFilters.disabled = expanded || (!search.value && !tierFilter.value && !perspectiveFilter.value && !settingFilter.value && !outcomeFilter.value);
   list.hidden = !matches.length || (!expanded && currentView !== "list");
   get("listKey").hidden = currentView !== "list" || !matches.length;
   get("mapKey").hidden = currentView !== "map" || !matches.length;
@@ -270,6 +299,7 @@ function resultRow(entry) {
   if (entry.conceptGroup) title.append(element("small", entry.conceptGroup));
   if (entry.studySetting) title.append(element("small", settingLabels[entry.studySetting]));
   if (entry.perspective) title.append(tagList(entry));
+  title.append(evidenceBadge(entry));
   button.append(title);
   button.dataset.tier = String(entry.tier);
   markEffect(button, entry);
@@ -299,12 +329,14 @@ expandButton.addEventListener("click", () => {
 
 search.addEventListener("input", renderResults);
 tierFilter.addEventListener("change", renderResults);
+outcomeFilter.addEventListener("change", renderResults);
 settingFilter.addEventListener("change", renderResults);
 perspectiveFilter.addEventListener("change", renderResults);
 clearFilters.addEventListener("click", () => {
   search.value = "";
   tierFilter.value = "";
   settingFilter.value = "";
+  outcomeFilter.value = "";
   perspectiveFilter.value = "";
   renderResults();
   search.focus();
@@ -321,6 +353,7 @@ document.querySelectorAll("[data-guide-tier]").forEach(link => {
     search.value = "";
     perspectiveFilter.value = "";
     settingFilter.value = "";
+    outcomeFilter.value = "";
     tierFilter.value = link.dataset.guideTier;
     if (expanded) setExpanded(false);
     else renderResults();
@@ -337,12 +370,12 @@ const tierColors = {
   6: "#e5989b"
 };
 
-const tierErr = {1:0.08, 2:0.11, 3:0.15, 4:0.18, 5:0.22, 6:0.25};
+const hasInterval = entry => !entry.suppressInterval && Number.isFinite(entry.ciLow) && Number.isFinite(entry.ciHigh);
 
 function renderChart(plottedData) {
   svg.innerHTML = `
     <title id="chartTitle">${t('Evidenskarta över pedagogiska metoder', 'Evidence map of pedagogical methods')}</title>
-    <desc id="chartDesc">${t('Effektstorlek per evidensnivå. Kryss markerar saknat d/g.', 'Effect size by evidence tier. Crosses indicate missing d/g.')}</desc>
+    <desc id="chartDesc">${t('Effektstorlek per evidensnivå. Kryss och frågetecken saknar valt d/g.', 'Effect size by evidence tier. Crosses and question marks have no selected d/g.')}</desc>
   `;
 
   const width = 1280;
@@ -443,16 +476,10 @@ function renderChart(plottedData) {
     const hasEffect = Number.isFinite(d.d);
     const px = hasEffect ? x(d.d) : margin.left + 38;
     const py = positions.get(d);
-    const err = tierErr[d.tier] ?? 0.15;
-    const r = hasEffect && Number.isFinite(d.studies) ? 5 + Math.sqrt(d.studies) * 0.78 : 7;
-    const left = x(d.ciLow ?? (d.d - err));
-    const right = x(d.ciHigh ?? (d.d + err));
-
-    if (hasEffect && !d.suppressInterval) {
-    make("line", {x1:left, x2:right, y1:py, y2:py, stroke:"#111827", opacity:"0.65", "stroke-dasharray": Number.isFinite(d.ciLow) && Number.isFinite(d.ciHigh) ? "none" : "4 3"}, g);
-    make("line", {x1:left, x2:left, y1:py-5, y2:py+5, stroke:"#111827", opacity:"0.65", "stroke-dasharray": Number.isFinite(d.ciLow) && Number.isFinite(d.ciHigh) ? "none" : "4 3"}, g);
-    make("line", {x1:right, x2:right, y1:py-5, y2:py+5, stroke:"#111827", opacity:"0.65", "stroke-dasharray": Number.isFinite(d.ciLow) && Number.isFinite(d.ciHigh) ? "none" : "4 3"}, g);
-
+    const r = hasEffect && Number.isFinite(d.studies) ? Math.min(15, 5 + Math.sqrt(d.studies) * 0.78) : 7;
+    if (hasEffect && hasInterval(d)) {
+      const left = x(d.ciLow), right = x(d.ciHigh);
+      make("path", {d: `M${left} ${py} H${right} M${left} ${py-5} v10 M${right} ${py-5} v10`, stroke:"#111827", fill:"none", class:"reported-ci"}, g);
     }
     let point;
     if (hasRange) {
@@ -464,6 +491,9 @@ function renderChart(plottedData) {
       for (const position of [start, end]) {
         make("circle", {cx:position, cy:py, r:5, fill:"white", stroke:"#173c57", "stroke-width":2}, point);
       }
+    } else if (!hasEffect && d.directness === "indirect") {
+      point = make("text", {x:px, y:py+6, "text-anchor":"middle", class:"point uncertain"}, g);
+      point.textContent = "?";
     } else if (!hasEffect) {
       point = make('path', {d: `M ${px-6} ${py-6} L ${px+6} ${py+6} M ${px+6} ${py-6} L ${px-6} ${py+6}`, stroke: '#111827', 'stroke-width': 3, class: 'point', 'data-missing-effect': 'true'}, g);
     } else if (d.type === "SoL") {
@@ -479,10 +509,11 @@ function renderChart(plottedData) {
       }, g);
     }
 
+    point.dataset.estimate = d.estimateType;
     markEffect(point, d);
     point.setAttribute("data-method", d.method);
     const title = make("title", {}, point);
-    title.textContent = `${d.method} · Tier ${d.tier} · ${effect(d)}`;
+    title.textContent = `${d.method} · Tier ${d.tier} · ${effect(d)} · ${estimateLabels[d.estimateType]} · ${evidenceLabels[d.directness]}`;
     point.addEventListener("click", () => showInfoModal(d, point));
     point.setAttribute("role", "button");
     point.setAttribute("tabindex", "0");
@@ -494,8 +525,11 @@ function renderChart(plottedData) {
       }
     });
 
-    const alignLeft = (d.effectRangeHigh ?? d.d) > 0.52;
-    const labelX = hasRange ? (alignLeft ? x(d.effectRangeLow) - 9 : x(d.effectRangeHigh) + 9) : (alignLeft ? px - r - 8 : px + r + 8);
+    // Place text outside the full interval, on the side with more room.
+    const leftEdge = hasRange ? x(d.effectRangeLow) : Math.min(px - r, hasInterval(d) ? x(d.ciLow) : px);
+    const rightEdge = hasRange ? x(d.effectRangeHigh) : Math.max(px + r, hasInterval(d) ? x(d.ciHigh) : px);
+    const alignLeft = leftEdge - margin.left - 100 > width - margin.right - rightEdge;
+    const labelX = alignLeft ? leftEdge - 9 : rightEdge + 9;
     const anchor = alignLeft ? "end" : "start";
     const label = d.type === "SoL" ? "SoL: " + d.method : d.method;
     const labelEl = make("text", {
@@ -504,7 +538,18 @@ function renderChart(plottedData) {
       "text-anchor":anchor,
       class: d.info ? "label clickable-label" : "label"
     }, g);
-    labelEl.textContent = label.length > 55 ? label.slice(0, 54) + "…" : label;
+    const room = alignLeft ? labelX - margin.left - 94 : width - labelX - 12;
+    labelEl.textContent = label;
+    if (labelEl.getComputedTextLength && labelEl.getComputedTextLength() > room) {
+      let low = 0, high = label.length;
+      while (high - low > 1) {
+        const mid = Math.floor((low + high) / 2);
+        labelEl.textContent = label.slice(0, mid) + "…";
+        if (labelEl.getComputedTextLength() <= room) low = mid;
+        else high = mid;
+      }
+      labelEl.textContent = label.slice(0, low) + "…";
+    }
     make("title", {}, labelEl).textContent = label;
 
     if (d.info) {
@@ -517,6 +562,7 @@ function renderChart(plottedData) {
 renderResults();
 const linkedMethod = new URLSearchParams(location.search).get("post");
 if (linkedMethod) {
-  const entry = chartData.find(item => item.method === linkedMethod);
+  const entry = chartData.find(item => item.method === linkedMethod || item.method.toLowerCase().endsWith(" / " + linkedMethod.toLowerCase())) ??
+    chartData.find(item => item.method === linkedMethod + " (SEL)");
   if (entry) showInfoModal(entry, search);
 }
